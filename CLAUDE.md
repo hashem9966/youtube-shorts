@@ -21,6 +21,7 @@ The skills mention `~/.claude/youtube/voice.md` and asking for the creator's vid
 - **Each run makes the NEXT day's content** (owner's standing order, 2026-11-25): the run on day D builds two videos and schedules them for day D+1 as soon as every check passes. Never ask the owner for approval or confirmation, and never stop to wait for a reply; the owner gave permanent approval.
 - Publish times (on day D+1): video A at **13:00**, video B at **18:00** Asia/Riyadh (both inside Metricool's best-time window; the peak is 15:00–17:00).
 - The two videos of a day must be on different topics and look different (different scenes and visual metaphors), so the channel never reads as mass-produced. YouTube does not monetise repetitive or templated content, so variety matters.
+- GitHub access (2026-11-29): this Claude account's GitHub connection is shared by all its channels and is currently `howmoneymovessa-debug`, which the owner added as a Write collaborator on this repo. If a push fails with 403, run `gh api user --jq .login` and `gh api repos/hashem9966/youtube-shorts --jq .permissions.push`, and tell the owner which account is connected and that it needs Write access here.
 - Video hosting: files committed to `main` are public at
   `https://raw.githubusercontent.com/hashem9966/youtube-shorts/main/<path>`. Metricool downloads the video from that URL.
 - Voice: edge-tts `ar-SA-HamedNeural`, rate `+5%` (host `speech.platform.bing.com` is allowed in this environment; `engine/voice.py` passes the session proxy).

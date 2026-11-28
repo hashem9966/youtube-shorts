@@ -21,6 +21,10 @@
 | 2026-11-28 | تحلية ماء البحر (إنجليزي) | Desalination Explained in 2 Methods | episodes/2026-11-28-desalination/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-8303045663833242043 | مجدول 28/11 15:30 |
 | 2026-11-28 | لون السماء (عربي) | لون السماء في 36 ثانية: الأزرق والأحمر | episodes/2026-11-28-sky-colors/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-1603356041546219349 | مجدول 28/11 18:00 |
 | 2026-11-28 | لون السماء (إنجليزي) | Blue Sky, Red Sunset: 1 Simple Reason | episodes/2026-11-28-sky-colors/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=8411976339403392003 | مجدول 28/11 21:00 |
+| 2026-11-29 | الطائرة (عربي) | كيف تطير طائرة وزنها 400 طن؟ | episodes/2026-11-29-plane-lift/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-6218068342048994888 | مجدول 29/11 13:00 (تأخر الرفع بسبب صلاحية GitHub) |
+| 2026-11-29 | الطائرة (إنجليزي) | How Does a 400-Ton Plane Fly? | episodes/2026-11-29-plane-lift/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-2068749093073632758 | مجدول 29/11 15:30 |
+| 2026-11-29 | دموع البصل (عربي) | لماذا تدمع العين عند تقطيع البصل؟ شرح في 34 ثانية | episodes/2026-11-29-onion-tears/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-8851397542029802849 | مجدول 29/11 18:00 |
+| 2026-11-29 | دموع البصل (إنجليزي) | Why Onions Make You Cry: 2 Chemicals, 1 Knife | episodes/2026-11-29-onion-tears/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=7743542585448220209 | مجدول 29/11 21:00 |
 
 ## أرقام القناة اليومية
 | التاريخ | المشتركين | مشاهدات ٢٤ ساعة | مشاهدات ٧ أيام | أفضل فيديو | ملاحظة |
