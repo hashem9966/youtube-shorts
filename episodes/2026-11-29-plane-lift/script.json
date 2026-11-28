@@ -1,0 +1,211 @@
+{
+ "title": "كيف تطير طائرة وزنها 400 طن؟",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+5%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "طائرة بأكثر من ٤٠٠ طن",
+   "tts": "طائِرَةٌ بِأكْثَرَ مِنْ أَرْبَعِمِئَةِ طُنّ",
+   "at": [
+    0.2,
+    1.7
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "يحملها الهواء!",
+   "tts": "يَحْمِلُها الهَواء!",
+   "at": [
+    1.7,
+    2.9
+   ]
+  },
+  {
+   "caption": "كيف؟",
+   "tts": "كَيْف؟",
+   "at": [
+    2.9,
+    4.2
+   ],
+   "pause_before": 0.25
+  },
+  {
+   "caption": "الجناح مائل قليلًا ومقوّس",
+   "tts": "الجَناحُ مائِلٌ قَليلًا ومُقَوَّس",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فيدفع الهواء إلى الأسفل",
+   "tts": "فَيَدْفَعُ الهَواءَ إلى الأسْفَل",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "والهواء يدفعه للأعلى",
+   "tts": "والهَواءُ يَدْفَعُهُ إلى الأعْلى",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "وفوق الجناح يقل الضغط",
+   "tts": "وفَوْقَ الجَناحِ يَقِلُّ الضَّغْط",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "وتحته يبقى أعلى",
+   "tts": "وتَحْتَهُ يَبْقى أعْلى",
+   "at": [
+    12.6,
+    14.4
+   ]
+  },
+  {
+   "caption": "فيُدفع الجناح نحو الأعلى",
+   "tts": "فَيُدْفَعُ الجَناحُ نَحْوَ الأعْلى",
+   "at": [
+    14.4,
+    16.8
+   ]
+  },
+  {
+   "caption": "وكلما زادت السرعة زاد الرفع",
+   "tts": "وكُلَّما زادَتِ السُّرْعَةُ زادَ الرَّفْع",
+   "at": [
+    17.0,
+    19.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "لذلك تركض الطائرة على المدرج",
+   "tts": "لِذلِكَ تَرْكُضُ الطّائِرَةُ عَلى المَدْرَج",
+   "at": [
+    19.4,
+    21.4
+   ]
+  },
+  {
+   "caption": "حتى يغلب الرفع وزنها",
+   "tts": "حَتّى يَغْلِبَ الرَّفْعُ وَزْنَها",
+   "at": [
+    21.4,
+    23.2
+   ]
+  },
+  {
+   "caption": "ثم ترتفع… بقوة الهواء",
+   "tts": "ثُمَّ تَرْتَفِع، بِقُوَّةِ الهَواء",
+   "at": [
+    23.4,
+    26.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "الهواء الذي لا تراه",
+   "tts": "الهَواءُ الَّذي لا تَراه",
+   "at": [
+    27.0,
+    28.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "يحمل ٤٠٠ طن!",
+   "tts": "يَحْمِلُ أَرْبَعَمِئَةِ طُنّ!",
+   "at": [
+    28.4,
+    29.9
+   ]
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.2,
+   26.8
+  ],
+  "pop": [
+   1.8,
+   2.95,
+   6.5,
+   8.5,
+   12.7,
+   14.5,
+   27.1,
+   28.5
+  ],
+  "ding": [
+   22.4,
+   28.6
+  ]
+ },
+ "en": {
+  "title": "How Does a 400-Ton Plane Fly?",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "Over 400 tons of plane"
+   },
+   {
+    "caption": "held up by air!"
+   },
+   {
+    "caption": "How?"
+   },
+   {
+    "caption": "The wing is tilted and curved"
+   },
+   {
+    "caption": "so it pushes air down"
+   },
+   {
+    "caption": "and the air pushes it up"
+   },
+   {
+    "caption": "Above the wing, pressure drops"
+   },
+   {
+    "caption": "below it, it stays higher"
+   },
+   {
+    "caption": "so the wing gets pushed up"
+   },
+   {
+    "caption": "More speed means more lift"
+   },
+   {
+    "caption": "That's why planes race down runways"
+   },
+   {
+    "caption": "until lift beats their weight"
+   },
+   {
+    "caption": "then up it goes, on air"
+   },
+   {
+    "caption": "Air you can't even see"
+   },
+   {
+    "caption": "carries 400 tons!"
+   }
+  ]
+ }
+}

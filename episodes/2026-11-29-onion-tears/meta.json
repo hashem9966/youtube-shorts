@@ -1,0 +1,70 @@
+{
+ "ar": {
+  "title": "لماذا تدمع العين عند تقطيع البصل؟ شرح في 34 ثانية",
+  "cover_text": "هجوم بالغاز!",
+  "description": "لماذا يدمّع البصل العين عند تقطيعه؟ في خلايا البصل مادتان منفصلتان: مركبات كبريت وإنزيمات. عندما تقطعه بالسكين تنكسر الخلايا وتختلط المادتان، فيتكوّن غاز خفيف يطير نحو عينيك ويهيّج أعصابها، فتفرز العين الدموع لتغسله.\nويعتقد العلماء أن هذا سلاح دفاع ضد الحيوانات التي تأكل البصل.\n\n#علوم #كيمياء #shorts",
+  "tags": [
+   "لماذا يدمع البصل العين",
+   "تقطيع البصل",
+   "دموع البصل",
+   "البصل",
+   "غاز البصل",
+   "كيمياء المطبخ",
+   "الإنزيمات",
+   "الكبريت",
+   "كيمياء",
+   "علوم"
+  ],
+  "first_comment": "هل تبكي كل مرة تقطع فيها البصل؟ 👇"
+ },
+ "en": {
+  "title": "Why Onions Make You Cry: 2 Chemicals, 1 Knife",
+  "cover_text": "Gas attack!",
+  "description": "Why do onions make you cry? Onion cells keep sulfur compounds and enzymes apart. When a knife slices through, the cells burst, the two mix and form a light gas (syn-propanethial-S-oxide) that floats up to your eyes, irritates the nerves, and triggers tears to wash it away.\nScientists think it is a defense against animals that eat onions.\n\n#science #chemistry #shorts",
+  "tags": [
+   "why do onions make you cry",
+   "cutting onions",
+   "onion tears",
+   "syn-propanethial-S-oxide",
+   "kitchen chemistry",
+   "enzymes",
+   "sulfur compounds",
+   "chemistry",
+   "science shorts",
+   "food science"
+  ],
+  "first_comment": "Do onions get you every single time? 👇"
+ },
+ "hooks": [
+  {
+   "ar": "البصلة تدافع عن نفسها، وعيناك تدفعان الثمن! كيف؟",
+   "en": "Your onion is fighting back, and your eyes lose. Why?",
+   "score": 57,
+   "used": true
+  },
+  {
+   "en": "Your onion makes tear gas in 30 seconds. How?",
+   "score": 54
+  },
+  {
+   "en": "Onions make you cry, but only after you cut them. Why?",
+   "score": 49
+  },
+  {
+   "en": "You cut an onion and your eyes start crying. Why?",
+   "score": 47
+  },
+  {
+   "en": "An onion fires a tiny gas attack at your eyes. Why?",
+   "score": 41
+  }
+ ],
+ "test": "new subject area: kitchen chemistry / biology (plant defense)",
+ "facts": [
+  "Cutting an onion releases enzymes that convert its sulfur compounds into syn-propanethial-S-oxide, a volatile irritant (Library of Congress 'Why does chopping an onion make you cry?'; RSC 'Propanethial S-oxide').",
+  "The gas reaches the eyes, irritates the nerves and the lachrymal glands release tears (Library of Congress; Live Science).",
+  "The precursors and enzymes are kept apart in intact cells and mix when cells are broken (RSC; Bristol 'Molecule of the Month').",
+  "Scientists think the compound evolved as a defense against herbivores (RSC; The Conversation).",
+  "No health or home-remedy advice given."
+ ]
+}

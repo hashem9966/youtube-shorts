@@ -1,0 +1,71 @@
+{
+ "ar": {
+  "title": "كيف تطير طائرة وزنها 400 طن؟",
+  "cover_text": "يحملها الهواء!",
+  "description": "كيف تطير الطائرة وهي أثقل من 400 طن؟ الجناح مائل قليلًا ومقوّس، فيدفع الهواء إلى الأسفل، والهواء يدفعه إلى الأعلى. وفوق الجناح يقل الضغط وتحته يبقى أعلى، فيُدفع الجناح نحو الأعلى: هذه قوة الرفع.\nوكلما زادت السرعة زاد الرفع، لذلك تركض الطائرة على المدرج حتى يغلب الرفع وزنها ثم تقلع.\n\n#علوم #فيزياء #shorts",
+  "tags": [
+   "كيف تطير الطائرة",
+   "قوة الرفع",
+   "جناح الطائرة",
+   "لماذا لا تسقط الطائرة",
+   "الطيران",
+   "الإقلاع",
+   "المدرج",
+   "ضغط الهواء",
+   "فيزياء",
+   "علوم",
+   "بوينغ 747"
+  ],
+  "first_comment": "ما أكثر شيء يدهشك عند إقلاع الطائرة؟ 👇"
+ },
+ "en": {
+  "title": "How Does a 400-Ton Plane Fly?",
+  "cover_text": "Air lifts it!",
+  "description": "How does a plane weighing over 400 tons fly? The wing is tilted and curved, so it pushes air downward, and the air pushes the wing upward. Pressure above the wing drops while pressure below stays higher, pushing the wing up: that is lift.\nMore speed means more lift, which is why planes race down the runway until lift beats their weight.\n\n#science #physics #shorts",
+  "tags": [
+   "how do planes fly",
+   "how wings create lift",
+   "lift explained",
+   "airplane wing",
+   "why planes need runways",
+   "takeoff",
+   "air pressure",
+   "Boeing 747",
+   "physics",
+   "science shorts"
+  ],
+  "first_comment": "Window seat or aisle on takeoff? 👇"
+ },
+ "hooks": [
+  {
+   "ar": "طائرة بأكثر من 400 طن، يحملها الهواء! كيف؟",
+   "en": "You fly in 400 tons of metal, held up by air. How?",
+   "score": 54,
+   "used": true
+  },
+  {
+   "en": "Air is invisible, but it lifts 400 tons for you. How?",
+   "score": 53
+  },
+  {
+   "en": "You can't stand on air, so how does a 400-ton plane?",
+   "score": 53
+  },
+  {
+   "en": "This plane weighs over 400 tons, yet it flies. How?",
+   "score": 44
+  },
+  {
+   "en": "Wings don't float. They push. How do they lift you?",
+   "score": 42
+  }
+ ],
+ "test": "strongest pattern (everyday mystery) with a big number in the hook",
+ "facts": [
+  "Boeing 747-8 maximum takeoff weight is about 447,700 kg, i.e. over 400 tonnes (Boeing 747-8I spec sheet; Wikipedia 'List of airliners by maximum takeoff weight').",
+  "A wing produces lift by turning the airflow downward; by Newton's third law the air pushes the wing up (NASA Glenn 'What is Lift?' / 'Lift from flow turning').",
+  "Lift corresponds to lower pressure above and higher pressure below the wing; both surfaces contribute (NASA Glenn).",
+  "Lift grows with airspeed, so a plane accelerates on the runway until lift exceeds weight (NASA Glenn lift equation).",
+  "Avoided the equal-transit-time myth (NASA Glenn 'Incorrect Theory #1')."
+ ]
+}

@@ -1,0 +1,214 @@
+{
+ "title": "لماذا تدمع العين عند تقطيع البصل؟ شرح في 34 ثانية",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+5%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "البصلة تدافع عن نفسها",
+   "tts": "البَصَلَةُ تُدافِعُ عَنْ نَفْسِها",
+   "at": [
+    0.2,
+    1.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "وعيناك تدفعان الثمن!",
+   "tts": "وعَيْناكَ تَدْفَعانِ الثَّمَن!",
+   "at": [
+    1.6,
+    2.9
+   ]
+  },
+  {
+   "caption": "كيف؟",
+   "tts": "كَيْف؟",
+   "at": [
+    2.9,
+    4.2
+   ],
+   "pause_before": 0.25
+  },
+  {
+   "caption": "خلايا البصل فيها مادتان منفصلتان",
+   "tts": "خَلايا البَصَلِ فيها مادَّتانِ مُنْفَصِلَتان",
+   "at": [
+    4.4,
+    6.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "مركبات كبريت وإنزيمات",
+   "tts": "مُرَكَّباتُ كِبْريتٍ، وإنْزيمات",
+   "at": [
+    6.6,
+    8.4
+   ]
+  },
+  {
+   "caption": "وعندما تقطعها بالسكين",
+   "tts": "وعِنْدَما تَقْطَعُها بِالسِّكّين",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "تنكسر الخلايا وتختلط المادتان",
+   "tts": "تَنْكَسِرُ الخَلايا وتَخْتَلِطُ المادَّتان",
+   "at": [
+    10.6,
+    12.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فيتكوّن غاز خفيف",
+   "tts": "فَيَتَكَوَّنُ غازٌ خَفيف",
+   "at": [
+    12.8,
+    14.6
+   ]
+  },
+  {
+   "caption": "يطير في الهواء نحو عينيك",
+   "tts": "يَطيرُ في الهَواءِ نَحْوَ عَيْنَيْك",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "وهناك يهيّج أعصاب العين",
+   "tts": "وهُناكَ يُهَيِّجُ أعْصابَ العَيْن",
+   "at": [
+    17.0,
+    19.2
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فتفرز العين الدموع",
+   "tts": "فَتُفْرِزُ العَيْنُ الدُّموع",
+   "at": [
+    19.2,
+    21.0
+   ]
+  },
+  {
+   "caption": "لتغسله وتبعده",
+   "tts": "لِتَغْسِلَهُ وتُبْعِدَه",
+   "at": [
+    21.0,
+    23.0
+   ]
+  },
+  {
+   "caption": "يعتقد العلماء أنه سلاح دفاع",
+   "tts": "يَعْتَقِدُ العُلَماءُ أنَّهُ سِلاحُ دِفاع",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "ضد الحيوانات التي تأكل البصل",
+   "tts": "ضِدَّ الحَيَواناتِ الَّتي تَأْكُلُ البَصَل",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "فالبصلة تدافع عن نفسها… بدموعك!",
+   "tts": "فالبَصَلَةُ تُدافِعُ عَنْ نَفْسِها، بِدُموعِك!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "pop": [
+   2.95,
+   5.0,
+   7.0,
+   13.0,
+   19.4,
+   20.2,
+   27.1
+  ],
+  "spark": [
+   10.7,
+   17.3
+  ],
+  "ding": [
+   21.5,
+   28.0
+  ]
+ },
+ "en": {
+  "title": "Why Onions Make You Cry: 2 Chemicals, 1 Knife",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "Your onion is fighting back"
+   },
+   {
+    "caption": "and your eyes pay the price!"
+   },
+   {
+    "caption": "How?"
+   },
+   {
+    "caption": "Onion cells keep two things apart"
+   },
+   {
+    "caption": "sulfur compounds and enzymes"
+   },
+   {
+    "caption": "Then your knife slices through"
+   },
+   {
+    "caption": "cells burst and the two mix"
+   },
+   {
+    "caption": "making a light gas"
+   },
+   {
+    "caption": "that floats up to your eyes"
+   },
+   {
+    "caption": "It irritates the nerves there"
+   },
+   {
+    "caption": "so your eyes make tears"
+   },
+   {
+    "caption": "to wash it away"
+   },
+   {
+    "caption": "Scientists think it's a defense"
+   },
+   {
+    "caption": "against animals that eat onions"
+   },
+   {
+    "caption": "Your onion fights back with your tears!"
+   }
+  ]
+ }
+}
