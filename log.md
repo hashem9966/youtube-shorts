@@ -25,6 +25,10 @@
 | 2026-11-29 | الطائرة (إنجليزي) | How Does a 400-Ton Plane Fly? | episodes/2026-11-29-plane-lift/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-2068749093073632758 | مجدول 29/11 15:30 |
 | 2026-11-29 | دموع البصل (عربي) | لماذا تدمع العين عند تقطيع البصل؟ شرح في 34 ثانية | episodes/2026-11-29-onion-tears/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-8851397542029802849 | مجدول 29/11 18:00 |
 | 2026-11-29 | دموع البصل (إنجليزي) | Why Onions Make You Cry: 2 Chemicals, 1 Knife | episodes/2026-11-29-onion-tears/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=7743542585448220209 | مجدول 29/11 21:00 |
+| 2026-11-30 | الميكروويف (عربي) | كيف يعمل الميكروويف؟ شرح في 34 ثانية | episodes/2026-11-30-microwave/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=1692348869635621399 | مجدول 30/11 13:00 |
+| 2026-11-30 | الميكروويف (إنجليزي) | How a Microwave Heats Food: 2 Billion Flips a Second | episodes/2026-11-30-microwave/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=6974586796774212252 | مجدول 30/11 15:30 |
+| 2026-11-30 | البطارية (عربي) | لماذا تموت البطارية؟ شرح في 34 ثانية | episodes/2026-11-30-battery/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-6272981203193477355 | مجدول 30/11 18:00 |
+| 2026-11-30 | البطارية (إنجليزي) | How a Battery Works: 2 Ends and a Wire | episodes/2026-11-30-battery/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=9049225241975277825 | مجدول 30/11 21:00 |
 
 ## أرقام القناة اليومية
 | التاريخ | المشتركين | مشاهدات ٢٤ ساعة | مشاهدات ٧ أيام | أفضل فيديو | ملاحظة |
