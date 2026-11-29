@@ -1,0 +1,214 @@
+{
+ "title": "كيف يعمل الميكروويف؟ شرح في 34 ثانية",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+5%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "الميكروويف لا يسخّن الطبق",
+   "tts": "المَيْكْرُوويف لا يُسَخِّنُ الطَّبَق",
+   "at": [
+    0.2,
+    1.7
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "بل الماء الذي في طعامك!",
+   "tts": "بَلِ الماءَ الَّذي في طَعامِك!",
+   "at": [
+    1.7,
+    2.9
+   ]
+  },
+  {
+   "caption": "كيف؟",
+   "tts": "كَيْف؟",
+   "at": [
+    2.9,
+    4.2
+   ],
+   "pause_before": 0.25
+  },
+  {
+   "caption": "داخله جهاز يطلق موجات",
+   "tts": "داخِلَهُ جِهازٌ يُطْلِقُ مَوْجات",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "تسمى الموجات الدقيقة",
+   "tts": "تُسَمّى المَوْجاتِ الدَّقيقَة",
+   "at": [
+    6.4,
+    8.2
+   ]
+  },
+  {
+   "caption": "تنعكس على جدرانه المعدنية",
+   "tts": "تَنْعَكِسُ عَلى جُدْرانِهِ المَعْدِنِيَّة",
+   "at": [
+    8.2,
+    10.4
+   ]
+  },
+  {
+   "caption": "وجزيء الماء له طرفان مشحونان",
+   "tts": "وجُزَيْءُ الماءِ لَهُ طَرَفانِ مَشْحونان",
+   "at": [
+    10.6,
+    12.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فتديره الموجات ذهابًا وإيابًا",
+   "tts": "فَتُديرُهُ المَوْجاتُ ذَهابًا وإيابًا",
+   "at": [
+    12.8,
+    14.8
+   ]
+  },
+  {
+   "caption": "أكثر من ملياري مرة في الثانية!",
+   "tts": "أكْثَرَ مِنْ مِلْيارَيْ مَرَّةٍ في الثّانِيَة!",
+   "at": [
+    14.8,
+    16.8
+   ]
+  },
+  {
+   "caption": "فتحتك الجزيئات ببعضها",
+   "tts": "فَتَحْتَكُّ الجُزَيْئاتُ بِبَعْضِها",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "وتتحول الحركة إلى حرارة",
+   "tts": "وتَتَحَوَّلُ الحَرَكَةُ إلى حَرارَة",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "فيسخن الطعام الذي فيه ماء",
+   "tts": "فَيَسْخُنُ الطَّعامُ الَّذي فيهِ ماء",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "أما الطبق فلا ماء فيه",
+   "tts": "أمّا الطَّبَقُ فَلا ماءَ فيه",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فيسخن فقط من حرارة الطعام",
+   "tts": "فَيَسْخُنُ فَقَطْ مِنْ حَرارَةِ الطَّعام",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "الميكروويف يرقّص الماء… فيسخن طعامك!",
+   "tts": "المَيْكْرُوويف يُرَقِّصُ الماء، فَيَسْخُنُ طَعامُك!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "pop": [
+   1.8,
+   2.95,
+   6.5,
+   8.3,
+   12.9,
+   15.0,
+   23.3,
+   27.1
+  ],
+  "ding": [
+   16.2,
+   22.4
+  ],
+  "spark": [
+   17.2
+  ]
+ },
+ "en": {
+  "title": "How a Microwave Heats Food: 2 Billion Flips a Second",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "Your microwave doesn't heat the plate"
+   },
+   {
+    "caption": "it heats the water in your food!"
+   },
+   {
+    "caption": "How?"
+   },
+   {
+    "caption": "Inside, a device fires waves"
+   },
+   {
+    "caption": "called microwaves"
+   },
+   {
+    "caption": "bouncing off its metal walls"
+   },
+   {
+    "caption": "Water molecules have two charged ends"
+   },
+   {
+    "caption": "so the waves flip them around"
+   },
+   {
+    "caption": "over 2 billion times a second!"
+   },
+   {
+    "caption": "The molecules rub and bump"
+   },
+   {
+    "caption": "and that motion turns into heat"
+   },
+   {
+    "caption": "heating any food that holds water"
+   },
+   {
+    "caption": "But a dry plate has no water"
+   },
+   {
+    "caption": "it only warms up from the food"
+   },
+   {
+    "caption": "Your microwave makes water dance!"
+   }
+  ]
+ }
+}

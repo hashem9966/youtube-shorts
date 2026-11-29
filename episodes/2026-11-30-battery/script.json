@@ -1,0 +1,214 @@
+{
+ "title": "لماذا تموت البطارية؟ شرح في 34 ثانية",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+5%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "بطاريتك لا تخزّن كهرباء",
+   "tts": "بَطّارِيَّتُكَ لا تُخَزِّنُ كَهْرَباء",
+   "at": [
+    0.2,
+    1.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "بل مواد كيميائية!",
+   "tts": "بَلْ مَوادَّ كيمْيائِيَّة!",
+   "at": [
+    1.6,
+    2.9
+   ]
+  },
+  {
+   "caption": "كيف؟",
+   "tts": "كَيْف؟",
+   "at": [
+    2.9,
+    4.2
+   ],
+   "pause_before": 0.25
+  },
+  {
+   "caption": "في البطارية قطبان",
+   "tts": "في البَطّارِيَّةِ قُطْبان",
+   "at": [
+    4.4,
+    6.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "سالب يريد التخلص من إلكترونات",
+   "tts": "سالِبٌ يُريدُ التَّخَلُّصَ مِنْ إلِكْتْرونات",
+   "at": [
+    6.0,
+    8.2
+   ]
+  },
+  {
+   "caption": "وموجب يريد أن يأخذها",
+   "tts": "ومُوجَبٌ يُريدُ أنْ يَأْخُذَها",
+   "at": [
+    8.2,
+    10.4
+   ]
+  },
+  {
+   "caption": "لكن بينهما حاجز يمنعها",
+   "tts": "لكِنْ بَيْنَهُما حاجِزٌ يَمْنَعُها",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فإذا وصلت سلكًا بالطرفين",
+   "tts": "فَإذا وَصَلْتَ سِلْكًا بِالطَّرَفَيْن",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "جرت الإلكترونات فيه… وهذه الكهرباء",
+   "tts": "جَرَتِ الإلِكْتْروناتُ فيه، وهذِهِ هِيَ الكَهْرَباء",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "وفي الطريق تضيء مصباحك",
+   "tts": "وفي الطَّريقِ تُضيءُ مِصْباحَك",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "أو تشغّل جوالك",
+   "tts": "أوْ تُشَغِّلُ جَوّالَك",
+   "at": [
+    18.8,
+    20.4
+   ]
+  },
+  {
+   "caption": "والتفاعل الكيميائي يمدّها باستمرار",
+   "tts": "والتَّفاعُلُ الكيمْيائِيُّ يَمُدُّها بِاسْتِمْرار",
+   "at": [
+    20.4,
+    23.0
+   ]
+  },
+  {
+   "caption": "وعندما تنفد المواد",
+   "tts": "وعِنْدَما تَنْفَدُ المَوادّ",
+   "at": [
+    23.2,
+    24.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "يتوقف التدفق… وتموت البطارية",
+   "tts": "يَتَوَقَّفُ التَّدَفُّق، وتَموتُ البَطّارِيَّة",
+   "at": [
+    24.8,
+    26.8
+   ]
+  },
+  {
+   "caption": "والشحن يعيد المواد كما كانت!",
+   "tts": "والشَّحْنُ يُعيدُ المَوادَّ كَما كانَت!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "pop": [
+   2.95,
+   4.6,
+   6.2,
+   8.4,
+   10.8,
+   12.8,
+   27.1
+  ],
+  "spark": [
+   14.8,
+   17.2
+  ],
+  "ding": [
+   18.0,
+   28.0
+  ]
+ },
+ "en": {
+  "title": "How a Battery Works: 2 Ends and a Wire",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "Your battery stores no electricity"
+   },
+   {
+    "caption": "only chemicals!"
+   },
+   {
+    "caption": "How?"
+   },
+   {
+    "caption": "A battery has two ends"
+   },
+   {
+    "caption": "The negative wants to dump electrons"
+   },
+   {
+    "caption": "the positive wants to grab them"
+   },
+   {
+    "caption": "but a barrier blocks the way"
+   },
+   {
+    "caption": "Connect a wire across both ends"
+   },
+   {
+    "caption": "electrons rush through: that's electricity!"
+   },
+   {
+    "caption": "On the way, they light your lamp"
+   },
+   {
+    "caption": "or run your phone"
+   },
+   {
+    "caption": "while the chemistry keeps feeding them"
+   },
+   {
+    "caption": "When the chemicals run out"
+   },
+   {
+    "caption": "the flow stops: battery dead"
+   },
+   {
+    "caption": "Charging puts the chemicals back!"
+   }
+  ]
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "ar": {
+  "title": "لماذا تموت البطارية؟ شرح في 34 ثانية",
+  "cover_text": "مواد لا كهرباء!",
+  "description": "كيف تعمل البطارية؟ البطارية لا تخزّن كهرباء، بل مواد كيميائية. فيها قطبان: سالب يريد التخلص من إلكترونات وموجب يريد أخذها، وبينهما حاجز يمنعها. فإذا وصلت سلكًا بالطرفين جرت الإلكترونات فيه، وهذه هي الكهرباء التي تضيء مصباحك وتشغّل جوالك.\nوعندما تنفد المواد يتوقف التدفق وتموت البطارية، والشحن يعيد المواد كما كانت.\n\n#علوم #كيمياء #shorts",
+  "tags": [
+   "كيف تعمل البطارية",
+   "البطارية",
+   "بطارية الجوال",
+   "لماذا تموت البطارية",
+   "الإلكترونات",
+   "القطب الموجب والسالب",
+   "الشحن",
+   "الكهرباء",
+   "كيمياء",
+   "علوم"
+  ],
+  "first_comment": "كم مرة تشحن جوالك في اليوم؟ 👇"
+ },
+ "en": {
+  "title": "How a Battery Works: 2 Ends and a Wire",
+  "cover_text": "Chemicals, not power!",
+  "description": "How does a battery work? A battery stores chemicals, not electricity. One end (negative) wants to get rid of electrons, the other (positive) wants them, and a barrier inside blocks the way. Connect a wire across both ends and electrons rush through it: that flow is electricity, lighting your lamp or running your phone.\nWhen the chemicals run out the flow stops; charging puts the chemicals back.\n\n#science #chemistry #shorts",
+  "tags": [
+   "how does a battery work",
+   "battery",
+   "phone battery",
+   "why batteries die",
+   "electrons",
+   "anode and cathode",
+   "recharging",
+   "electricity",
+   "chemistry",
+   "science shorts"
+  ],
+  "first_comment": "How many times a day do you charge your phone? 👇"
+ },
+ "hooks": [
+  {
+   "ar": "بطاريتك لا تخزّن كهرباء، بل مواد كيميائية! كيف؟",
+   "en": "Your battery has 0 electricity stored inside it. How?",
+   "score": 54,
+   "used": true
+  },
+  {
+   "en": "Your battery never stores electricity, only chemicals. How?",
+   "score": 53
+  },
+  {
+   "en": "Your battery dies, but where did the power go? Why?",
+   "score": 46
+  },
+  {
+   "en": "Your phone battery holds a tiny traffic jam. How?",
+   "score": 44
+  },
+  {
+   "en": "Every battery is a tiny chemical factory. How does it work?",
+   "score": 38
+  }
+ ],
+ "test": "new subject area: technology (electrochemistry), myth-busting hook",
+ "facts": [
+  "A battery stores chemical energy; a chemical reaction at the negative electrode releases electrons that flow through an external circuit to the positive electrode (standard electrochemistry; e.g. Britannica 'battery').",
+  "The electrolyte/separator inside lets ions move but blocks electrons, so electrons must go through the external wire (standard electrochemistry).",
+  "When the reactants are used up the current stops; recharging drives the reaction in reverse in rechargeable batteries (standard electrochemistry).",
+  "Simplified: no voltages or chemistries named."
+ ]
+}

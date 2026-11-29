@@ -1,0 +1,59 @@
+1
+00:00:00,150 --> 00:00:01,892
+Your battery stores no electricity
+
+2
+00:00:01,892 --> 00:00:02,910
+only chemicals!
+
+3
+00:00:02,910 --> 00:00:03,352
+How?
+
+4
+00:00:03,552 --> 00:00:04,814
+A battery has two ends
+
+5
+00:00:04,814 --> 00:00:06,533
+The negative wants to dump electrons
+
+6
+00:00:06,533 --> 00:00:08,047
+the positive wants to grab them
+
+7
+00:00:08,247 --> 00:00:09,499
+but a barrier blocks the way
+
+8
+00:00:09,499 --> 00:00:11,138
+Connect a wire across both ends
+
+9
+00:00:11,138 --> 00:00:13,365
+electrons rush through: that's electricity!
+
+10
+00:00:13,565 --> 00:00:15,121
+On the way, they light your lamp
+
+11
+00:00:15,121 --> 00:00:15,948
+or run your phone
+
+12
+00:00:15,948 --> 00:00:17,525
+while the chemistry keeps feeding them
+
+13
+00:00:17,725 --> 00:00:18,835
+When the chemicals run out
+
+14
+00:00:18,835 --> 00:00:20,728
+the flow stops: battery dead
+
+15
+00:00:20,928 --> 00:00:22,565
+Charging puts the chemicals back!

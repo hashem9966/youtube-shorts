@@ -1,0 +1,69 @@
+{
+ "ar": {
+  "title": "كيف يعمل الميكروويف؟ شرح في 34 ثانية",
+  "cover_text": "ماء يرقص!",
+  "description": "كيف يسخّن الميكروويف الطعام؟ داخله جهاز يطلق موجات دقيقة تنعكس على جدرانه المعدنية. وجزيء الماء له طرفان مشحونان، فتديره الموجات ذهابًا وإيابًا أكثر من ملياري مرة في الثانية، فتحتك الجزيئات ببعضها وتتحول الحركة إلى حرارة.\nلذلك يسخن الطعام الذي فيه ماء، أما الطبق فيسخن فقط من حرارة الطعام.\n\n#علوم #فيزياء #shorts",
+  "tags": [
+   "كيف يعمل الميكروويف",
+   "الميكروويف",
+   "الموجات الدقيقة",
+   "تسخين الطعام",
+   "جزيء الماء",
+   "لماذا يبقى الطبق باردا",
+   "فرن الميكروويف",
+   "فيزياء",
+   "علوم",
+   "المطبخ"
+  ],
+  "first_comment": "هل لاحظت أن الطبق أبرد من الطعام في الميكروويف؟ 👇"
+ },
+ "en": {
+  "title": "How a Microwave Heats Food: 2 Billion Flips a Second",
+  "cover_text": "Water dances!",
+  "description": "How does a microwave heat food? A device inside fires microwaves that bounce off the metal walls. Water molecules have two charged ends, so the waves flip them back and forth over 2 billion times a second; they rub and bump, and that motion turns into heat.\nThat's why food with water gets hot while a dry plate only warms up from the food.\n\n#science #physics #shorts",
+  "tags": [
+   "how does a microwave work",
+   "microwave oven",
+   "microwaves",
+   "water molecules",
+   "polar molecules",
+   "why does the plate stay cool",
+   "2.45 GHz",
+   "physics",
+   "science shorts",
+   "kitchen science"
+  ],
+  "first_comment": "Does your microwave plate ever stay cool? 👇"
+ },
+ "hooks": [
+  {
+   "ar": "الميكروويف لا يسخّن الطبق، بل الماء الذي في طعامك! كيف؟",
+   "en": "Your microwave never heats the plate, only the water. How?",
+   "score": 55,
+   "used": true
+  },
+  {
+   "en": "Your food shakes 2 billion times a second in a microwave. How?",
+   "score": 54
+  },
+  {
+   "en": "Your microwave makes water dance 2 billion times a second. Why?",
+   "score": 54
+  },
+  {
+   "en": "Your plate stays cool but your food burns. Why?",
+   "score": 49
+  },
+  {
+   "en": "You use a microwave every day. Do you know how it heats?",
+   "score": 47
+  }
+ ],
+ "test": "strongest pattern (everyday mystery + surprising answer)",
+ "facts": [
+  "A magnetron produces microwaves that reflect off the metal interior and make water molecules in food vibrate (FDA 'Microwave Ovens').",
+  "Polar water molecules are flipped by the ~2.45 GHz field about 2.45 billion times a second; collisions turn this into heat (EPA RadTown; LSBU 'Microwave water').",
+  "Dry microwave-safe dishes absorb little energy and mostly warm from contact with hot food (standard physics; ARPANSA).",
+  "Avoided the 'heats from the inside out' myth; no safety advice given."
+ ]
+}
