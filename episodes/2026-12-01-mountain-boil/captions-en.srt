@@ -1,0 +1,59 @@
+1
+00:00:00,150 --> 00:00:01,154
+On top of Everest
+
+2
+00:00:01,154 --> 00:00:03,624
+water boils at just 70°C!
+
+3
+00:00:03,624 --> 00:00:04,103
+Why?
+
+4
+00:00:04,303 --> 00:00:05,744
+Air presses down on every pot
+
+5
+00:00:05,744 --> 00:00:07,133
+pushing on the water's surface
+
+6
+00:00:07,133 --> 00:00:08,459
+and holding the bubbles back
+
+7
+00:00:08,659 --> 00:00:10,283
+At sea level, pressure is high
+
+8
+00:00:10,283 --> 00:00:12,788
+so water needs 100°C to boil
+
+9
+00:00:12,788 --> 00:00:14,511
+Climb higher, there's less air above
+
+10
+00:00:14,711 --> 00:00:16,597
+Up top, pressure drops to a third
+
+11
+00:00:16,597 --> 00:00:18,999
+so water boils at 70°C
+
+12
+00:00:18,999 --> 00:00:20,971
+It boils fast, but it's cooler
+
+13
+00:00:21,171 --> 00:00:22,367
+so food barely cooks
+
+14
+00:00:22,367 --> 00:00:24,354
+That's why climbers use pressure cookers
+
+15
+00:00:24,554 --> 00:00:27,483
+Boiling water isn't always 100°C!

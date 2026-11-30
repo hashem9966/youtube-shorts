@@ -1,0 +1,210 @@
+{
+ "title": "لماذا يغلي الماء عند 70 درجة فقط على إيفرست؟",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+5%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "على قمة إيفرست",
+   "tts": "عَلى قِمَّةِ إيفِرِسْت",
+   "at": [
+    0.2,
+    1.5
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "يغلي الماء عند ٧٠ درجة فقط!",
+   "tts": "يَغْلي الماءُ عِنْدَ سَبْعينَ دَرَجَةً فَقَط!",
+   "at": [
+    1.5,
+    2.9
+   ]
+  },
+  {
+   "caption": "لماذا؟",
+   "tts": "لِماذا؟",
+   "at": [
+    2.9,
+    4.2
+   ],
+   "pause_before": 0.25
+  },
+  {
+   "caption": "الهواء يضغط على كل قدر",
+   "tts": "الهَواءُ يَضْغَطُ عَلى كُلِّ قِدْر",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "يضغط على سطح الماء",
+   "tts": "يَضْغَطُ عَلى سَطْحِ الماء",
+   "at": [
+    6.4,
+    8.2
+   ]
+  },
+  {
+   "caption": "ويمنع الفقاعات من الخروج",
+   "tts": "ويَمْنَعُ الفُقاعاتِ مِنَ الخُروج",
+   "at": [
+    8.2,
+    10.4
+   ]
+  },
+  {
+   "caption": "عند البحر الضغط كبير",
+   "tts": "عِنْدَ البَحْرِ الضَّغْطُ كَبير",
+   "at": [
+    10.6,
+    12.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فيحتاج الماء ١٠٠ درجة ليغلي",
+   "tts": "فَيَحْتاجُ الماءُ مِئَةَ دَرَجَةٍ لِيَغْلي",
+   "at": [
+    12.4,
+    14.6
+   ]
+  },
+  {
+   "caption": "وكلما صعدت قلّ الهواء فوقك",
+   "tts": "وكُلَّما صَعِدْتَ قَلَّ الهَواءُ فَوْقَك",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "على القمة الضغط حوالي الثلث",
+   "tts": "عَلى القِمَّةِ الضَّغْطُ حَوالَي الثُّلُث",
+   "at": [
+    17.0,
+    19.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فيغلي الماء عند ٧٠ درجة",
+   "tts": "فَيَغْلي الماءُ عِنْدَ سَبْعينَ دَرَجَة",
+   "at": [
+    19.0,
+    21.0
+   ]
+  },
+  {
+   "caption": "يغلي بسرعة… لكنه أبرد",
+   "tts": "يَغْلي بِسُرْعَة، لكِنَّهُ أبْرَد",
+   "at": [
+    21.0,
+    23.0
+   ]
+  },
+  {
+   "caption": "فلا يطبخ الطعام جيدًا",
+   "tts": "فَلا يُطْبَخُ الطَّعامُ جَيِّدًا",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "ولهذا يستخدمون قدر الضغط هناك",
+   "tts": "ولِهذا يَسْتَخْدِمونَ قِدْرَ الضَّغْطِ هُناك",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "الماء المغلي ليس دائمًا ١٠٠ درجة!",
+   "tts": "الماءُ المَغْلِيُّ لَيْسَ دائِمًا مِئَةَ دَرَجَة!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "pop": [
+   1.6,
+   2.95,
+   4.6,
+   8.3,
+   12.5,
+   19.1,
+   27.1
+  ],
+  "ding": [
+   14.0,
+   20.4
+  ]
+ },
+ "en": {
+  "title": "Why Water Boils at 70°C on Everest",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "On top of Everest"
+   },
+   {
+    "caption": "water boils at just 70°C!"
+   },
+   {
+    "caption": "Why?"
+   },
+   {
+    "caption": "Air presses down on every pot"
+   },
+   {
+    "caption": "pushing on the water's surface"
+   },
+   {
+    "caption": "and holding the bubbles back"
+   },
+   {
+    "caption": "At sea level, pressure is high"
+   },
+   {
+    "caption": "so water needs 100°C to boil"
+   },
+   {
+    "caption": "Climb higher, there's less air above"
+   },
+   {
+    "caption": "Up top, pressure drops to a third"
+   },
+   {
+    "caption": "so water boils at 70°C"
+   },
+   {
+    "caption": "It boils fast, but it's cooler"
+   },
+   {
+    "caption": "so food barely cooks"
+   },
+   {
+    "caption": "That's why climbers use pressure cookers"
+   },
+   {
+    "caption": "Boiling water isn't always 100°C!"
+   }
+  ]
+ }
+}

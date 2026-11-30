@@ -1,0 +1,77 @@
+{
+ "ar": {
+  "title": "لماذا تسخن السيارة السوداء أكثر؟ سر الـ95%",
+  "cover_text": "أيهما يحرق؟",
+  "description": "لماذا تسخن السيارة السوداء أكثر من البيضاء تحت الشمس نفسها؟ ضوء الشمس طاقة، وعندما يسقط على سطح إما أن يرتد أو يُمتص. الأبيض يعكس معظم الضوء، والأسود يمتص حوالي 95% منه.\nوالضوء الممتص يتحول إلى حرارة، ولهذا نلبس الأبيض في الصيف ونطلي البيوت بألوان فاتحة.\n\n#علوم #فيزياء #shorts",
+  "tags": [
+   "لماذا تسخن السيارة السوداء",
+   "السيارة السوداء",
+   "اللون الأسود والحرارة",
+   "الأبيض يعكس الضوء",
+   "امتصاص الضوء",
+   "حرارة الشمس",
+   "السيارة في الصيف",
+   "فيزياء",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "ما لون سيارتك؟ وهل تسخن كثيرًا في الصيف؟ 👇"
+ },
+ "en": {
+  "title": "Your Black Car Absorbs 95% of the Sun",
+  "cover_text": "Which one burns?",
+  "description": "Why does a black car get hotter than a white car in the same sun? Sunlight is energy: when it hits a surface it either bounces off or soaks in. White reflects most of it; black absorbs about 95%.\nAbsorbed light turns into heat, which is why we wear white in summer and paint homes in light colors.\n\n#science #physics #shorts",
+  "tags": [
+   "why black cars get hotter",
+   "black car vs white car",
+   "black car in the sun",
+   "why black absorbs heat",
+   "light absorption",
+   "sunlight energy",
+   "car color heat",
+   "physics",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "What color is your car, and does it get scorching hot? 👇"
+ },
+ "hooks": [
+  {
+   "ar": "سيارتان تحت الشمس نفسها، وواحدة تحرق يدك! لماذا؟",
+   "en": "2 cars, same sun, but you burn your hand on 1. Why?",
+   "score": 61,
+   "used": true
+  },
+  {
+   "en": "Your black car eats 95% of the sunlight. How?",
+   "score": 54
+  },
+  {
+   "en": "Never touch a black car at noon: it keeps 95% of the sun. Why?",
+   "score": 47
+  },
+  {
+   "en": "Same sun, same street, but your black car is much hotter. Why?",
+   "score": 46
+  },
+  {
+   "en": "White reflects the sun, black swallows it. How?",
+   "score": 37
+  }
+ ],
+ "test": "strong pattern: everyday 'why' question with a concrete number (like ice/clay jug)",
+ "facts": [
+  {
+   "claim": "Black paint absorbs about 95% of sunlight (reflects ~5%)",
+   "source": "Lawrence Berkeley National Laboratory, cool-colored cars study (black car reflected 5% vs silver 58%)"
+  },
+  {
+   "claim": "White surfaces reflect most sunlight (~75–85%)",
+   "source": "Univ. of Lisbon 2025, City and Environment Interactions; LBNL cool roofs"
+  },
+  {
+   "claim": "Absorbed light becomes heat; black car roof/cabin much hotter",
+   "source": "LBNL: black roof up to ~25°C hotter, cabin ~5.5°C hotter"
+  }
+ ]
+}

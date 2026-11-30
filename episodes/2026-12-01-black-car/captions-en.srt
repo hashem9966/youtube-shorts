@@ -1,0 +1,59 @@
+1
+00:00:00,150 --> 00:00:01,568
+Two cars, same sun
+
+2
+00:00:01,568 --> 00:00:02,781
+but one burns your hand!
+
+3
+00:00:02,781 --> 00:00:03,261
+Why?
+
+4
+00:00:03,461 --> 00:00:04,467
+Sunlight is energy
+
+5
+00:00:04,467 --> 00:00:05,608
+When it hits any surface
+
+6
+00:00:05,608 --> 00:00:07,540
+it either bounces off, or soaks in
+
+7
+00:00:07,740 --> 00:00:09,169
+White reflects most of the light
+
+8
+00:00:09,169 --> 00:00:10,129
+that's why it looks white
+
+9
+00:00:10,129 --> 00:00:12,378
+Black absorbs about 95% of it
+
+10
+00:00:12,578 --> 00:00:14,069
+Absorbed light doesn't vanish
+
+11
+00:00:14,069 --> 00:00:14,997
+it turns into heat
+
+12
+00:00:14,997 --> 00:00:16,454
+so the black car heats up more
+
+13
+00:00:16,654 --> 00:00:18,067
+That's why we wear white in summer
+
+14
+00:00:18,067 --> 00:00:19,613
+and paint homes in light colors
+
+15
+00:00:19,813 --> 00:00:21,307
+Color decides how hot you get!

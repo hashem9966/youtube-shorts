@@ -1,0 +1,77 @@
+{
+ "ar": {
+  "title": "لماذا يغلي الماء عند 70 درجة فقط على إيفرست؟",
+  "cover_text": "ليس ١٠٠°!",
+  "description": "لماذا يغلي الماء عند حوالي 70 درجة على قمة إيفرست؟ الهواء يضغط على سطح الماء ويمنع الفقاعات من الخروج. عند البحر الضغط كبير فيحتاج الماء 100 درجة ليغلي.\nوعلى القمة الضغط حوالي الثلث، فيغلي الماء أبكر وهو أبرد، فلا يُطبخ الطعام جيدًا، ولهذا يستخدم المتسلقون قدر الضغط.\n\n#علوم #فيزياء #shorts",
+  "tags": [
+   "درجة غليان الماء",
+   "لماذا يغلي الماء",
+   "الغليان فوق الجبال",
+   "إيفرست",
+   "الضغط الجوي",
+   "قدر الضغط",
+   "غليان الماء على الجبل",
+   "فيزياء",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "هل طبخت يومًا في مكان مرتفع؟ هل لاحظت الفرق؟ 👇"
+ },
+ "en": {
+  "title": "Why Water Boils at 70°C on Everest",
+  "cover_text": "Not 100°C!",
+  "description": "Why does water boil at only about 70°C on top of Mount Everest? Air presses on the water's surface and holds the bubbles back. At sea level that pressure is high, so water needs 100°C to boil.\nOn the summit the pressure is about a third, so water boils at around 70°C: it bubbles but stays cooler, food barely cooks, and climbers use pressure cookers.\n\n#science #physics #shorts",
+  "tags": [
+   "boiling point of water",
+   "why water boils at lower temperature",
+   "boiling point on everest",
+   "air pressure",
+   "altitude cooking",
+   "pressure cooker",
+   "mount everest",
+   "physics",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "Have you ever cooked at high altitude? Did you notice a difference? 👇"
+ },
+ "hooks": [
+  {
+   "ar": "على قمة إيفرست يغلي الماء عند ٧٠ درجة فقط! لماذا؟",
+   "en": "On Everest, your water boils at only 70 degrees. Why?",
+   "score": 55,
+   "used": true
+  },
+  {
+   "en": "Water boils at 70 degrees up there, not 100. Why?",
+   "score": 47
+  },
+  {
+   "en": "Your tea boils faster on a mountain, but tastes weak. Why?",
+   "score": 46
+  },
+  {
+   "en": "Climb a mountain and your boiling water gets colder. Why?",
+   "score": 44
+  },
+  {
+   "en": "Boiling water on a mountain can't cook your egg. Why?",
+   "score": 41
+  }
+ ],
+ "test": "new test: paradox hook (boiling but cooler) + new subject area (air pressure / altitude)",
+ "facts": [
+  {
+   "claim": "Water boils at about 70°C on the summit of Everest",
+   "source": "Wikipedia (Boiling point: ~71°C at ~34 kPa); Lumen Learning chemistry (68–72°C)"
+  },
+  {
+   "claim": "Summit air pressure is about one third of sea level",
+   "source": "Wikipedia, Mount Everest / atmospheric pressure (~33.7 kPa vs 101.3 kPa)"
+  },
+  {
+   "claim": "Water boils at 100°C at sea level; lower boiling temperature cooks food slower; pressure cookers raise the boiling point",
+   "source": "Lumen Learning; Encyclopaedia Britannica (pressure cooker)"
+  }
+ ]
+}
