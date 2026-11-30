@@ -29,6 +29,10 @@
 | 2026-11-30 | الميكروويف (إنجليزي) | How a Microwave Heats Food: 2 Billion Flips a Second | episodes/2026-11-30-microwave/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=6974586796774212252 | مجدول 30/11 15:30 |
 | 2026-11-30 | البطارية (عربي) | لماذا تموت البطارية؟ شرح في 34 ثانية | episodes/2026-11-30-battery/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-6272981203193477355 | مجدول 30/11 18:00 |
 | 2026-11-30 | البطارية (إنجليزي) | How a Battery Works: 2 Ends and a Wire | episodes/2026-11-30-battery/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=9049225241975277825 | مجدول 30/11 21:00 |
+| 2026-12-01 | السيارة السوداء (عربي) | لماذا تسخن السيارة السوداء أكثر؟ سر الـ95% | episodes/2026-12-01-black-car/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=8980886310829965519 | مجدول 1/12 13:00 |
+| 2026-12-01 | السيارة السوداء (إنجليزي) | Your Black Car Absorbs 95% of the Sun | episodes/2026-12-01-black-car/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=2131611813560994229 | مجدول 1/12 15:30 |
+| 2026-12-01 | الغليان فوق إيفرست (عربي) | لماذا يغلي الماء عند 70 درجة فقط على إيفرست؟ | episodes/2026-12-01-mountain-boil/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=1679713259235526380 | مجدول 1/12 18:00 |
+| 2026-12-01 | الغليان فوق إيفرست (إنجليزي) | Why Water Boils at 70°C on Everest | episodes/2026-12-01-mountain-boil/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=445164599970908557 | مجدول 1/12 21:00 |
 
 ## أرقام القناة اليومية
 | التاريخ | المشتركين | مشاهدات ٢٤ ساعة | مشاهدات ٧ أيام | أفضل فيديو | ملاحظة |
@@ -44,3 +48,4 @@
 - **ترتيب `content-plan.md`:** يبقى كما هو حتى تظهر أول أرقام.
 | 2026-11-28 | 8 (+1) | غير متاح في Metricool | غير متاح | — | الفيديوهات ما زالت بلا أرقام مشاهدة في Metricool. |
 | 2026-11-29 | 8 | غير متاح في Metricool | غير متاح | — | لا أرقام مشاهدة بعد. مشكلة GitHub حُلّت بإضافة howmoneymovessa-debug كمتعاون. |
+| 2026-11-30 | 8 | غير متاح في Metricool | غير متاح | — | لا أرقام مشاهدة بعد. منشورات اليوم الأربعة (الميكروويف والبطارية) مجدولة وحالتها PENDING. |
