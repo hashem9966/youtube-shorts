@@ -125,5 +125,23 @@ function storyBanner(){const W2=2560,H2=1440;C2.width=W2;C2.height=H2;
   X.direction='rtl';X.font='800 58px Cairo';X.strokeText('لكل شيء حولك قصة… نحكيها في أقل من دقيقة',W2/2,cy+135);X.fillStyle=D;X.fillText('لكل شيء حولك قصة… نحكيها في أقل من دقيقة',W2/2,cy+135);
   X.restore();
 }
-window.ready.then(()=>{KIND==='avatar'?avatar():KIND==='story'?storyBanner():banner();window.done=true});
+function storyAvatar(){const S=800;C2.width=C2.height=S;
+  let g=X.createLinearGradient(0,0,0,S);g.addColorStop(0,'#070D1E');g.addColorStop(1,'#16264A');X.fillStyle=g;X.fillRect(0,0,S,S);
+  g=X.createRadialGradient(130,700,20,130,700,760);g.addColorStop(0,'rgba(255,170,70,.95)');g.addColorStop(.35,'rgba(214,92,58,.6)');g.addColorStop(.7,'rgba(90,50,110,.3)');g.addColorStop(1,'rgba(10,15,40,0)');X.fillStyle=g;X.fillRect(0,0,S,S);
+  for(let i=0;i<60;i++){const x=rnd(i+3)*S,y=rnd(i+71)*520;const k=Math.min(1,x/S*1.5);X.fillStyle=`rgba(255,255,255,${(.15+rnd(i)*.5)*k})`;X.beginPath();X.arc(x,y,1+rnd(i+5)*2,0,7);X.fill()}
+  sunDisc(170,640,80);
+  rainbowArc(400,700,250,11,.55);
+  moon(590,190,52);
+  sat2(250,175,.42,-.25);
+  dune(S,S,660,18,.01,0.7,'#B8743A','#7A4424');
+  pumpjack(205,685,.4,1.0,'#24130F');
+  dune(S,S,720,16,.012,3.2,'#6E3A1C','#2A160D');
+  // curiosity trail from the desert to the moon, through the big "?"
+  X.save();X.strokeStyle='rgba(255,176,32,.75)';X.lineWidth=7;X.setLineDash([3,17]);X.lineCap='round';X.beginPath();X.moveTo(205,575);X.quadraticCurveTo(240,330,400,390);X.quadraticCurveTo(540,430,590,190);X.stroke();X.restore();
+  // big glowing "?" node in the centre
+  const cx=400,cy=400,r=165;glow(cx,cy,r*2,'rgba(255,176,32,.45)',1);
+  X.save();X.beginPath();X.arc(cx,cy,r,0,7);X.fillStyle='rgba(8,13,30,.92)';X.fill();X.lineWidth=16;X.strokeStyle=G;X.stroke();
+  X.font='900 250px Cairo';X.textAlign='center';X.textBaseline='middle';X.direction='ltr';const qg=X.createLinearGradient(cx,cy-130,cx,cy+130);qg.addColorStop(0,'#FFD24A');qg.addColorStop(1,'#FF8A1F');X.fillStyle=qg;X.fillText('?',cx,cy+18);X.restore();
+}
+window.ready.then(()=>{KIND==='avatar'?avatar():KIND==='story'?storyBanner():KIND==='story-avatar'?storyAvatar():banner();window.done=true});
 </script></body></html>
