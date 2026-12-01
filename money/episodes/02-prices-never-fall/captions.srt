@@ -1,0 +1,439 @@
+1
+00:00:00,600 --> 00:00:05,902
+In 1970, something that cost one dollar would cost about eight dollars in 2024.
+
+2
+00:00:06,222 --> 00:00:08,206
+Not because that thing got eight times better.
+
+3
+00:00:08,526 --> 00:00:10,998
+Because the dollar got weaker, year after year.
+
+4
+00:00:11,318 --> 00:00:12,745
+And here's what feels strange.
+
+5
+00:00:13,065 --> 00:00:17,988
+In 2022, inflation hit its highest level in forty years. Then it cooled down.
+
+6
+00:00:18,308 --> 00:00:20,106
+The news said inflation was falling.
+
+7
+00:00:20,426 --> 00:00:24,980
+But when you went to the store, prices didn't fall. They just stopped rising as fast.
+
+8
+00:00:25,300 --> 00:00:27,697
+So why do prices almost never go back down?
+
+9
+00:00:28,017 --> 00:00:30,514
+And why do central banks actually want it that way?
+
+10
+00:00:30,834 --> 00:00:31,722
+Let's follow the money.
+
+11
+00:00:32,622 --> 00:00:35,578
+First, one idea clears up most of the confusion.
+
+12
+00:00:35,898 --> 00:00:40,581
+Inflation is not the price. Inflation is how fast the price is changing.
+
+13
+00:00:40,901 --> 00:00:42,184
+Think of a car on a highway.
+
+14
+00:00:42,504 --> 00:00:46,283
+Prices are how far the car has driven. Inflation is the speed.
+
+15
+00:00:46,603 --> 00:00:50,784
+When inflation falls from nine percent to three percent, the car slows down.
+
+16
+00:00:51,104 --> 00:00:52,416
+But it is still moving forward.
+
+17
+00:00:52,736 --> 00:00:55,520
+It doesn't drive backwards and return you to where you started.
+
+18
+00:00:55,840 --> 00:00:59,567
+For the car to go backwards, inflation would have to go below zero.
+
+19
+00:00:59,887 --> 00:01:05,554
+That has a name: deflation. And as we'll see, it is rare, and usually bad news.
+
+20
+00:01:06,454 --> 00:01:07,783
+Let's look at what really happened.
+
+21
+00:01:08,103 --> 00:01:13,585
+In June 2022, US consumer prices were nine point one percent higher than a year before.
+
+22
+00:01:13,905 --> 00:01:17,473
+That was the biggest twelve month jump since November 1981.
+
+23
+00:01:17,793 --> 00:01:19,348
+Food was up more than ten percent.
+
+24
+00:01:19,668 --> 00:01:23,480
+By 2025, the yearly rate had cooled to around three percent.
+
+25
+00:01:23,800 --> 00:01:30,399
+But using yearly averages, prices in 2025 were still about nineteen percent higher than in 2021.
+
+26
+00:01:30,719 --> 00:01:33,232
+The speed came down. The distance stayed.
+
+27
+00:01:33,552 --> 00:01:36,595
+Every one of those higher prices was now the new starting line.
+
+28
+00:01:37,495 --> 00:01:38,821
+So where did that jump come from?
+
+29
+00:01:39,141 --> 00:01:43,416
+Economists still argue about the exact mix, but two forces stand out.
+
+30
+00:01:43,736 --> 00:01:44,807
+The first is money.
+
+31
+00:01:45,127 --> 00:01:53,564
+In early 2021, the amount of money in the US economy, measured by something called M2, was growing at almost twenty seven percent a year.
+
+32
+00:01:53,884 --> 00:01:59,303
+The Federal Reserve Bank of St. Louis says that beat the growth seen in the 1970s inflation.
+
+33
+00:01:59,623 --> 00:02:01,125
+The second force was supply.
+
+34
+00:02:01,445 --> 00:02:05,908
+Factories closed, ships were stuck, and some goods were simply hard to get.
+
+35
+00:02:06,228 --> 00:02:10,891
+More money chasing fewer goods: that is the classic recipe for rising prices.
+
+36
+00:02:11,211 --> 00:02:17,544
+Later, supply chains healed and money growth slowed. But that only slowed the climb. It didn't undo it.
+
+37
+00:02:18,444 --> 00:02:20,540
+Now imagine you run a small coffee shop.
+
+38
+00:02:20,860 --> 00:02:25,714
+Your coffee beans, your milk, your rent, and your workers all got more expensive.
+
+39
+00:02:26,034 --> 00:02:27,920
+So you raised the price of a latte.
+
+40
+00:02:28,240 --> 00:02:31,863
+A year later, beans get a bit cheaper. Do you cut your price?
+
+41
+00:02:32,183 --> 00:02:32,885
+Probably not.
+
+42
+00:02:33,205 --> 00:02:36,553
+Your rent didn't go down. Your workers' pay didn't go down.
+
+43
+00:02:36,873 --> 00:02:42,124
+Changing prices also costs time and money: new menus, new labels, new signs.
+
+44
+00:02:42,444 --> 00:02:44,346
+Economists call these menu costs.
+
+45
+00:02:44,666 --> 00:02:49,744
+And if you cut today, you might have to raise again next month, and customers hate that even more.
+
+46
+00:02:50,064 --> 00:02:55,001
+So prices move in one direction easily, and in the other direction slowly, if at all.
+
+47
+00:02:55,321 --> 00:02:57,292
+Economists call this sticky prices.
+
+48
+00:02:58,192 --> 00:03:00,441
+The stickiest price of all is your paycheck.
+
+49
+00:03:00,761 --> 00:03:08,316
+In the 1990s, Yale economist Truman Bewley interviewed hundreds of people, mostly managers, and asked a simple question.
+
+50
+00:03:08,636 --> 00:03:10,882
+Why don't you cut wages when business is bad?
+
+51
+00:03:11,202 --> 00:03:15,060
+Their answer was not about economics models. It was about people.
+
+52
+00:03:15,380 --> 00:03:17,742
+Managers said a pay cut destroys morale.
+
+53
+00:03:18,062 --> 00:03:22,070
+Workers feel insulted, stop cooperating, and the best ones leave.
+
+54
+00:03:22,390 --> 00:03:25,775
+Many preferred to lay some people off rather than cut everyone's pay.
+
+55
+00:03:26,095 --> 00:03:31,474
+And because wages are often the biggest cost for a business, sticky wages make prices sticky too.
+
+56
+00:03:32,374 --> 00:03:35,853
+There is another pattern people notice, especially at the gas pump.
+
+57
+00:03:36,173 --> 00:03:39,904
+When oil prices jump, the price at the pump seems to jump within days.
+
+58
+00:03:40,224 --> 00:03:43,566
+When oil prices fall, the pump price seems to drift down slowly.
+
+59
+00:03:43,886 --> 00:03:47,083
+Economists have a name for this: rockets and feathers.
+
+60
+00:03:47,403 --> 00:03:50,402
+Prices go up like a rocket, and come down like a feather.
+
+61
+00:03:50,722 --> 00:03:54,571
+Researchers still debate how strong this effect is for different products.
+
+62
+00:03:54,891 --> 00:03:58,612
+But the idea explains why the drop always feels smaller than the climb.
+
+63
+00:03:58,932 --> 00:04:02,800
+It works like a ratchet: easy to turn one way, hard to turn back.
+
+64
+00:04:03,700 --> 00:04:06,432
+To be fair, some prices really do go down.
+
+65
+00:04:06,752 --> 00:04:07,715
+Look at televisions.
+
+66
+00:04:08,035 --> 00:04:16,031
+The US Bureau of Labor Statistics says its price index for TVs fell ninety four percent from 1997 to 2015.
+
+67
+00:04:16,351 --> 00:04:21,901
+That index also counts quality, so a better TV for the same money counts as a lower price.
+
+68
+00:04:22,221 --> 00:04:27,038
+Technology keeps getting cheaper to make, and competition passes some of that to buyers.
+
+69
+00:04:27,358 --> 00:04:29,426
+But notice the trick that can go the other way.
+
+70
+00:04:29,746 --> 00:04:33,055
+A chocolate bar stays at the same price, but gets smaller.
+
+71
+00:04:33,375 --> 00:04:34,258
+That's shrinkflation.
+
+72
+00:04:34,578 --> 00:04:41,389
+Official price statistics track the price per ounce, so a smaller pack at the same price is counted as a price increase.
+
+73
+00:04:41,709 --> 00:04:45,933
+Overall, the things getting cheaper are outweighed by the things getting more expensive.
+
+74
+00:04:46,833 --> 00:04:48,928
+Here is the part most people don't expect.
+
+75
+00:04:49,248 --> 00:04:52,260
+The central bank is not trying to bring prices back down.
+
+76
+00:04:52,580 --> 00:04:58,317
+Since 2012, the US Federal Reserve has officially aimed for inflation of two percent a year.
+
+77
+00:04:58,637 --> 00:05:00,097
+Not zero. Two.
+
+78
+00:05:00,417 --> 00:05:05,286
+The Fed's own explanation is that a little inflation gives a safety buffer against deflation.
+
+79
+00:05:05,606 --> 00:05:09,385
+It also leaves room to cut interest rates when the economy gets into trouble.
+
+80
+00:05:09,705 --> 00:05:12,200
+Many other central banks aim for a similar number.
+
+81
+00:05:12,520 --> 00:05:17,702
+So in a healthy economy, prices are supposed to rise slowly, every year, forever.
+
+82
+00:05:18,602 --> 00:05:21,248
+Why are central banks so afraid of falling prices?
+
+83
+00:05:21,568 --> 00:05:23,372
+Because history shows what can happen.
+
+84
+00:05:23,692 --> 00:05:31,088
+Between 1929 and 1933, during the Great Depression, US consumer prices fell by almost a quarter.
+
+85
+00:05:31,408 --> 00:05:33,412
+Sounds nice, until you see the rest.
+
+86
+00:05:33,732 --> 00:05:37,230
+In the same years, US real output dropped by almost a third.
+
+87
+00:05:37,550 --> 00:05:42,049
+When prices fall, people wait. Why buy today if it will be cheaper tomorrow?
+
+88
+00:05:42,369 --> 00:05:46,324
+Businesses sell less, cut jobs, and people have even less to spend.
+
+89
+00:05:46,644 --> 00:05:51,591
+And debts get harder to repay, because the money you owe stays the same while your income shrinks.
+
+90
+00:05:51,911 --> 00:05:53,331
+Japan lived a milder version.
+
+91
+00:05:53,651 --> 00:06:01,548
+Between 1998 and 2012, its consumer prices slowly fell for more than a decade, while growth stayed weak.
+
+92
+00:06:01,868 --> 00:06:05,806
+Even small, slow price drops can feed a long period of caution.
+
+93
+00:06:06,706 --> 00:06:09,704
+So if prices rarely fall, what is supposed to catch up?
+
+94
+00:06:10,024 --> 00:06:10,580
+Your income.
+
+95
+00:06:10,900 --> 00:06:14,766
+Economists look at real wages: your pay after taking out inflation.
+
+96
+00:06:15,086 --> 00:06:20,162
+If your pay rises five percent while prices rise three percent, your real wage went up.
+
+97
+00:06:20,482 --> 00:06:26,577
+If your pay rises two percent while prices rise nine percent, you got poorer, even with a raise.
+
+98
+00:06:26,897 --> 00:06:32,539
+That is why inflation spikes hurt so much: prices jump fast, and wages take time to catch up.
+
+99
+00:06:32,859 --> 00:06:34,904
+It also explains something about cash.
+
+100
+00:06:35,224 --> 00:06:38,927
+At two percent inflation, prices double in about thirty five years.
+
+101
+00:06:39,247 --> 00:06:43,064
+So a dollar kept under the mattress buys about half as much after that time.
+
+102
+00:06:43,384 --> 00:06:47,194
+That is the slow, quiet cost of a world where prices only climb.
+
+103
+00:06:48,094 --> 00:06:50,491
+So why do prices almost never go back down?
+
+104
+00:06:50,811 --> 00:06:55,587
+One: falling inflation means prices rise more slowly, not that they fall.
+
+105
+00:06:55,907 --> 00:07:00,764
+Two: prices and wages are sticky, because cutting them is costly and painful.
+
+106
+00:07:01,084 --> 00:07:06,320
+Three: central banks aim for a little inflation on purpose, to stay away from deflation.
+
+107
+00:07:06,640 --> 00:07:12,358
+And when prices do fall across the whole economy, it is usually a sign that something is going badly wrong.
+
+108
+00:07:13,258 --> 00:07:20,315
+So the dollar coffee from 1970 is not coming back. And in a strange way, that is the system working as designed.
+
+109
+00:07:20,635 --> 00:07:24,193
+If you like seeing where money really goes, subscribe to How Money Moves.
+
+110
+00:07:24,513 --> 00:07:29,149
+This video explains how the economy works. It is not financial advice.

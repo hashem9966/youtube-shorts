@@ -1,0 +1,86 @@
+{
+ "title": "Why Prices Never Go Back Down After 2022",
+ "thumbnail_text": "ONLY GOES UP",
+ "description": "Why don't prices go back down when inflation falls? Inflation is the speed prices rise, not the price itself, and prices and wages are sticky, while central banks aim for 2% inflation on purpose.\n\nIn this video: why a 1970 dollar is worth about 8 dollars of 2024 prices, the 9.1% inflation peak of 2022, money supply and supply chains, sticky prices and sticky wages, rockets and feathers, shrinkflation, why the Fed targets 2%, and what deflation did in the Great Depression and Japan.\n\nChapters\n0:00 Why prices never fall\n0:32 Speed, not distance\n1:06 The 9.1% year\n1:37 Where it came from\n2:18 Sticky prices\n2:58 Wages don't fall\n3:32 Up like a rocket\n4:03 Some prices do fall\n4:46 Why the Fed wants 2%\n5:18 When prices fall\n6:06 What it means for you\n6:48 The full picture\n\nSources\n- US Bureau of Labor Statistics CPI-U annual averages (via Michigan Senate Fiscal Agency table): https://sfa.senate.michigan.gov/Economics/Uscpi.pdf\n- BLS, The Economics Daily, July 2022: https://www.bls.gov/opub/ted/2022/consumer-prices-up-9-1-percent-over-the-year-ended-june-2022-largest-increase-in-40-years.htm\n- BLS, The Economics Daily, 2025: https://www.bls.gov/opub/ted/2025/consumer-prices-up-3-0-percent-from-september-2024-to-september-2025.htm\n- BLS CPI-U annual averages (calculated by OfficialData): https://www.officialdata.org/2021-dollars-in-2025?amount=100\n- Federal Reserve Bank of St. Louis, The Rise and Fall of M2: https://www.stlouisfed.org/en/financial-crisis/data/m2-monetary-aggregate\n- Truman Bewley, Why Wages Don't Fall During a Recession (Harvard University Press, 1999): https://cowles.yale.edu/node/138900\n- BLS, The Economics Daily, 2015: https://www.bls.gov/opub/ted/2015/long-term-price-trends-for-computers-tvs-and-related-items.htm\n- BLS Beyond the Numbers, Measuring shrinkflation: https://www.bls.gov/opub/btn/volume-12/measuring-shrinkflation-and-its-impact-on-inflation.htm\n- Federal Reserve FAQ and St. Louis Fed: https://www.federalreserve.gov/faqs/economy_14400.htm\n- Bank for International Settlements Quarterly Review, March 2015: https://www.bis.org/publ/qtrpdf/r_qt1503w.htm\n- Bank for International Settlements Quarterly Review, March 2015: https://www.bis.org/publ/qtrpdf/r_qt1503x.htm\n\nThis video is for education only and is not financial advice. Narration uses a synthetic voice.\n\n#inflation #economics #money",
+ "tags": [
+  "why prices never go down",
+  "inflation explained",
+  "why don't prices go down",
+  "sticky prices",
+  "deflation",
+  "federal reserve 2 percent target",
+  "shrinkflation",
+  "cost of living",
+  "inflation 2022",
+  "how inflation works",
+  "economics explained",
+  "money explained",
+  "real wages",
+  "menu costs"
+ ],
+ "duration_s": 451.15,
+ "title_candidates_scored": {
+  "Why $1 in 1970 Costs $8 Today": 100,
+  "Why Prices Never Go Back Down After 2022": 100,
+  "Why Prices Only Go Up: The 2% Rule Explained": 94,
+  "Inflation Is Down. Why Aren't Prices?": 94,
+  "Why Prices Never Go Back Down": 90
+ },
+ "sources": [
+  {
+   "claim": "CPI-U annual average 38.8 in 1970 and 313.689 in 2024 (about 8x)",
+   "source": "US Bureau of Labor Statistics CPI-U annual averages (via Michigan Senate Fiscal Agency table)",
+   "url": "https://sfa.senate.michigan.gov/Economics/Uscpi.pdf"
+  },
+  {
+   "claim": "CPI up 9.1% in the 12 months to June 2022, largest since November 1981; food up 10.4%",
+   "source": "BLS, The Economics Daily, July 2022",
+   "url": "https://www.bls.gov/opub/ted/2022/consumer-prices-up-9-1-percent-over-the-year-ended-june-2022-largest-increase-in-40-years.htm"
+  },
+  {
+   "claim": "CPI up 3.0% Sep 2024 to Sep 2025",
+   "source": "BLS, The Economics Daily, 2025",
+   "url": "https://www.bls.gov/opub/ted/2025/consumer-prices-up-3-0-percent-from-september-2024-to-september-2025.htm"
+  },
+  {
+   "claim": "Annual-average CPI 2025 about 18.9% above 2021",
+   "source": "BLS CPI-U annual averages (calculated by OfficialData)",
+   "url": "https://www.officialdata.org/2021-dollars-in-2025?amount=100"
+  },
+  {
+   "claim": "M2 grew 26.9% year over year in February 2021, exceeding 1970s/80s inflation-era growth",
+   "source": "Federal Reserve Bank of St. Louis, The Rise and Fall of M2",
+   "url": "https://www.stlouisfed.org/en/financial-crisis/data/m2-monetary-aggregate"
+  },
+  {
+   "claim": "Managers avoid wage cuts because they hurt morale; prefer layoffs",
+   "source": "Truman Bewley, Why Wages Don't Fall During a Recession (Harvard University Press, 1999)",
+   "url": "https://cowles.yale.edu/node/138900"
+  },
+  {
+   "claim": "TV price index fell 94% from Dec 1997 to Aug 2015",
+   "source": "BLS, The Economics Daily, 2015",
+   "url": "https://www.bls.gov/opub/ted/2015/long-term-price-trends-for-computers-tvs-and-related-items.htm"
+  },
+  {
+   "claim": "CPI uses price per unit size, so downsizing counts as a price increase",
+   "source": "BLS Beyond the Numbers, Measuring shrinkflation",
+   "url": "https://www.bls.gov/opub/btn/volume-12/measuring-shrinkflation-and-its-impact-on-inflation.htm"
+  },
+  {
+   "claim": "Fed adopted explicit 2% target in January 2012; buffer against deflation and room to cut rates",
+   "source": "Federal Reserve FAQ and St. Louis Fed",
+   "url": "https://www.federalreserve.gov/faqs/economy_14400.htm"
+  },
+  {
+   "claim": "US consumer prices fell almost a quarter and real output almost a third, 1929-1933",
+   "source": "Bank for International Settlements Quarterly Review, March 2015",
+   "url": "https://www.bis.org/publ/qtrpdf/r_qt1503w.htm"
+  },
+  {
+   "claim": "Japan consumer prices fell a cumulative 4% between 1998 and 2012",
+   "source": "Bank for International Settlements Quarterly Review, March 2015",
+   "url": "https://www.bis.org/publ/qtrpdf/r_qt1503x.htm"
+  }
+ ]
+}
