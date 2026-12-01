@@ -33,6 +33,10 @@
 | 2026-12-01 | السيارة السوداء (إنجليزي) | Your Black Car Absorbs 95% of the Sun | episodes/2026-12-01-black-car/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=2131611813560994229 | مجدول 1/12 15:30 |
 | 2026-12-01 | الغليان فوق إيفرست (عربي) | لماذا يغلي الماء عند 70 درجة فقط على إيفرست؟ | episodes/2026-12-01-mountain-boil/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=1679713259235526380 | مجدول 1/12 18:00 |
 | 2026-12-01 | الغليان فوق إيفرست (إنجليزي) | Why Water Boils at 70°C on Everest | episodes/2026-12-01-mountain-boil/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=445164599970908557 | مجدول 1/12 21:00 |
+| 2026-12-02 | قوس قزح (عربي) | كيف يتكوّن قوس قزح؟ ضوء أبيض يخفي 7 ألوان | episodes/2026-12-02-rainbow/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-666932355591221820 | مجدول 2/12 13:00 |
+| 2026-12-02 | قوس قزح (إنجليزي) | Why Rainbows Have 7 Colors | episodes/2026-12-02-rainbow/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-7720637443871585033 | مجدول 2/12 15:30 |
+| 2026-12-02 | GPS (عربي) | كيف يعمل الـGPS في جوالك؟ سر الأقمار الأربعة | episodes/2026-12-02-gps/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=7050797435706753931 | مجدول 2/12 18:00 |
+| 2026-12-02 | GPS (إنجليزي) | How GPS Finds Your Phone: 4 Satellites | episodes/2026-12-02-gps/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=1749323724623138186 | مجدول 2/12 21:00 |
 
 ## أرقام القناة اليومية
 | التاريخ | المشتركين | مشاهدات ٢٤ ساعة | مشاهدات ٧ أيام | أفضل فيديو | ملاحظة |
@@ -49,3 +53,4 @@
 | 2026-11-28 | 8 (+1) | غير متاح في Metricool | غير متاح | — | الفيديوهات ما زالت بلا أرقام مشاهدة في Metricool. |
 | 2026-11-29 | 8 | غير متاح في Metricool | غير متاح | — | لا أرقام مشاهدة بعد. مشكلة GitHub حُلّت بإضافة howmoneymovessa-debug كمتعاون. |
 | 2026-11-30 | 8 | غير متاح في Metricool | غير متاح | — | لا أرقام مشاهدة بعد. منشورات اليوم الأربعة (الميكروويف والبطارية) مجدولة وحالتها PENDING. |
+| 2026-12-01 | 13 (+5) | غير متاح في Metricool | غير متاح | — | أول قفزة واضحة في المشتركين. منشورات اليوم الأربعة (السيارة السوداء وإيفرست) مجدولة وحالتها PENDING. |
