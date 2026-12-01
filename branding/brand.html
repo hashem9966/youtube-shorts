@@ -73,5 +73,57 @@ function banner(){const W2=2560,H2=1440;C2.width=W2;C2.height=H2;const hz=930;
   X.direction='rtl';X.font='800 56px Cairo';X.strokeText('العلوم في أقل من دقيقة',W2/2,cy+135);X.fillStyle=D;X.fillText('العلوم في أقل من دقيقة',W2/2,cy+135);
   X.restore();
 }
-window.ready.then(()=>{KIND==='avatar'?avatar():banner();window.done=true});
+/* ---------- story banner: from the desert (episode 1: fuel) to space ---------- */
+const RBW=['#FF3B3B','#FF8A1F','#FFE14D','#3DDC84','#3FA9F5','#4C5BFF','#9B4DFF'];
+function rainbowArc(cx,cy,R,w,a){X.save();X.globalAlpha=a;for(let k=0;k<7;k++){X.beginPath();X.strokeStyle=RBW[k];X.lineWidth=w;X.arc(cx,cy,R-k*w,Math.PI,2*Math.PI);X.stroke()}X.restore()}
+function jug(x,y,s){X.save();X.translate(x,y);X.scale(s,s);X.fillStyle='#C8693A';X.beginPath();X.moveTo(-28,-120);X.lineTo(28,-120);X.lineTo(34,-92);X.bezierCurveTo(95,-70,95,10,45,0);X.lineTo(-45,0);X.bezierCurveTo(-95,10,-95,-70,-34,-92);X.closePath();X.fill();
+  X.strokeStyle='#E8925E';X.lineWidth=6;X.beginPath();X.moveTo(-60,-55);X.lineTo(60,-55);X.stroke();X.fillStyle='rgba(127,200,255,.9)';[[-50,-30],[52,-20],[-20,-8]].forEach(([u,v])=>{X.beginPath();X.ellipse(u,v,6,9,0,0,7);X.fill()});X.restore()}
+function car2(x,y,s,col){X.save();X.translate(x,y);X.scale(s,s);X.beginPath();X.moveTo(-95,-55);X.quadraticCurveTo(-70,-120,-20,-122);X.lineTo(45,-122);X.quadraticCurveTo(85,-118,110,-55);X.closePath();X.fillStyle=col;X.fill();
+  X.fillStyle='rgba(140,190,230,.55)';X.beginPath();X.moveTo(-72,-60);X.quadraticCurveTo(-58,-104,-22,-106);X.lineTo(6,-106);X.lineTo(6,-60);X.closePath();X.fill();X.beginPath();X.moveTo(18,-60);X.lineTo(18,-106);X.lineTo(42,-106);X.quadraticCurveTo(76,-102,92,-60);X.closePath();X.fill();
+  rr(-170,-62,340,86,30);X.fillStyle=col;X.fill();X.lineWidth=4;X.strokeStyle='rgba(255,255,255,.35)';X.stroke();[-100,100].forEach(v=>{X.beginPath();X.arc(v,26,38,0,7);X.fillStyle='#0b0e14';X.fill();X.beginPath();X.arc(v,26,16,0,7);X.fillStyle='#8792a6';X.fill()});X.restore()}
+function plane(x,y,s,rot){X.save();X.translate(x,y);X.rotate(rot);X.scale(s,s);X.fillStyle='#E8EEF6';rr(-150,-20,300,40,20);X.fill();
+  X.beginPath();X.moveTo(-10,0);X.lineTo(-70,-110);X.lineTo(-30,-110);X.lineTo(50,0);X.closePath();X.fill();X.beginPath();X.moveTo(-10,0);X.lineTo(-70,110);X.lineTo(-30,110);X.lineTo(50,0);X.closePath();X.fill();
+  X.beginPath();X.moveTo(-150,0);X.lineTo(-180,-55);X.lineTo(-150,-55);X.lineTo(-110,0);X.closePath();X.fill();X.fillStyle='#3FA9F5';for(let i=0;i<5;i++){X.beginPath();X.arc(70-i*30,-6,5,0,7);X.fill()}X.restore()}
+function sat2(x,y,s,rot){X.save();X.translate(x,y);X.rotate(rot);X.scale(s,s);X.fillStyle='#3F6FD8';rr(-110,-22,70,44,6);X.fill();rr(40,-22,70,44,6);X.fill();
+  X.strokeStyle='rgba(255,255,255,.35)';X.lineWidth=2;for(const o of[-110,40])for(let i=1;i<3;i++){X.beginPath();X.moveTo(o+i*23,-22);X.lineTo(o+i*23,22);X.stroke()}X.fillStyle='#C9D3E2';rr(-40,-34,80,68,12);X.fill();X.restore()}
+function moon(x,y,r){glow(x,y,r*3,'rgba(200,220,255,.35)',1);X.save();X.beginPath();X.arc(x,y,r,0,7);X.fillStyle='#E9EEF7';X.fill();X.fillStyle='rgba(150,165,190,.55)';[[-.3,-.2,.22],[.25,.1,.16],[-.05,.38,.12],[.3,-.38,.1]].forEach(([u,v,k])=>{X.beginPath();X.arc(x+u*r,y+v*r,k*r,0,7);X.fill()});X.restore()}
+function mountain2(px,py,w,base){X.save();X.beginPath();X.moveTo(px-w,base);X.lineTo(px,py);X.lineTo(px+w,base);X.closePath();const g=X.createLinearGradient(0,py,0,base);g.addColorStop(0,'#5B6B85');g.addColorStop(1,'#2A3450');X.fillStyle=g;X.fill();
+  const k=.2,hh=(base-py)*k,ww=w*k;X.beginPath();X.moveTo(px,py);X.lineTo(px-ww,py+hh);X.lineTo(px-ww*.45,py+hh*.8);X.lineTo(px,py+hh*1.05);X.lineTo(px+ww*.45,py+hh*.8);X.lineTo(px+ww,py+hh);X.closePath();X.fillStyle='#F4F7FB';X.fill();X.restore()}
+function qnode(x,y,r){glow(x,y,r*2.4,'rgba(255,176,32,.55)',1);X.save();X.beginPath();X.arc(x,y,r,0,7);X.fillStyle='#0B1426';X.fill();X.lineWidth=5;X.strokeStyle=G;X.stroke();
+  X.font=`900 ${r*1.3}px Cairo`;X.textAlign='center';X.textBaseline='middle';X.direction='ltr';X.fillStyle=G;X.fillText('?',x,y+r*.08);X.restore()}
+function storyBanner(){const W2=2560,H2=1440;C2.width=W2;C2.height=H2;
+  // sky: night everywhere, warm sunset glow on the left
+  let g=X.createLinearGradient(0,0,0,H2);g.addColorStop(0,'#070D1E');g.addColorStop(1,'#16264A');X.fillStyle=g;X.fillRect(0,0,W2,H2);
+  g=X.createRadialGradient(240,1120,40,240,1120,1500);g.addColorStop(0,'rgba(255,170,70,.95)');g.addColorStop(.3,'rgba(214,92,58,.65)');g.addColorStop(.6,'rgba(90,50,110,.35)');g.addColorStop(1,'rgba(10,15,40,0)');X.fillStyle=g;X.fillRect(0,0,W2,H2);
+  for(let i=0;i<170;i++){const x=rnd(i+3)*W2,y=rnd(i+71)*900;const k=Math.min(1,x/W2*1.6);X.fillStyle=`rgba(255,255,255,${(.12+rnd(i)*.55)*k})`;X.beginPath();X.arc(x,y,1+rnd(i+5)*2.4,0,7);X.fill()}
+  grid(W2,H2,120);
+  // left: where it started — sunset, desert, the first episode's pumpjack
+  sunDisc(250,1080,150);
+  rainbowArc(760,1130,420,16,.85);
+  mountain2(2120,660,520,1230);
+  dune(W2,H2,1120,40,.0026,0.7,'#B8743A','#7A4424');
+  pumpjack(330,1150,.95,1.0,'#24130F');
+  jug(790,1135,.85);
+  car2(1090,1150,.8,'#1A1D24');
+  dune(W2,H2,1260,45,.0035,3.2,'#6E3A1C','#2A160D');
+  // right: the sky and space
+  X.save();X.strokeStyle='rgba(255,255,255,.35)';X.lineWidth=10;X.lineCap='round';X.beginPath();X.moveTo(1560,500);X.lineTo(1880,420);X.stroke();X.restore();
+  plane(1960,400,.75,-.24);
+  moon(2380,250,95);
+  [[2120,160,.25],[1640,130,-.2]].forEach(([x,y,r])=>{sat2(x,y,.7,r);X.save();X.strokeStyle='rgba(34,195,166,.55)';X.lineWidth=4;X.setLineDash([14,12]);X.beginPath();X.moveTo(x,y+40);X.lineTo(x+(x>1900?-60:120),y+300);X.stroke();X.restore()});
+  // the curiosity trail: one dashed path linking everything, a "?" at each stop
+  const P=[[330,920],[760,700],[1290,300],[1960,400],[2120,200],[2380,250]];
+  X.save();X.strokeStyle='rgba(255,176,32,.6)';X.lineWidth=6;X.setLineDash([4,18]);X.lineCap='round';X.beginPath();X.moveTo(P[0][0],P[0][1]);
+  for(let i=1;i<P.length;i++){const [x0,y0]=P[i-1],[x1,y1]=P[i];X.quadraticCurveTo((x0+x1)/2,Math.min(y0,y1)-120,x1,y1)}X.stroke();X.restore();
+  [[330,920],[760,700],[1290,300],[1960,520]].forEach(([x,y])=>qnode(x,y,30));
+  // name and tagline inside YouTube's safe area (1546x423 centred)
+  const cy=H2/2;X.save();const sh=X.createLinearGradient(0,cy-230,0,cy+230);sh.addColorStop(0,'rgba(6,10,24,0)');sh.addColorStop(.5,'rgba(6,10,24,.55)');sh.addColorStop(1,'rgba(6,10,24,0)');X.fillStyle=sh;X.fillRect(0,cy-230,W2,460);X.restore();
+  X.save();X.direction='ltr';X.textBaseline='middle';X.font='900 170px Cairo';X.lineJoin='round';X.lineWidth=18;X.strokeStyle='rgba(6,8,18,.95)';
+  const words=NAME.split(' ');const ws=words.map(w=>X.measureText(w).width),sp=X.measureText(' ').width,tot=ws.reduce((a,b)=>a+b,0)+sp*(words.length-1);
+  let x=W2/2-tot/2;X.textAlign='left';words.forEach((w,i)=>{X.strokeText(w,x,cy-75);X.fillStyle=i===words.length-1?G:WH;X.fillText(w,x,cy-75);x+=ws[i]+sp});
+  X.textAlign='center';X.font='800 56px Cairo';X.lineWidth=10;X.strokeText('Every everyday thing has a story',W2/2,cy+50);X.fillStyle='#FFE9C7';X.fillText('Every everyday thing has a story',W2/2,cy+50);
+  X.direction='rtl';X.font='800 58px Cairo';X.strokeText('لكل شيء حولك قصة… نحكيها في أقل من دقيقة',W2/2,cy+135);X.fillStyle=D;X.fillText('لكل شيء حولك قصة… نحكيها في أقل من دقيقة',W2/2,cy+135);
+  X.restore();
+}
+window.ready.then(()=>{KIND==='avatar'?avatar():KIND==='story'?storyBanner():banner();window.done=true});
 </script></body></html>
