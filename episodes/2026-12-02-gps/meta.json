@@ -1,0 +1,81 @@
+{
+ "ar": {
+  "title": "كيف يعمل الـGPS في جوالك؟ سر الأقمار الأربعة",
+  "cover_text": "مكانك من الفضاء",
+  "description": "كيف يعرف جوالك مكانك بالـGPS؟ فوقنا أكثر من 30 قمرًا صناعيًا على ارتفاع حوالي 20 ألف كيلومتر، وكل قمر يبث الوقت باستمرار. جوالك يستقبل الإشارة فقط، ويحسب كم تأخرت فيعرف بعده عن كل قمر.\nثلاثة أقمار تحدد نقطتك، والقمر الرابع يضبط الساعة، فيصبح الخطأ أمتارًا قليلة. جوالك لا يرسل شيئًا، بل يستمع!\n\n#علوم #تقنية #shorts",
+  "tags": [
+   "كيف يعمل GPS",
+   "نظام تحديد المواقع",
+   "GPS",
+   "الأقمار الصناعية",
+   "كيف يعرف الجوال مكاني",
+   "الخرائط",
+   "تحديد الموقع",
+   "تقنية",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "هل تستطيع الوصول لأي مكان بدون خرائط الجوال؟ 👇"
+ },
+ "en": {
+  "title": "How GPS Finds Your Phone: 4 Satellites",
+  "cover_text": "Found from space",
+  "description": "How does GPS know where you are? Over 30 satellites orbit about 20,000 km up, each constantly broadcasting the time. Your phone only listens: it measures how late each signal arrives and turns that into a distance.\nThree satellites pin your position; the fourth fixes the clock, shrinking the error to a few meters. Your phone sends nothing to GPS, it just listens!\n\n#science #tech #shorts",
+  "tags": [
+   "how gps works",
+   "gps explained",
+   "gps satellites",
+   "how does my phone know where i am",
+   "trilateration",
+   "satellite navigation",
+   "location",
+   "technology",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "Could you get around your city without maps on your phone? 👇"
+ },
+ "hooks": [
+  {
+   "ar": "جوالك يسأل أربعة أقمار، ويعرف أين أنت بالضبط! كيف؟",
+   "en": "Your phone asks 4 satellites where you are. How?",
+   "score": 57,
+   "used": true
+  },
+  {
+   "en": "Your phone finds you from 20,000 km away. How?",
+   "score": 57
+  },
+  {
+   "en": "GPS satellites never see you, yet find you. How?",
+   "score": 57
+  },
+  {
+   "en": "4 clocks in space know exactly where you stand. How?",
+   "score": 51
+  },
+  {
+   "en": "Your phone sends nothing, yet GPS finds you. How?",
+   "score": 48
+  }
+ ],
+ "test": "new test: technology topic (first non-nature subject) with a number in the hook",
+ "facts": [
+  {
+   "claim": "Over 30 GPS satellites orbit at about 20,200 km",
+   "source": "NOAA Ocean Service, What is GPS?"
+  },
+  {
+   "claim": "Satellites broadcast time signals; receiver converts travel time into distance (speed of light); ~67 ms from 20,200 km",
+   "source": "NOAA; Penn State GEOG 160"
+  },
+  {
+   "claim": "Receiver needs 4+ satellites: 3 for position, 4th solves the receiver clock error",
+   "source": "Encyclopaedia Britannica, GPS; Penn State GEOG 862"
+  },
+  {
+   "claim": "Phone-grade GPS accuracy is a few meters (~5 m under open sky); the receiver only receives",
+   "source": "GPS.gov accuracy page; Britannica"
+  }
+ ]
+}

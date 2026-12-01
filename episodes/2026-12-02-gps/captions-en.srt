@@ -1,0 +1,59 @@
+1
+00:00:00,150 --> 00:00:01,741
+Your phone asks four satellites
+
+2
+00:00:01,741 --> 00:00:03,288
+and knows exactly where you are!
+
+3
+00:00:03,288 --> 00:00:03,730
+How?
+
+4
+00:00:03,930 --> 00:00:05,759
+Over thirty satellites circle above
+
+5
+00:00:05,759 --> 00:00:07,149
+twenty thousand kilometers up
+
+6
+00:00:07,149 --> 00:00:08,775
+each one broadcasting the time
+
+7
+00:00:08,975 --> 00:00:10,126
+Your phone only listens
+
+8
+00:00:10,126 --> 00:00:11,777
+and measures how late the signal is
+
+9
+00:00:11,777 --> 00:00:12,958
+That gives its distance
+
+10
+00:00:13,158 --> 00:00:14,750
+One satellite puts you on a circle
+
+11
+00:00:14,750 --> 00:00:16,085
+add a second and a third
+
+12
+00:00:16,085 --> 00:00:17,342
+and the circles meet at you!
+
+13
+00:00:17,542 --> 00:00:19,119
+The fourth one fixes the clock
+
+14
+00:00:19,119 --> 00:00:20,713
+so the error shrinks to meters
+
+15
+00:00:20,913 --> 00:00:22,948
+Your phone sends nothing, it listens!

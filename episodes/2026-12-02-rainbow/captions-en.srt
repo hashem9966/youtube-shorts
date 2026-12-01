@@ -1,0 +1,59 @@
+1
+00:00:00,150 --> 00:00:00,893
+White sunlight
+
+2
+00:00:00,893 --> 00:00:02,339
+hides seven colors inside!
+
+3
+00:00:02,339 --> 00:00:02,781
+How?
+
+4
+00:00:02,981 --> 00:00:03,820
+Every raindrop
+
+5
+00:00:03,820 --> 00:00:05,348
+works like a tiny glass prism
+
+6
+00:00:05,348 --> 00:00:06,591
+Light enters and bends
+
+7
+00:00:06,791 --> 00:00:08,257
+Each color bends a different amount
+
+8
+00:00:08,257 --> 00:00:09,494
+so the colors split apart
+
+9
+00:00:09,494 --> 00:00:11,070
+then bounce off the drop's back
+
+10
+00:00:11,270 --> 00:00:12,399
+and head toward your eyes
+
+11
+00:00:12,399 --> 00:00:13,870
+from millions of drops at once
+
+12
+00:00:13,870 --> 00:00:15,073
+painting one full arc
+
+13
+00:00:15,273 --> 00:00:16,670
+That's why the sun is behind you
+
+14
+00:00:16,670 --> 00:00:17,970
+and the rain is in front
+
+15
+00:00:18,170 --> 00:00:20,102
+Every white ray hides seven colors!

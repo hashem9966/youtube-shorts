@@ -1,0 +1,81 @@
+{
+ "ar": {
+  "title": "كيف يتكوّن قوس قزح؟ ضوء أبيض يخفي 7 ألوان",
+  "cover_text": "سر القطرة",
+  "description": "كيف يتكوّن قوس قزح؟ ضوء الشمس الأبيض يخفي ألوانًا كثيرة، وكل قطرة مطر تعمل مثل منشور زجاجي صغير: يدخلها الضوء فينكسر، وكل لون ينكسر بزاوية مختلفة فتنفصل الألوان.\nثم يرتد الضوء داخل القطرة ويخرج نحو عينيك، ومن ملايين القطرات معًا ترى قوسًا كاملًا. ولهذا تكون الشمس خلفك والمطر أمامك.\n\n#علوم #فيزياء #shorts",
+  "tags": [
+   "كيف يتكون قوس قزح",
+   "قوس قزح",
+   "ألوان قوس قزح",
+   "انكسار الضوء",
+   "المنشور الزجاجي",
+   "قطرة المطر",
+   "تحليل الضوء",
+   "فيزياء",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "متى آخر مرة رأيت قوس قزح؟ 🌈👇"
+ },
+ "en": {
+  "title": "Why Rainbows Have 7 Colors",
+  "cover_text": "The raindrop secret",
+  "description": "How does a rainbow form? White sunlight hides many colors. Every raindrop works like a tiny glass prism: light enters and bends, and each color bends a different amount, so the colors split apart.\nThe light bounces off the back of the drop and heads to your eyes; millions of drops together paint the full arc. That's why the sun is behind you and the rain in front.\n\n#science #physics #shorts",
+  "tags": [
+   "how rainbows form",
+   "rainbow",
+   "rainbow colors",
+   "why rainbows have 7 colors",
+   "refraction",
+   "prism",
+   "raindrop",
+   "light dispersion",
+   "physics",
+   "science shorts"
+  ],
+  "first_comment": "When did you last see a rainbow? 🌈👇"
+ },
+ "hooks": [
+  {
+   "ar": "ضوء الشمس الأبيض يخفي سبعة ألوان! كيف؟",
+   "en": "Your sunlight hides 7 colors you never see. How?",
+   "score": 69,
+   "used": true
+  },
+  {
+   "en": "Millions of raindrops paint your 1 rainbow. How?",
+   "score": 53
+  },
+  {
+   "en": "A rainbow is 1 color split into 7. How?",
+   "score": 47
+  },
+  {
+   "en": "You only see a rainbow with the sun behind you. Why?",
+   "score": 47
+  },
+  {
+   "en": "Every raindrop is a tiny glass prism. How?",
+   "score": 37
+  }
+ ],
+ "test": "strong pattern: everyday 'how' question about something everyone has seen, with a number",
+ "facts": [
+  {
+   "claim": "Light refracts entering a raindrop, reflects off the back, refracts again leaving",
+   "source": "UK Met Office, How are rainbows formed; HyperPhysics (GSU)"
+  },
+  {
+   "claim": "Each color bends a different amount (dispersion), like a prism",
+   "source": "UK Met Office; NWS Flagstaff, Rainbow"
+  },
+  {
+   "claim": "Rainbow is seen with the sun behind the observer, ~42° from the antisolar point",
+   "source": "HyperPhysics; Univ. of Washington Atmospheric Sciences notes"
+  },
+  {
+   "claim": "Seven colors (red to violet) is the traditional naming of a continuous spectrum",
+   "source": "Encyclopaedia Britannica, rainbow"
+  }
+ ]
+}

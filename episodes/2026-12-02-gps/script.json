@@ -1,0 +1,212 @@
+{
+ "title": "كيف يعمل الـGPS في جوالك؟ سر الأقمار الأربعة",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+5%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "جوالك يسأل أربعة أقمار",
+   "tts": "جَوّالُكَ يَسْأَلُ أرْبَعَةَ أقْمار",
+   "at": [
+    0.2,
+    1.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "ويعرف أين أنت بالضبط!",
+   "tts": "ويَعْرِفُ أيْنَ أنْتَ بِالضَّبْط!",
+   "at": [
+    1.6,
+    2.9
+   ]
+  },
+  {
+   "caption": "كيف؟",
+   "tts": "كَيْف؟",
+   "at": [
+    2.9,
+    4.2
+   ],
+   "pause_before": 0.25
+  },
+  {
+   "caption": "فوقنا أكثر من ثلاثين قمرًا",
+   "tts": "فَوْقَنا أكْثَرُ مِنْ ثَلاثينَ قَمَرًا",
+   "at": [
+    4.4,
+    6.2
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "على ارتفاع عشرين ألف كيلومتر",
+   "tts": "عَلى ارْتِفاعِ عِشْرينَ ألْفَ كيلومِتْر",
+   "at": [
+    6.2,
+    8.2
+   ]
+  },
+  {
+   "caption": "وكل قمر يبث الوقت باستمرار",
+   "tts": "وكُلُّ قَمَرٍ يَبُثُّ الوَقْتَ بِاسْتِمْرار",
+   "at": [
+    8.2,
+    10.4
+   ]
+  },
+  {
+   "caption": "جوالك يستقبل الإشارة فقط",
+   "tts": "جَوّالُكَ يَسْتَقْبِلُ الإشارَةَ فَقَط",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "ويحسب كم تأخرت في الطريق",
+   "tts": "ويَحْسِبُ كَمْ تَأَخَّرَتْ في الطَّريق",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "فيعرف بعده عن القمر",
+   "tts": "فَيَعْرِفُ بُعْدَهُ عَنِ القَمَر",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "قمر واحد يضعك على دائرة",
+   "tts": "قَمَرٌ واحِدٌ يَضَعُكَ عَلى دائِرَة",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "ومع قمر ثانٍ وثالث",
+   "tts": "ومَعَ قَمَرٍ ثانٍ وثالِث",
+   "at": [
+    18.8,
+    20.6
+   ]
+  },
+  {
+   "caption": "تلتقي الدوائر في نقطة… أنت!",
+   "tts": "تَلْتَقي الدَّوائِرُ في نُقْطَة، أنْت!",
+   "at": [
+    20.6,
+    23.0
+   ]
+  },
+  {
+   "caption": "والقمر الرابع يضبط الساعة",
+   "tts": "والقَمَرُ الرّابِعُ يَضْبِطُ السّاعَة",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فيصبح الخطأ أمتارًا قليلة",
+   "tts": "فَيُصْبِحُ الخَطَأُ أمْتارًا قَليلَة",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "جوالك لا يرسل شيئًا… بل يستمع!",
+   "tts": "جَوّالُكَ لا يُرْسِلُ شَيْئًا، بَلْ يَسْتَمِع!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "pop": [
+   1.7,
+   2.95,
+   4.5,
+   6.3,
+   12.7,
+   17.1,
+   18.9,
+   23.3,
+   27.1
+  ],
+  "ding": [
+   21.0,
+   25.2
+  ]
+ },
+ "en": {
+  "title": "How GPS Finds Your Phone: 4 Satellites",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "Your phone asks four satellites"
+   },
+   {
+    "caption": "and knows exactly where you are!"
+   },
+   {
+    "caption": "How?"
+   },
+   {
+    "caption": "Over thirty satellites circle above"
+   },
+   {
+    "caption": "twenty thousand kilometers up"
+   },
+   {
+    "caption": "each one broadcasting the time"
+   },
+   {
+    "caption": "Your phone only listens"
+   },
+   {
+    "caption": "and measures how late the signal is"
+   },
+   {
+    "caption": "That gives its distance"
+   },
+   {
+    "caption": "One satellite puts you on a circle"
+   },
+   {
+    "caption": "add a second and a third"
+   },
+   {
+    "caption": "and the circles meet at you!"
+   },
+   {
+    "caption": "The fourth one fixes the clock"
+   },
+   {
+    "caption": "so the error shrinks to meters"
+   },
+   {
+    "caption": "Your phone sends nothing, it listens!"
+   }
+  ]
+ }
+}

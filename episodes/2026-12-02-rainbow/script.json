@@ -1,0 +1,214 @@
+{
+ "title": "كيف يتكوّن قوس قزح؟ ضوء أبيض يخفي 7 ألوان",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+5%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "ضوء الشمس الأبيض",
+   "tts": "ضَوْءُ الشَّمْسِ الأبْيَض",
+   "at": [
+    0.2,
+    1.5
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "يخفي سبعة ألوان!",
+   "tts": "يُخْفي سَبْعَةَ ألْوان!",
+   "at": [
+    1.5,
+    2.9
+   ]
+  },
+  {
+   "caption": "كيف؟",
+   "tts": "كَيْف؟",
+   "at": [
+    2.9,
+    4.2
+   ],
+   "pause_before": 0.25
+  },
+  {
+   "caption": "كل قطرة مطر",
+   "tts": "كُلُّ قَطْرَةِ مَطَر",
+   "at": [
+    4.4,
+    5.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "تعمل مثل منشور زجاجي",
+   "tts": "تَعْمَلُ مِثْلَ مَنْشورٍ زُجاجِيّ",
+   "at": [
+    5.8,
+    8.0
+   ]
+  },
+  {
+   "caption": "يدخلها الضوء فينكسر",
+   "tts": "يَدْخُلُها الضَّوْءُ فَيَنْكَسِر",
+   "at": [
+    8.0,
+    10.4
+   ]
+  },
+  {
+   "caption": "وكل لون ينكسر بزاوية مختلفة",
+   "tts": "وكُلُّ لَوْنٍ يَنْكَسِرُ بِزاوِيَةٍ مُخْتَلِفَة",
+   "at": [
+    10.6,
+    12.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فتنفصل الألوان",
+   "tts": "فَتَنْفَصِلُ الألْوان",
+   "at": [
+    12.8,
+    14.6
+   ]
+  },
+  {
+   "caption": "ثم يرتد الضوء داخل القطرة",
+   "tts": "ثُمَّ يَرْتَدُّ الضَّوْءُ داخِلَ القَطْرَة",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "ويخرج نحو عينيك",
+   "tts": "ويَخْرُجُ نَحْوَ عَيْنَيْك",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "من ملايين القطرات معًا",
+   "tts": "مِنْ مَلايينِ القَطَراتِ مَعًا",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "فترى قوسًا كاملًا",
+   "tts": "فَتَرى قَوْسًا كامِلًا",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "ولهذا تكون الشمس خلفك",
+   "tts": "ولِهذا تَكونُ الشَّمْسُ خَلْفَك",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "والمطر أمامك",
+   "tts": "والمَطَرُ أمامَك",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "في كل شعاع أبيض… سبعة ألوان!",
+   "tts": "في كُلِّ شُعاعٍ أبْيَض، سَبْعَةُ ألْوان!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "pop": [
+   1.6,
+   2.95,
+   4.5,
+   8.1,
+   12.9,
+   17.1,
+   23.3,
+   27.1
+  ],
+  "ding": [
+   21.0
+  ],
+  "spark": [
+   1.8,
+   13.0
+  ]
+ },
+ "en": {
+  "title": "Why Rainbows Have 7 Colors",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "White sunlight"
+   },
+   {
+    "caption": "hides seven colors inside!"
+   },
+   {
+    "caption": "How?"
+   },
+   {
+    "caption": "Every raindrop"
+   },
+   {
+    "caption": "works like a tiny glass prism"
+   },
+   {
+    "caption": "Light enters and bends"
+   },
+   {
+    "caption": "Each color bends a different amount"
+   },
+   {
+    "caption": "so the colors split apart"
+   },
+   {
+    "caption": "then bounce off the drop's back"
+   },
+   {
+    "caption": "and head toward your eyes"
+   },
+   {
+    "caption": "from millions of drops at once"
+   },
+   {
+    "caption": "painting one full arc"
+   },
+   {
+    "caption": "That's why the sun is behind you"
+   },
+   {
+    "caption": "and the rain is in front"
+   },
+   {
+    "caption": "Every white ray hides seven colors!"
+   }
+  ]
+ }
+}
