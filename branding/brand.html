@@ -125,21 +125,34 @@ function storyBanner(){const W2=2560,H2=1440;C2.width=W2;C2.height=H2;
   X.direction='rtl';X.font='800 58px Cairo';X.strokeText('لكل شيء حولك قصة… نحكيها في أقل من دقيقة',W2/2,cy+135);X.fillStyle=D;X.fillText('لكل شيء حولك قصة… نحكيها في أقل من دقيقة',W2/2,cy+135);
   X.restore();
 }
+function peak(px,py,w,base,c1,c2,snow){X.save();X.beginPath();X.moveTo(px-w,base);X.lineTo(px-w*.35,py+(base-py)*.3);X.lineTo(px,py);X.lineTo(px+w*.3,py+(base-py)*.25);X.lineTo(px+w,base);X.closePath();
+  const g=X.createLinearGradient(0,py,0,base);g.addColorStop(0,c1);g.addColorStop(1,c2);X.fillStyle=g;X.fill();
+  if(snow){const k=.22;X.beginPath();X.moveTo(px,py);X.lineTo(px-w*.35*k/.3,py+(base-py)*k);X.lineTo(px-w*.12,py+(base-py)*.17);X.lineTo(px,py+(base-py)*.24);X.lineTo(px+w*.1,py+(base-py)*.16);X.lineTo(px+w*.3*k/.25,py+(base-py)*k);X.closePath();X.fillStyle='#F4F7FB';X.fill()}X.restore()}
 function storyAvatar(){const S=800;C2.width=C2.height=S;
-  // sky: night at the top, warm sunset at the horizon
   let g=X.createLinearGradient(0,0,0,S);g.addColorStop(0,'#0A1230');g.addColorStop(.38,'#2E2458');g.addColorStop(.62,'#B4503E');g.addColorStop(.78,'#F29A45');g.addColorStop(1,'#F6B860');X.fillStyle=g;X.fillRect(0,0,S,S);
   for(let i=0;i<70;i++){const x=rnd(i+3)*S,y=rnd(i+71)*360;X.fillStyle=`rgba(255,255,255,${.2+rnd(i)*.6})`;X.beginPath();X.arc(x,y,1+rnd(i+5)*2.2,0,7);X.fill()}
-  // big setting sun with the pumpjack silhouette in front of it
-  sunDisc(400,610,175);
-  rainbowArc(400,640,330,17,.8);
-  moon(600,175,48);
-  sat2(205,170,.4,-.3);
-  X.save();X.strokeStyle='rgba(34,195,166,.55)';X.lineWidth=4;X.setLineDash([10,10]);X.beginPath();X.moveTo(215,195);X.lineTo(265,330);X.stroke();X.restore();
-  // golden curiosity trail: from the pump, over the rainbow, to the moon
-  X.save();X.strokeStyle='rgba(255,210,110,.85)';X.lineWidth=7;X.setLineDash([2,16]);X.lineCap='round';X.beginPath();X.moveTo(330,470);X.quadraticCurveTo(420,240,560,215);X.stroke();X.restore();
-  dune(S,S,640,22,.011,0.9,'#B8743A','#7A4424');
-  pumpjack(395,672,.78,1.0,'#1E0F0C');
-  dune(S,S,720,20,.013,3.4,'#6E3A1C','#2A160D');
+  sunDisc(420,600,150);
+  moon(610,170,46);sat2(330,120,.36,-.3);
+  X.save();X.strokeStyle='rgba(34,195,166,.55)';X.lineWidth=4;X.setLineDash([10,10]);X.beginPath();X.moveTo(340,145);X.lineTo(390,260);X.stroke();X.restore();
+  // mountains: snowy peak on the left (with a waterfall), a lower one on the right
+  peak(640,380,300,660,'#4A3E6E','#2A2346',false);
+  peak(215,250,330,680,'#5B6B85','#2A3450',true);
+  // waterfall pouring over a rock ledge on the left mountain
+  const wx=270,wt=440,wb=645;
+  X.save();X.fillStyle='#232B42';X.beginPath();X.moveTo(wx-60,wt+6);X.quadraticCurveTo(wx,wt-28,wx+62,wt+4);X.lineTo(wx+50,wt+22);X.lineTo(wx-50,wt+22);X.closePath();X.fill();X.restore();
+  X.save();const wg=X.createLinearGradient(0,wt,0,wb);wg.addColorStop(0,'rgba(215,240,255,.98)');wg.addColorStop(1,'rgba(110,190,250,.92)');X.fillStyle=wg;
+  X.beginPath();X.moveTo(wx-38,wt);X.quadraticCurveTo(wx-8,wt-14,wx+38,wt);X.bezierCurveTo(wx+50,wt+20,wx+44,wt+40,wx+42,wt+60);X.lineTo(wx+52,wb);X.lineTo(wx-52,wb);X.lineTo(wx-40,wt+60);X.bezierCurveTo(wx-42,wt+40,wx-48,wt+20,wx-38,wt);X.closePath();X.fill();
+  X.strokeStyle='rgba(255,255,255,.75)';X.lineWidth=3;X.lineCap='round';for(let i=0;i<6;i++){const f=-1+i*.4;X.beginPath();X.moveTo(wx+f*30,wt+12+rnd(i)*20);X.lineTo(wx+f*44,wb-14-rnd(i+4)*40);X.stroke()}X.restore();
+  glow(wx,wb,110,'rgba(235,248,255,.85)',1);
+  X.save();X.fillStyle='rgba(255,255,255,.92)';[[-46,0,16],[-22,-6,20],[4,-2,22],[30,-6,18],[52,2,14],[-8,8,16],[22,8,14]].forEach(([u,v,r])=>{X.beginPath();X.arc(wx+u,wb+v,r,0,7);X.fill()});X.restore();
+  dune(S,S,650,20,.011,0.9,'#B8743A','#7A4424');
+  // river from the waterfall winding to the front
+  X.save();X.beginPath();X.moveTo(wx-50,652);X.bezierCurveTo(360,690,180,740,330,800);X.lineTo(470,800);X.bezierCurveTo(300,740,470,690,wx+50,650);X.closePath();
+  const rg=X.createLinearGradient(0,650,0,800);rg.addColorStop(0,'#7FC8FF');rg.addColorStop(1,'#2F7FD0');X.fillStyle=rg;X.fill();
+  X.strokeStyle='rgba(255,255,255,.55)';X.lineWidth=4;X.lineCap='round';[[300,680,330,684],[280,715,310,720],[330,752,370,758]].forEach(([a1,b1,a2,b2])=>{X.beginPath();X.moveTo(a1,b1);X.lineTo(a2,b2);X.stroke()});X.restore();
+  pumpjack(540,690,.62,1.0,'#1E0F0C');
+  // golden curiosity trail: pump → mountain → moon
+  X.save();X.strokeStyle='rgba(255,210,110,.85)';X.lineWidth=7;X.setLineDash([2,16]);X.lineCap='round';X.beginPath();X.moveTo(470,520);X.quadraticCurveTo(470,300,570,215);X.stroke();X.restore();
 }
 window.ready.then(()=>{KIND==='avatar'?avatar():KIND==='story'?storyBanner():KIND==='story-avatar'?storyAvatar():banner();window.done=true});
 </script></body></html>
