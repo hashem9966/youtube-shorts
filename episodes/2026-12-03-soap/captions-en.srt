@@ -1,0 +1,59 @@
+1
+00:00:00,150 --> 00:00:01,248
+One tiny molecule
+
+2
+00:00:01,248 --> 00:00:02,691
+pulls grease off your hands!
+
+3
+00:00:02,691 --> 00:00:03,133
+How?
+
+4
+00:00:03,333 --> 00:00:04,755
+Water and oil don't mix
+
+5
+00:00:04,755 --> 00:00:06,570
+so water just slides over grease
+
+6
+00:00:06,570 --> 00:00:07,690
+and leaves it behind
+
+7
+00:00:07,890 --> 00:00:09,487
+A soap molecule has two ends
+
+8
+00:00:09,487 --> 00:00:10,617
+a head that loves water
+
+9
+00:00:10,617 --> 00:00:12,085
+and a tail that loves grease
+
+10
+00:00:12,285 --> 00:00:13,666
+The tails dig into the grease
+
+11
+00:00:13,666 --> 00:00:15,007
+surrounding it on every side
+
+12
+00:00:15,007 --> 00:00:16,427
+trapping it in a tiny ball
+
+13
+00:00:16,627 --> 00:00:17,796
+The heads hold on to water
+
+14
+00:00:17,796 --> 00:00:19,396
+so water carries the ball away
+
+15
+00:00:19,596 --> 00:00:21,252
+Soap bridges water and grease!

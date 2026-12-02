@@ -1,0 +1,214 @@
+{
+ "title": "كيف تحس شاشة الجوال بلمستك؟ شرح في 34 ثانية",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+5%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "القلم العادي لا يعمل على جوالك",
+   "tts": "القَلَمُ العادِيُّ لا يَعْمَلُ عَلى جَوّالِك",
+   "at": [
+    0.2,
+    1.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "لكن إصبعك يعمل!",
+   "tts": "لكِنَّ إصْبَعَكَ يَعْمَل!",
+   "at": [
+    1.6,
+    2.9
+   ]
+  },
+  {
+   "caption": "لماذا؟",
+   "tts": "لِماذا؟",
+   "at": [
+    2.9,
+    4.2
+   ],
+   "pause_before": 0.25
+  },
+  {
+   "caption": "تحت الزجاج شبكة خطوط شفافة",
+   "tts": "تَحْتَ الزُّجاجِ شَبَكَةُ خُطوطٍ شَفّافَة",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "تحمل شحنة كهربائية صغيرة",
+   "tts": "تَحْمِلُ شُحْنَةً كَهْرَبائِيَّةً صَغيرَة",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "والجوال يقيسها باستمرار",
+   "tts": "والجَوّالُ يَقيسُها بِاسْتِمْرار",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "جسمك يوصل الكهرباء",
+   "tts": "جِسْمُكَ يوصِلُ الكَهْرَباء",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فعندما تلمس الشاشة",
+   "tts": "فَعِنْدَما تَلْمِسُ الشّاشَة",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "يسحب إصبعك جزءًا من الشحنة",
+   "tts": "يَسْحَبُ إصْبَعُكَ جُزْءًا مِنَ الشُّحْنَة",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "الجوال يرى أين تغيرت الشحنة",
+   "tts": "الجَوّالُ يَرى أيْنَ تَغَيَّرَتِ الشُّحْنَة",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فيعرف مكان إصبعك بالضبط",
+   "tts": "فَيَعْرِفُ مَكانَ إصْبَعِكَ بِالضَّبْط",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "ويستجيب في لحظة",
+   "tts": "ويَسْتَجيبُ في لَحْظَة",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "القلم البلاستيكي لا يوصل الكهرباء",
+   "tts": "القَلَمُ البلاسْتيكِيُّ لا يوصِلُ الكَهْرَباء",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "ولهذا لا تعمل القفازات العادية",
+   "tts": "ولِهذا لا تَعْمَلُ القُفّازاتُ العادِيَّة",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "شاشتك تحس بكهرباء جسمك!",
+   "tts": "شاشَتُكَ تُحِسُّ بِكَهْرَباءِ جِسْمِك!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "pop": [
+   1.7,
+   2.95,
+   4.5,
+   10.7,
+   12.7,
+   17.1,
+   23.3,
+   27.1
+  ],
+  "ding": [
+   15.0,
+   19.0
+  ],
+  "spark": [
+   6.5
+  ]
+ },
+ "en": {
+  "title": "How a Touchscreen Works in 24 Seconds",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "A normal pen won't work on screens"
+   },
+   {
+    "caption": "but your finger does!"
+   },
+   {
+    "caption": "Why?"
+   },
+   {
+    "caption": "Under the glass: a clear grid"
+   },
+   {
+    "caption": "holding a tiny electric charge"
+   },
+   {
+    "caption": "that the phone measures nonstop"
+   },
+   {
+    "caption": "Your body conducts electricity"
+   },
+   {
+    "caption": "so when you touch the screen"
+   },
+   {
+    "caption": "your finger pulls away some charge"
+   },
+   {
+    "caption": "The phone spots where it changed"
+   },
+   {
+    "caption": "so it knows exactly where you are"
+   },
+   {
+    "caption": "and reacts in an instant"
+   },
+   {
+    "caption": "A plastic pen doesn't conduct"
+   },
+   {
+    "caption": "that's why normal gloves fail too"
+   },
+   {
+    "caption": "Your screen feels your body's electricity!"
+   }
+  ]
+ }
+}

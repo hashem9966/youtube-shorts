@@ -1,0 +1,77 @@
+{
+ "ar": {
+  "title": "كيف ينظّف الصابون الدهون؟ جزيء واحد بطرفين",
+  "cover_text": "فخّ صغير!",
+  "description": "كيف ينظّف الصابون الدهون؟ الماء والزيت لا يختلطان، فالماء وحده يمر فوق الدهون ولا يزيلها. جزيء الصابون له طرفان: رأس يحب الماء وذيل يحب الدهون.\nالذيول تنغرس في الدهون وتحاصرها فتصبح كرة صغيرة، والرؤوس تمسك بالماء فيحملها بعيدًا. الصابون جسر بين الماء والدهون!\n\n#علوم #كيمياء #shorts",
+  "tags": [
+   "كيف ينظف الصابون",
+   "الصابون",
+   "لماذا نغسل بالصابون",
+   "الماء والزيت",
+   "جزيء الصابون",
+   "إزالة الدهون",
+   "المذيلات",
+   "كيمياء",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "هل تغسل يديك بالماء فقط أحيانًا؟ بعد هذا الفيديو؟ 😄👇"
+ },
+ "en": {
+  "title": "Soap vs Grease: How 1 Molecule Wins",
+  "cover_text": "Tiny trap!",
+  "description": "How does soap remove grease? Water and oil don't mix, so water alone just slides over grease. A soap molecule has two ends: a head that loves water and a tail that loves grease.\nThe tails dig into the grease and wrap it into a tiny ball, while the heads hold on to water, so the rinse carries it away. Soap bridges water and grease!\n\n#science #chemistry #shorts",
+  "tags": [
+   "how soap works",
+   "how soap removes grease",
+   "why water can't remove oil",
+   "soap molecule",
+   "micelle",
+   "hydrophilic hydrophobic",
+   "handwashing science",
+   "chemistry",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "Be honest: do you ever rinse with just water? 😄👇"
+ },
+ "hooks": [
+  {
+   "ar": "جزيء صغير جدًا يسحب الدهون من يديك! كيف؟",
+   "en": "1 tiny molecule pulls grease off your hands. How?",
+   "score": 51,
+   "used": true
+  },
+  {
+   "en": "Every soap molecule has 2 enemies inside it. How?",
+   "score": 44
+  },
+  {
+   "en": "Your soap grabs grease with millions of tiny hands. How?",
+   "score": 44
+  },
+  {
+   "en": "Water alone can't wash away grease. So what does soap do?",
+   "score": 38
+  },
+  {
+   "en": "Rinse oil with water and nothing happens. Why?",
+   "score": 37
+  }
+ ],
+ "test": "strong pattern: everyday 'how' question about something in every home",
+ "facts": [
+  {
+   "claim": "Water and oil don't mix; water alone doesn't remove grease",
+   "source": "OpenStax Organic Chemistry 27.2 Soap; Britannica, How does soap work?"
+  },
+  {
+   "claim": "Soap molecule: ionic water-loving (hydrophilic) head, long grease-loving (hydrophobic) tail",
+   "source": "OpenStax 27.2; Britannica"
+  },
+  {
+   "claim": "Tails cluster around grease forming micelles; heads face the water, which rinses them away",
+   "source": "OpenStax 27.2; Britannica"
+  }
+ ]
+}

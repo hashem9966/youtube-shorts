@@ -1,0 +1,59 @@
+1
+00:00:00,150 --> 00:00:01,850
+A normal pen won't work on screens
+
+2
+00:00:01,850 --> 00:00:02,873
+but your finger does!
+
+3
+00:00:02,873 --> 00:00:03,353
+Why?
+
+4
+00:00:03,553 --> 00:00:05,250
+Under the glass: a clear grid
+
+5
+00:00:05,250 --> 00:00:06,813
+holding a tiny electric charge
+
+6
+00:00:06,813 --> 00:00:08,384
+that the phone measures nonstop
+
+7
+00:00:08,584 --> 00:00:10,200
+Your body conducts electricity
+
+8
+00:00:10,200 --> 00:00:11,271
+so when you touch the screen
+
+9
+00:00:11,271 --> 00:00:12,878
+your finger pulls away some charge
+
+10
+00:00:13,078 --> 00:00:14,526
+The phone spots where it changed
+
+11
+00:00:14,526 --> 00:00:16,062
+so it knows exactly where you are
+
+12
+00:00:16,062 --> 00:00:17,328
+and reacts in an instant
+
+13
+00:00:17,528 --> 00:00:19,072
+A plastic pen doesn't conduct
+
+14
+00:00:19,072 --> 00:00:20,809
+that's why normal gloves fail too
+
+15
+00:00:21,009 --> 00:00:23,025
+Your screen feels your body's electricity!

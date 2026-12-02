@@ -1,0 +1,213 @@
+{
+ "title": "كيف ينظّف الصابون الدهون؟ جزيء واحد بطرفين",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+5%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "جزيء صغير جدًا",
+   "tts": "جُزَيْءٌ صَغيرٌ جِدًّا",
+   "at": [
+    0.2,
+    1.5
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "يسحب الدهون من يديك!",
+   "tts": "يَسْحَبُ الدُّهونَ مِنْ يَدَيْك!",
+   "at": [
+    1.5,
+    2.9
+   ]
+  },
+  {
+   "caption": "كيف؟",
+   "tts": "كَيْف؟",
+   "at": [
+    2.9,
+    4.2
+   ],
+   "pause_before": 0.25
+  },
+  {
+   "caption": "الماء والزيت لا يختلطان",
+   "tts": "الماءُ والزَّيْتُ لا يَخْتَلِطان",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فالماء وحده يمر فوق الدهون",
+   "tts": "فَالماءُ وَحْدَهُ يَمُرُّ فَوْقَ الدُّهون",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "ولا يزيلها",
+   "tts": "ولا يُزيلُها",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "جزيء الصابون له طرفان",
+   "tts": "جُزَيْءُ الصّابونِ لَهُ طَرَفان",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "رأس يحب الماء",
+   "tts": "رَأْسٌ يُحِبُّ الماء",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "وذيل يحب الدهون",
+   "tts": "وذَيْلٌ يُحِبُّ الدُّهون",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "الذيول تنغرس في الدهون",
+   "tts": "الذُّيولُ تَنْغَرِسُ في الدُّهون",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "وتحاصرها من كل جهة",
+   "tts": "وتُحاصِرُها مِنْ كُلِّ جِهَة",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "فتصبح كرة صغيرة",
+   "tts": "فَتُصْبِحُ كُرَةً صَغيرَة",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "والرؤوس تمسك بالماء",
+   "tts": "والرُّؤوسُ تُمْسِكُ بِالماء",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فيحمل الماء الكرة بعيدًا",
+   "tts": "فَيَحْمِلُ الماءُ الكُرَةَ بَعيدًا",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "الصابون جسر بين الماء والدهون!",
+   "tts": "الصّابونُ جِسْرٌ بَيْنَ الماءِ والدُّهون!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "pop": [
+   1.6,
+   2.95,
+   4.5,
+   10.7,
+   12.7,
+   14.7,
+   17.1,
+   21.0,
+   23.3,
+   27.1
+  ],
+  "ding": [
+   22.4,
+   26.0
+  ]
+ },
+ "en": {
+  "title": "Soap vs Grease: How 1 Molecule Wins",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "One tiny molecule"
+   },
+   {
+    "caption": "pulls grease off your hands!"
+   },
+   {
+    "caption": "How?"
+   },
+   {
+    "caption": "Water and oil don't mix"
+   },
+   {
+    "caption": "so water just slides over grease"
+   },
+   {
+    "caption": "and leaves it behind"
+   },
+   {
+    "caption": "A soap molecule has two ends"
+   },
+   {
+    "caption": "a head that loves water"
+   },
+   {
+    "caption": "and a tail that loves grease"
+   },
+   {
+    "caption": "The tails dig into the grease"
+   },
+   {
+    "caption": "surrounding it on every side"
+   },
+   {
+    "caption": "trapping it in a tiny ball"
+   },
+   {
+    "caption": "The heads hold on to water"
+   },
+   {
+    "caption": "so water carries the ball away"
+   },
+   {
+    "caption": "Soap bridges water and grease!"
+   }
+  ]
+ }
+}

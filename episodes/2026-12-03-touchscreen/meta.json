@@ -1,0 +1,77 @@
+{
+ "ar": {
+  "title": "كيف تحس شاشة الجوال بلمستك؟ شرح في 34 ثانية",
+  "cover_text": "إصبعك موصل!",
+  "description": "لماذا لا يعمل القلم العادي على شاشة جوالك بينما يعمل إصبعك؟ تحت الزجاج شبكة خطوط شفافة تحمل شحنة كهربائية صغيرة، والجوال يقيسها باستمرار.\nجسمك يوصل الكهرباء، فعندما تلمس الشاشة يسحب إصبعك جزءًا من الشحنة، فيعرف الجوال مكانه بالضبط. والقلم البلاستيكي والقفازات العادية لا توصل الكهرباء، فلا تعمل.\n\n#علوم #تقنية #shorts",
+  "tags": [
+   "كيف تعمل شاشة اللمس",
+   "شاشة اللمس",
+   "شاشة الجوال",
+   "لماذا لا يعمل القلم على الشاشة",
+   "القفازات وشاشة اللمس",
+   "الشاشة السعوية",
+   "كهرباء الجسم",
+   "تقنية",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "هل جربت تستخدم جوالك وأنت لابس قفازات؟ 🧤👇"
+ },
+ "en": {
+  "title": "How a Touchscreen Works in 24 Seconds",
+  "cover_text": "Your finger conducts!",
+  "description": "Why won't a normal pen work on your phone when your finger does? Under the glass is a clear grid holding a tiny electric charge that the phone measures nonstop.\nYour body conducts electricity, so a touch pulls away some charge and the phone spots exactly where. Plastic pens and normal gloves don't conduct, so the screen ignores them.\n\n#science #tech #shorts",
+  "tags": [
+   "how touchscreens work",
+   "capacitive touchscreen",
+   "why gloves don't work on phones",
+   "why pen doesn't work on phone",
+   "touch screen grid",
+   "phone screen",
+   "body electricity",
+   "technology",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "Ever tried texting with gloves on? 🧤👇"
+ },
+ "hooks": [
+  {
+   "ar": "القلم العادي لا يعمل على جوالك، لكن إصبعك يعمل! لماذا؟",
+   "en": "A pen won't work on your phone, but 1 finger does. Why?",
+   "score": 56,
+   "used": true
+  },
+  {
+   "en": "Your phone screen is a hidden grid of 1000s of wires. How?",
+   "score": 54
+  },
+  {
+   "en": "Your screen feels the electricity in your body. How?",
+   "score": 47
+  },
+  {
+   "en": "Your finger steals a tiny charge from your screen. How?",
+   "score": 47
+  },
+  {
+   "en": "Wear gloves and your phone ignores you. Why?",
+   "score": 46
+  }
+ ],
+ "test": "new test: technology topic again (after GPS) with a contrast hook (pen vs finger)",
+ "facts": [
+  {
+   "claim": "Capacitive screens have a transparent electrode grid that holds a small charge, measured continuously",
+   "source": "MIT Engineering, How do touch-sensitive screens work?; Wikipedia, Capacitive sensing"
+  },
+  {
+   "claim": "The body conducts; a finger changes the charge/capacitance where it touches, and the phone locates the change",
+   "source": "MIT Engineering; TechTarget, capacitive touch screen"
+  },
+  {
+   "claim": "Insulators (plastic pen, ordinary gloves) don't change the capacitance, so the screen doesn't respond",
+   "source": "Wikipedia, Capacitive sensing; MIT Engineering"
+  }
+ ]
+}
