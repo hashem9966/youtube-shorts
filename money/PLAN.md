@@ -28,12 +28,12 @@ The owner's goal is at least $5,000 a month from YouTube ads. Nothing here is gu
 ## First 10 videos (verify every fact at production time)
 | # | Working title | Hook idea |
 |---|---|---|
-| 1 | How Credit Card Companies Make Money (Even If You Pay in Full) | "You never pay interest, yet they still profit from you." |
-| 2 | Why Prices Never Go Back Down | A $1 coffee becomes $5 over the years: where does the money go? |
+| 1 | ✅ How Credit Card Companies Make Money (Even If You Pay in Full) | "You never pay interest, yet they still profit from you." |
+| 2 | ✅ Why Prices Never Go Back Down | A $1 coffee becomes $5 over the years: where does the money go? |
 | 3 | How Banks Create Money Out of Thin Air | Most money is not printed; it is created when banks lend. |
 | 4 | How Airlines Really Make Money (It's Not Flights) | Loyalty points can be worth more than the planes. |
-| 5 | Why Countries Can't Just Print More Money | Hyperinflation stories, told with simple animated charts. |
-| 6 | How "Buy Now, Pay Later" Makes Money | 0% interest, so who pays? |
+| 5b | Why Countries Can't Just Print More Money | Hyperinflation stories, told with simple animated charts. |
+| 5 | How "Buy Now, Pay Later" Makes Money (moved up) | 0% interest, so who pays? |
 | 7 | How Supermarkets Get You to Spend More | Store layout and pricing psychology. |
 | 8 | How Gulf Countries Fund Themselves With No Income Tax | Oil, sovereign funds and fees. |
 | 9 | How the Stock Market Actually Works | From an IPO to your app, in plain steps. |
