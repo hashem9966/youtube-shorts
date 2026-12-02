@@ -37,6 +37,10 @@
 | 2026-12-02 | قوس قزح (إنجليزي) | Why Rainbows Have 7 Colors | episodes/2026-12-02-rainbow/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-7720637443871585033 | مجدول 2/12 15:30 |
 | 2026-12-02 | GPS (عربي) | كيف يعمل الـGPS في جوالك؟ سر الأقمار الأربعة | episodes/2026-12-02-gps/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=7050797435706753931 | مجدول 2/12 18:00 |
 | 2026-12-02 | GPS (إنجليزي) | How GPS Finds Your Phone: 4 Satellites | episodes/2026-12-02-gps/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=1749323724623138186 | مجدول 2/12 21:00 |
+| 2026-12-03 | الصابون (عربي) | كيف ينظّف الصابون الدهون؟ جزيء واحد بطرفين | episodes/2026-12-03-soap/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=2799614651622769202 | مجدول 3/12 13:00 |
+| 2026-12-03 | الصابون (إنجليزي) | Soap vs Grease: How 1 Molecule Wins | episodes/2026-12-03-soap/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-8340653971674019301 | مجدول 3/12 15:30 |
+| 2026-12-03 | شاشة اللمس (عربي) | كيف تحس شاشة الجوال بلمستك؟ شرح في 34 ثانية | episodes/2026-12-03-touchscreen/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=6736422889817984516 | مجدول 3/12 18:00 |
+| 2026-12-03 | شاشة اللمس (إنجليزي) | How a Touchscreen Works in 24 Seconds | episodes/2026-12-03-touchscreen/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-9031208116611037882 | مجدول 3/12 21:00 |
 
 ## أرقام القناة اليومية
 | التاريخ | المشتركين | مشاهدات ٢٤ ساعة | مشاهدات ٧ أيام | أفضل فيديو | ملاحظة |
@@ -54,3 +58,4 @@
 | 2026-11-29 | 8 | غير متاح في Metricool | غير متاح | — | لا أرقام مشاهدة بعد. مشكلة GitHub حُلّت بإضافة howmoneymovessa-debug كمتعاون. |
 | 2026-11-30 | 8 | غير متاح في Metricool | غير متاح | — | لا أرقام مشاهدة بعد. منشورات اليوم الأربعة (الميكروويف والبطارية) مجدولة وحالتها PENDING. |
 | 2026-12-01 | 13 (+5) | غير متاح في Metricool | غير متاح | — | أول قفزة واضحة في المشتركين. منشورات اليوم الأربعة (السيارة السوداء وإيفرست) مجدولة وحالتها PENDING. |
+| 2026-12-02 | 14 (+1) | غير متاح في Metricool | غير متاح | — | منشورات اليوم الأربعة (قوس قزح وGPS) مجدولة وحالتها PENDING. |
