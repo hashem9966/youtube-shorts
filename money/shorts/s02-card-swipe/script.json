@@ -1,0 +1,179 @@
+{
+ "title": "You Pay in Full. They Still Make 2%",
+ "voice": "en-US-AndrewNeural",
+ "rate": "-6%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "sfx": {
+  "whoosh": [
+   6.43,
+   10.71,
+   17.14,
+   21.43,
+   27.86
+  ],
+  "pop": [
+   0.1,
+   2.24,
+   4.39
+  ],
+  "ding": [
+   27.86
+  ]
+ },
+ "lines": [
+  {
+   "caption": "You pay your card in full.",
+   "at": [
+    0.0,
+    2.14
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "Zero interest. Ever.",
+   "at": [
+    2.14,
+    4.29
+   ]
+  },
+  {
+   "caption": "So how do they profit?",
+   "at": [
+    4.29,
+    6.43
+   ]
+  },
+  {
+   "caption": "Buy something for $100.",
+   "at": [
+    6.43,
+    8.57
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "The store doesn't get $100.",
+   "at": [
+    8.57,
+    10.71
+   ]
+  },
+  {
+   "caption": "A swipe fee comes out first.",
+   "at": [
+    10.71,
+    12.86
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "About 2.3% on US credit cards.",
+   "at": [
+    12.86,
+    15.0
+   ]
+  },
+  {
+   "caption": "The store keeps about $97.70.",
+   "at": [
+    15.0,
+    17.14
+   ]
+  },
+  {
+   "caption": "Most of the fee goes to your bank.",
+   "at": [
+    17.14,
+    19.29
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "The bank that gave you the card.",
+   "at": [
+    19.29,
+    21.43
+   ]
+  },
+  {
+   "caption": "That pays for your rewards too.",
+   "at": [
+    21.43,
+    23.57
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "And stores raise prices to cover it.",
+   "at": [
+    23.57,
+    25.71
+   ]
+  },
+  {
+   "caption": "So even cash buyers chip in.",
+   "at": [
+    25.71,
+    27.86
+   ]
+  },
+  {
+   "caption": "Full video on the channel.",
+   "at": [
+    27.86,
+    30.0
+   ],
+   "scene_start": true
+  }
+ ],
+ "en": {
+  "title": "You Pay in Full. They Still Make 2%",
+  "voice": "en-US-AndrewNeural",
+  "rate": "-6%",
+  "lines": [
+   {
+    "caption": "You pay your card in full."
+   },
+   {
+    "caption": "Zero interest. Ever."
+   },
+   {
+    "caption": "So how do they profit?"
+   },
+   {
+    "caption": "Buy something for $100."
+   },
+   {
+    "caption": "The store doesn't get $100."
+   },
+   {
+    "caption": "A swipe fee comes out first."
+   },
+   {
+    "caption": "About 2.3% on US credit cards."
+   },
+   {
+    "caption": "The store keeps about $97.70."
+   },
+   {
+    "caption": "Most of the fee goes to your bank."
+   },
+   {
+    "caption": "The bank that gave you the card."
+   },
+   {
+    "caption": "That pays for your rewards too."
+   },
+   {
+    "caption": "And stores raise prices to cover it."
+   },
+   {
+    "caption": "So even cash buyers chip in."
+   },
+   {
+    "caption": "Full video on the channel."
+   }
+  ]
+ }
+}

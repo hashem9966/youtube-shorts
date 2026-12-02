@@ -1,0 +1,179 @@
+{
+ "title": "Why the Fed Wants Prices to Rise 2%",
+ "voice": "en-US-AndrewNeural",
+ "rate": "-6%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "sfx": {
+  "whoosh": [
+   6.43,
+   10.71,
+   15.0,
+   23.57,
+   27.86
+  ],
+  "pop": [
+   0.1,
+   2.24,
+   4.39
+  ],
+  "ding": [
+   27.86
+  ]
+ },
+ "lines": [
+  {
+   "caption": "The Fed doesn't want prices to fall.",
+   "at": [
+    0.0,
+    2.14
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "It wants them to rise 2% a year.",
+   "at": [
+    2.14,
+    4.29
+   ]
+  },
+  {
+   "caption": "Why?",
+   "at": [
+    4.29,
+    6.43
+   ]
+  },
+  {
+   "caption": "Look at 1929 to 1933.",
+   "at": [
+    6.43,
+    8.57
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "US prices fell by almost a quarter.",
+   "at": [
+    8.57,
+    10.71
+   ]
+  },
+  {
+   "caption": "Sounds great, right?",
+   "at": [
+    10.71,
+    12.86
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "Real output fell by almost a third.",
+   "at": [
+    12.86,
+    15.0
+   ]
+  },
+  {
+   "caption": "When prices fall, people wait.",
+   "at": [
+    15.0,
+    17.14
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "So businesses sell less.",
+   "at": [
+    17.14,
+    19.29
+   ]
+  },
+  {
+   "caption": "Then jobs get cut.",
+   "at": [
+    19.29,
+    21.43
+   ]
+  },
+  {
+   "caption": "And debts get harder to repay.",
+   "at": [
+    21.43,
+    23.57
+   ]
+  },
+  {
+   "caption": "So 2% is a safety buffer.",
+   "at": [
+    23.57,
+    25.71
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "A little rise keeps things moving.",
+   "at": [
+    25.71,
+    27.86
+   ]
+  },
+  {
+   "caption": "Full video on the channel.",
+   "at": [
+    27.86,
+    30.0
+   ],
+   "scene_start": true
+  }
+ ],
+ "en": {
+  "title": "Why the Fed Wants Prices to Rise 2%",
+  "voice": "en-US-AndrewNeural",
+  "rate": "-6%",
+  "lines": [
+   {
+    "caption": "The Fed doesn't want prices to fall."
+   },
+   {
+    "caption": "It wants them to rise 2% a year."
+   },
+   {
+    "caption": "Why?"
+   },
+   {
+    "caption": "Look at 1929 to 1933."
+   },
+   {
+    "caption": "US prices fell by almost a quarter."
+   },
+   {
+    "caption": "Sounds great, right?"
+   },
+   {
+    "caption": "Real output fell by almost a third."
+   },
+   {
+    "caption": "When prices fall, people wait."
+   },
+   {
+    "caption": "So businesses sell less."
+   },
+   {
+    "caption": "Then jobs get cut."
+   },
+   {
+    "caption": "And debts get harder to repay."
+   },
+   {
+    "caption": "So 2% is a safety buffer."
+   },
+   {
+    "caption": "A little rise keeps things moving."
+   },
+   {
+    "caption": "Full video on the channel."
+   }
+  ]
+ }
+}

@@ -1,0 +1,191 @@
+{
+ "title": "Inflation Fell. So Why Didn't Prices?",
+ "voice": "en-US-AndrewNeural",
+ "rate": "-6%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "sfx": {
+  "whoosh": [
+   4.0,
+   8.0,
+   14.0,
+   18.0,
+   24.0,
+   28.0
+  ],
+  "pop": [
+   0.1,
+   2.1,
+   4.1
+  ],
+  "ding": [
+   28.0
+  ]
+ },
+ "lines": [
+  {
+   "caption": "Inflation fell from 9% to 3%.",
+   "at": [
+    0.0,
+    2.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "So why are prices still high?",
+   "at": [
+    2.0,
+    4.0
+   ]
+  },
+  {
+   "caption": "Because inflation isn't the price.",
+   "at": [
+    4.0,
+    6.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "It's how fast the price moves.",
+   "at": [
+    6.0,
+    8.0
+   ]
+  },
+  {
+   "caption": "Think of a car on a highway.",
+   "at": [
+    8.0,
+    10.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "Distance is the price level.",
+   "at": [
+    10.0,
+    12.0
+   ]
+  },
+  {
+   "caption": "Speed is inflation.",
+   "at": [
+    12.0,
+    14.0
+   ]
+  },
+  {
+   "caption": "In June 2022, the speed hit 9.1%.",
+   "at": [
+    14.0,
+    16.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "Then it slowed to about 3%.",
+   "at": [
+    16.0,
+    18.0
+   ]
+  },
+  {
+   "caption": "But the car never reversed.",
+   "at": [
+    18.0,
+    20.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "Not one step back.",
+   "at": [
+    20.0,
+    22.0
+   ]
+  },
+  {
+   "caption": "Prices kept the ground they gained.",
+   "at": [
+    22.0,
+    24.0
+   ]
+  },
+  {
+   "caption": "To go backwards, you need deflation.",
+   "at": [
+    24.0,
+    26.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "And that's usually bad news.",
+   "at": [
+    26.0,
+    28.0
+   ]
+  },
+  {
+   "caption": "Full video on the channel.",
+   "at": [
+    28.0,
+    30.0
+   ],
+   "scene_start": true
+  }
+ ],
+ "en": {
+  "title": "Inflation Fell. So Why Didn't Prices?",
+  "voice": "en-US-AndrewNeural",
+  "rate": "-6%",
+  "lines": [
+   {
+    "caption": "Inflation fell from 9% to 3%."
+   },
+   {
+    "caption": "So why are prices still high?"
+   },
+   {
+    "caption": "Because inflation isn't the price."
+   },
+   {
+    "caption": "It's how fast the price moves."
+   },
+   {
+    "caption": "Think of a car on a highway."
+   },
+   {
+    "caption": "Distance is the price level."
+   },
+   {
+    "caption": "Speed is inflation."
+   },
+   {
+    "caption": "In June 2022, the speed hit 9.1%."
+   },
+   {
+    "caption": "Then it slowed to about 3%."
+   },
+   {
+    "caption": "But the car never reversed."
+   },
+   {
+    "caption": "Not one step back."
+   },
+   {
+    "caption": "Prices kept the ground they gained."
+   },
+   {
+    "caption": "To go backwards, you need deflation."
+   },
+   {
+    "caption": "And that's usually bad news."
+   },
+   {
+    "caption": "Full video on the channel."
+   }
+  ]
+ }
+}
