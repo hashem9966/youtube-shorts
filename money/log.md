@@ -27,3 +27,8 @@
 - **Path to monetization:** 1/1,000 subscribers and watch hours unknown (not exposed by Metricool). At this point no honest date estimate is possible; it needs YouTube Studio numbers.
 - **ONE change for next week:** every long video 7.5+ min, and every Short points to a specific long video by its title in the description, so Shorts viewers become long-form watch hours.
 - **PLAN.md:** next long videos in order: #3 banks create money (Thu 12-03 for Fri), #4 airlines, #6 buy now pay later (moved up: high search interest), #5 printing money, #7 supermarkets, #8 Gulf countries, #9 stock market, #10 tap your card. 8 ahead.
+
+### YouTube Studio screenshot from the owner (2026-12-02, data to Nov 30)
+- Channel phone-verified by the owner (custom thumbnails unlocked).
+- Last 28 days: 7 views, 106 impressions (≈ 6.6% views per impression), all on ep 01. Traffic: suggested 42.9%, channel pages 28.6%, YouTube search 28.6%.
+- Reading: the problem is reach (106 impressions), not the click rate. YouTube has barely tested the channel yet. Search already brings views, so search-led titles stay. Custom thumbnails from now on.

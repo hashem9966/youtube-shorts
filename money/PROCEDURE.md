@@ -44,7 +44,8 @@ Read `money/PLAN.md` first: niche, quality rules and the video list.
 8. **Publish:** commit the episode (`build/` is ignored), push, check the raw URL, then call `createScheduledPost` with:
    - type `video`, category EDUCATION, madeForKids false;
    - isAiGeneratedContent false (animation, nothing realistic);
-   - a firstCommentText question.
+   - a firstCommentText question;
+   - `videoThumbnailUrl` = the raw URL of `thumbnail.jpg` (1280×720 JPG, under 2 MB). The channel was phone-verified on 2026-12-02, so custom thumbnails work. If Metricool rejects it, schedule without it and tell the owner to upload it in Studio.
 9. **Log:** add a row to `money/log.md`: date, title, file, plannerUrl and status. Commit and push.
 
 ## Weekly review (Wednesday)
