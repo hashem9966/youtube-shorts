@@ -41,6 +41,10 @@
 | 2026-12-03 | الصابون (إنجليزي) | Soap vs Grease: How 1 Molecule Wins | episodes/2026-12-03-soap/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-8340653971674019301 | مجدول 3/12 15:30 |
 | 2026-12-03 | شاشة اللمس (عربي) | كيف تحس شاشة الجوال بلمستك؟ شرح في 34 ثانية | episodes/2026-12-03-touchscreen/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=6736422889817984516 | مجدول 3/12 18:00 |
 | 2026-12-03 | شاشة اللمس (إنجليزي) | How a Touchscreen Works in 24 Seconds | episodes/2026-12-03-touchscreen/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-9031208116611037882 | مجدول 3/12 21:00 |
+| 2026-12-04 | البحر المالح (عربي) | لماذا البحر مالح والنهر عذب؟ 35 غرامًا في كل لتر | episodes/2026-12-04-salty-sea/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=5657115226283198758 | مجدول 4/12 13:00 |
+| 2026-12-04 | البحر المالح (إنجليزي) | 35 Grams of Salt in Every Liter of Sea | episodes/2026-12-04-salty-sea/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-8980967836493263030 | مجدول 4/12 15:30 |
+| 2026-12-04 | دوران الأرض (عربي) | لماذا لا تحس بدوران الأرض؟ 1600 كم في الساعة! | episodes/2026-12-04-earth-spin/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-5603459920174956220 | مجدول 4/12 18:00 |
+| 2026-12-04 | دوران الأرض (إنجليزي) | Earth Spins at 1,600 km/h. Why Can't You Feel It? | episodes/2026-12-04-earth-spin/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-6753504291393748504 | مجدول 4/12 21:00 |
 
 ## أرقام القناة اليومية
 | التاريخ | المشتركين | مشاهدات ٢٤ ساعة | مشاهدات ٧ أيام | أفضل فيديو | ملاحظة |
@@ -59,3 +63,4 @@
 | 2026-11-30 | 8 | غير متاح في Metricool | غير متاح | — | لا أرقام مشاهدة بعد. منشورات اليوم الأربعة (الميكروويف والبطارية) مجدولة وحالتها PENDING. |
 | 2026-12-01 | 13 (+5) | غير متاح في Metricool | غير متاح | — | أول قفزة واضحة في المشتركين. منشورات اليوم الأربعة (السيارة السوداء وإيفرست) مجدولة وحالتها PENDING. |
 | 2026-12-02 | 14 (+1) | غير متاح في Metricool | غير متاح | — | منشورات اليوم الأربعة (قوس قزح وGPS) مجدولة وحالتها PENDING. |
+| 2026-12-03 | 17 (+3) | غير متاح في Metricool | غير متاح | — | منشورات اليوم الأربعة (الصابون وشاشة اللمس) مجدولة وحالتها PENDING. |
