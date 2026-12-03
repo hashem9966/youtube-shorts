@@ -1,0 +1,403 @@
+1
+00:00:00,600 --> 00:00:02,160
+Where does money actually come from?
+
+2
+00:00:02,480 --> 00:00:06,007
+Most people picture a printing press, spitting out fresh bills.
+
+3
+00:00:06,327 --> 00:00:10,705
+But in the United States, physical cash is only about one dollar out of every ten.
+
+4
+00:00:11,025 --> 00:00:13,423
+The other nine are just numbers in bank accounts.
+
+5
+00:00:13,743 --> 00:00:15,171
+And here's the surprising part.
+
+6
+00:00:15,491 --> 00:00:21,774
+Most of those numbers were not printed by anyone. They were typed into existence, the moment someone took out a loan.
+
+7
+00:00:22,094 --> 00:00:24,442
+Banks don't just store money. They create it.
+
+8
+00:00:24,762 --> 00:00:25,649
+Let's follow the money.
+
+9
+00:00:26,549 --> 00:00:27,697
+Let's start with the numbers.
+
+10
+00:00:28,017 --> 00:00:35,588
+In late 2025, the Federal Reserve measured a broad money supply, called M2, of about twenty two trillion dollars.
+
+11
+00:00:35,908 --> 00:00:41,548
+Physical cash, all the bills and coins held by the public, was only around two point three trillion.
+
+12
+00:00:41,868 --> 00:00:46,406
+Everything else lives in checking accounts, savings accounts, and similar places.
+
+13
+00:00:46,726 --> 00:00:51,876
+Even your salary is usually just a transfer from your employer's bank account to yours.
+
+14
+00:00:52,196 --> 00:00:55,887
+When you get paid, when you tap your card, when you send money to a friend, no bills move.
+
+15
+00:00:56,207 --> 00:00:59,055
+Numbers in one account go down, and numbers in another account go up.
+
+16
+00:00:59,375 --> 00:01:02,222
+So the real question is: where do those numbers come from?
+
+17
+00:01:03,122 --> 00:01:04,740
+Here's the story most of us learned.
+
+18
+00:01:05,060 --> 00:01:06,862
+You put one hundred dollars in the bank.
+
+19
+00:01:07,182 --> 00:01:10,410
+The bank keeps a small part, and lends the rest to someone else.
+
+20
+00:01:10,730 --> 00:01:15,399
+In this story, the bank is just a middleman, passing savers' money to borrowers.
+
+21
+00:01:15,719 --> 00:01:18,745
+It sounds logical. But it's not how it really works.
+
+22
+00:01:19,065 --> 00:01:24,630
+Economists call the textbook version the money multiplier. Central banks themselves have said it gets the order backwards.
+
+23
+00:01:24,950 --> 00:01:30,155
+In 2014, the Bank of England published a paper called Money creation in the modern economy.
+
+24
+00:01:30,475 --> 00:01:35,680
+Its message was direct: most money is created by commercial banks, when they make loans.
+
+25
+00:01:36,580 --> 00:01:40,386
+Before we go further, it helps to see what a bank deposit really is.
+
+26
+00:01:40,706 --> 00:01:45,994
+When you see one thousand dollars in your account, the bank isn't holding one thousand dollars for you in a box.
+
+27
+00:01:46,314 --> 00:01:49,251
+Your balance is a debt the bank owes you. An IOU.
+
+28
+00:01:49,571 --> 00:01:54,219
+On the bank's books, your deposit is listed as a liability: money it owes to you.
+
+29
+00:01:54,539 --> 00:01:58,808
+And the loans the bank has made are its assets: money other people owe to the bank.
+
+30
+00:01:59,128 --> 00:02:03,969
+Keep those two columns in mind. Assets on one side, what the bank owes on the other.
+
+31
+00:02:04,289 --> 00:02:08,272
+Because creating money is simply the bank adding to both columns at the same time.
+
+32
+00:02:09,172 --> 00:02:09,969
+Let's see it happen.
+
+33
+00:02:10,289 --> 00:02:13,214
+Say you're approved for a three hundred thousand dollar mortgage.
+
+34
+00:02:13,534 --> 00:02:16,698
+The bank doesn't open a vault and hand you someone else's savings.
+
+35
+00:02:17,018 --> 00:02:20,048
+Instead, it does two things at once, on its books.
+
+36
+00:02:20,368 --> 00:02:27,002
+On one side, it writes down a new asset: your promise to pay back three hundred thousand dollars, plus interest.
+
+37
+00:02:27,322 --> 00:02:31,709
+On the other side, it adds three hundred thousand dollars to a deposit account in your name.
+
+38
+00:02:32,029 --> 00:02:34,370
+That deposit did not exist a second ago.
+
+39
+00:02:34,690 --> 00:02:40,114
+Nobody else's balance went down. The money supply just grew by three hundred thousand dollars.
+
+40
+00:02:40,434 --> 00:02:45,653
+That's what money out of thin air really means: a loan and a deposit, created together.
+
+41
+00:02:46,553 --> 00:02:50,286
+Of course, you don't keep that money. You use it to buy the house.
+
+42
+00:02:50,606 --> 00:02:53,893
+The seller's account at another bank goes up by three hundred thousand.
+
+43
+00:02:54,213 --> 00:02:56,217
+Your bank now has to pay the seller's bank.
+
+44
+00:02:56,537 --> 00:03:01,714
+Banks settle those payments with each other using reserves, which are accounts they keep at the central bank.
+
+45
+00:03:02,034 --> 00:03:07,314
+Every day, millions of payments flow in both directions, and most of them cancel each other out.
+
+46
+00:03:07,634 --> 00:03:12,830
+But the new deposit stays in the system. The seller now owns money that was created by your loan.
+
+47
+00:03:13,150 --> 00:03:17,031
+And the seller might spend it, or save it, or pay off their own loan.
+
+48
+00:03:17,931 --> 00:03:20,718
+Now here's the other half that almost nobody talks about.
+
+49
+00:03:21,038 --> 00:03:24,098
+When a loan is repaid, the process runs in reverse.
+
+50
+00:03:24,418 --> 00:03:28,553
+Your payment reduces your deposit, and it reduces the loan on the bank's books.
+
+51
+00:03:28,873 --> 00:03:30,467
+The money simply disappears.
+
+52
+00:03:30,787 --> 00:03:36,849
+That's why the total amount of money in an economy is always moving, rising and falling with the flow of lending.
+
+53
+00:03:37,169 --> 00:03:41,443
+So money is created when banks lend, and destroyed when loans are paid back.
+
+54
+00:03:41,763 --> 00:03:46,106
+When people and businesses borrow more than they repay, the money supply grows.
+
+55
+00:03:46,426 --> 00:03:48,797
+When they repay more than they borrow, it shrinks.
+
+56
+00:03:49,697 --> 00:03:53,890
+If banks can create money by typing, why don't they create endless amounts?
+
+57
+00:03:54,210 --> 00:04:00,048
+You might think the answer is reserve requirements, a rule forcing banks to keep part of deposits on hand.
+
+58
+00:04:00,368 --> 00:04:04,763
+But in March 2020, the Federal Reserve cut those requirements to zero percent.
+
+59
+00:04:05,083 --> 00:04:06,831
+So what actually holds banks back?
+
+60
+00:04:07,151 --> 00:04:11,291
+First, profit. A bank only wants to lend to people who will pay it back.
+
+61
+00:04:11,611 --> 00:04:15,109
+A bad loan doesn't just earn nothing. The bank loses the money.
+
+62
+00:04:15,429 --> 00:04:23,125
+Second, rules on capital. Regulators require banks to fund part of their lending with their own money, so they can absorb losses.
+
+63
+00:04:23,445 --> 00:04:28,044
+That's why banks check your income, your credit history, and what you plan to do with the money.
+
+64
+00:04:28,364 --> 00:04:33,030
+Third, demand. Someone has to want to borrow at the interest rate on offer.
+
+65
+00:04:33,350 --> 00:04:35,930
+And that interest rate is where the central bank comes in.
+
+66
+00:04:36,830 --> 00:04:39,717
+The central bank doesn't decide how many loans get made.
+
+67
+00:04:40,037 --> 00:04:43,270
+Instead, it sets the price of money: interest rates.
+
+68
+00:04:43,590 --> 00:04:48,911
+When rates are low, borrowing is cheap. More people take loans, and more money gets created.
+
+69
+00:04:49,231 --> 00:04:55,149
+When rates are high, borrowing is expensive. Lending slows down, and money creation slows too.
+
+70
+00:04:55,469 --> 00:05:00,334
+That is the main way central banks try to cool down inflation, or warm up a weak economy.
+
+71
+00:05:00,654 --> 00:05:06,818
+The central bank can also create money directly, by buying bonds. That's called quantitative easing.
+
+72
+00:05:07,138 --> 00:05:11,689
+In that case, the central bank creates reserves and uses them to pay for the bonds, adding new money to the system.
+
+73
+00:05:12,009 --> 00:05:16,560
+But day to day, most new money starts at a loan desk, not at a printing press.
+
+74
+00:05:17,460 --> 00:05:18,670
+There's a catch in all of this.
+
+75
+00:05:18,990 --> 00:05:22,570
+Your deposit is not a pile of cash sitting in a vault with your name on it.
+
+76
+00:05:22,890 --> 00:05:25,698
+It's a promise from the bank to pay you, whenever you ask.
+
+77
+00:05:26,018 --> 00:05:29,482
+That works fine, as long as everyone doesn't ask at the same time.
+
+78
+00:05:29,802 --> 00:05:36,371
+Banks keep only a fraction of deposits as cash and reserves. The rest is tied up in loans and investments that can't be sold instantly.
+
+79
+00:05:36,691 --> 00:05:39,167
+In March 2023, customers of Silicon Valley Bank tried to pull out about forty two billion dollars in a single day.
+
+80
+00:05:39,487 --> 00:05:41,724
+The next morning, regulators closed the bank.
+
+81
+00:05:42,044 --> 00:05:51,875
+Fear spread on phones and social media, and the withdrawals came faster than any bank could pay.
+
+82
+00:05:52,195 --> 00:05:55,122
+That's why many countries insure deposits.
+
+83
+00:05:55,442 --> 00:06:05,273
+In the United States, the FDIC insures deposits up to two hundred fifty thousand dollars per depositor, per insured bank, for each account ownership category.
+
+84
+00:06:05,593 --> 00:06:08,520
+The insurance exists to stop panic before it starts.
+
+85
+00:06:09,420 --> 00:06:11,413
+So why should you care how money is created?
+
+86
+00:06:11,733 --> 00:06:14,190
+Because it explains a lot of what you see in the news.
+
+87
+00:06:14,510 --> 00:06:20,168
+When lending booms, money grows fast, and that new money chases houses, stocks, and goods.
+
+88
+00:06:20,488 --> 00:06:26,617
+When lending dries up, money growth slows, spending drops, and the economy can slide into a recession.
+
+89
+00:06:26,937 --> 00:06:32,441
+Think about a housing boom. Banks lend more, buyers have more money to spend, and prices climb.
+
+90
+00:06:32,761 --> 00:06:36,772
+Higher prices mean bigger loans, and bigger loans mean even more new money.
+
+91
+00:06:37,092 --> 00:06:41,158
+Until rates rise, or lenders get nervous, and the cycle turns around.
+
+92
+00:06:41,478 --> 00:06:45,305
+It also explains why interest rate decisions move markets so much.
+
+93
+00:06:45,625 --> 00:06:50,606
+A change in rates changes how much money banks create, and that ripples through every price you pay.
+
+94
+00:06:51,506 --> 00:06:53,837
+So, how do banks create money out of thin air?
+
+95
+00:06:54,157 --> 00:06:58,947
+One: when a bank makes a loan, it creates a matching deposit. New money.
+
+96
+00:06:59,267 --> 00:07:02,578
+Two: when the loan is repaid, that money is destroyed.
+
+97
+00:07:02,898 --> 00:07:07,868
+Three: profit, capital rules and interest rates decide how much money gets created.
+
+98
+00:07:08,188 --> 00:07:11,662
+Most of the money you use every day began its life as somebody's debt.
+
+99
+00:07:12,562 --> 00:07:17,838
+So the next time you look at your bank balance, remember: those numbers were born at a loan desk.
+
+100
+00:07:18,158 --> 00:07:21,717
+If you like seeing where money really goes, subscribe to How Money Moves.
+
+101
+00:07:22,037 --> 00:07:26,846
+This video explains how the banking system works. It is not financial advice.
