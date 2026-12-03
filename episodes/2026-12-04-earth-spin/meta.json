@@ -1,0 +1,81 @@
+{
+ "ar": {
+  "title": "لماذا لا تحس بدوران الأرض؟ 1600 كم في الساعة!",
+  "cover_text": "سرعة خفية!",
+  "description": "الأرض تدور دورة كاملة كل يوم، وعند خط الاستواء تبلغ سرعتها حوالي 1600 كم في الساعة، فلماذا لا نحس بها؟ لأن جسمك لا يحس بالسرعة نفسها، بل بتغيّر السرعة مثل فرملة السيارة.\nوالأرض تدور بسرعة ثابتة، وكل شيء حولك يدور معك: الهواء والبيوت والبحار، مثل كوب ماء ساكن في طائرة تطير بسرعة.\n\n#علوم #فضاء #shorts",
+  "tags": [
+   "لماذا لا نحس بدوران الأرض",
+   "دوران الأرض",
+   "سرعة دوران الأرض",
+   "خط الاستواء",
+   "الأرض تدور",
+   "فيزياء الحركة",
+   "القصور الذاتي",
+   "فضاء",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "كم تتوقع المسافة التي قطعتها مع الأرض وأنت تشاهد هذا الفيديو؟ 🌍👇"
+ },
+ "en": {
+  "title": "Earth Spins at 1,600 km/h. Why Can't You Feel It?",
+  "cover_text": "Hidden speed!",
+  "description": "Earth turns once a day, and at the equator that's about 1,600 km per hour. So why can't you feel it? Your body doesn't sense speed, only changes in speed, like a car braking hard.\nEarth spins at a steady speed and everything spins with you: the air, the houses, the seas. Just like a cup of water sitting still on a fast plane.\n\n#science #space #shorts",
+  "tags": [
+   "why can't we feel earth spinning",
+   "earth rotation speed",
+   "how fast does earth spin",
+   "earth spin",
+   "equator speed",
+   "inertia",
+   "physics of motion",
+   "space",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "How far do you think you've traveled while watching this? 🌍👇"
+ },
+ "hooks": [
+  {
+   "ar": "أنت تدور الآن بأكثر من ألف كيلومتر في الساعة! لماذا لا تحس بها؟",
+   "en": "You're spinning at over 1000 km/h right now. Why can't you feel it?",
+   "score": 57,
+   "used": true
+  },
+  {
+   "en": "Right now you move 1600 km/h and feel nothing. How?",
+   "score": 54
+  },
+  {
+   "en": "Your chair is flying at 1000 km/h. Why?",
+   "score": 54
+  },
+  {
+   "en": "Earth spins 1 full turn a day, yet you feel still. Why?",
+   "score": 51
+  },
+  {
+   "en": "Earth spins faster than a jet, but your tea doesn't spill. Why?",
+   "score": 43
+  }
+ ],
+ "test": "new test: space topic with a shocking number in the hook",
+ "facts": [
+  {
+   "claim": "Earth rotates once a day; ~1,670 km/h at the equator (over 1,000 km/h at most inhabited latitudes, ~1,500 km/h in Riyadh)",
+   "source": "University of Texas at Arlington; EarthSky (~1,600 km/h)"
+  },
+  {
+   "claim": "We feel acceleration (changes in speed), not steady motion; Earth's spin is smooth",
+   "source": "Live Science, Why don't we feel Earth spinning?; Caltech IPAC Cool Cosmos"
+  },
+  {
+   "claim": "Air and everything on the surface move with Earth",
+   "source": "Live Science; Space.com"
+  },
+  {
+   "claim": "Airliners cruise around 900 km/h",
+   "source": "general aviation reference (typical jet cruise ~850–950 km/h)"
+  }
+ ]
+}

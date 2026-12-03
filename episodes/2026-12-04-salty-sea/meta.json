@@ -1,0 +1,77 @@
+{
+ "ar": {
+  "title": "لماذا البحر مالح والنهر عذب؟ 35 غرامًا في كل لتر",
+  "cover_text": "من أين الملح؟",
+  "description": "لماذا البحر مالح والنهر عذب؟ المطر يذيب أملاحًا من الصخور، والأنهار تحملها بكميات صغيرة جدًا فيبقى ماؤها عذبًا. وعندما تصب في البحر تبخر الشمس الماء وحده ويبقى الملح.\nتكرر هذا ملايين السنين فتراكم الملح، حتى صار في كل لتر من البحر حوالي 35 غرامًا من الملح.\n\n#علوم #جغرافيا #shorts",
+  "tags": [
+   "لماذا البحر مالح",
+   "البحر مالح",
+   "لماذا النهر عذب",
+   "ملوحة البحر",
+   "التبخر",
+   "دورة الماء",
+   "الأنهار والبحار",
+   "جغرافيا",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "هل سبحت في البحر وذقت ملوحته؟ 🌊👇"
+ },
+ "en": {
+  "title": "35 Grams of Salt in Every Liter of Sea",
+  "cover_text": "Where's it from?",
+  "description": "Why is the sea salty when rivers are fresh? Rain dissolves salts from rocks and rivers carry tiny amounts, so their water stays fresh. In the sea, the sun evaporates only the water and the salt stays behind.\nRepeat that for millions of years and you get about 35 grams of salt in every liter of seawater.\n\n#science #earthscience #shorts",
+  "tags": [
+   "why is the ocean salty",
+   "why is the sea salty",
+   "why are rivers fresh",
+   "ocean salinity",
+   "evaporation",
+   "water cycle",
+   "seawater salt",
+   "earth science",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "Ever swallowed seawater by accident? 🌊👇"
+ },
+ "hooks": [
+  {
+   "ar": "كل نهر يحمل ملحًا إلى البحر، لكنك لا تتذوقه فيه! لماذا؟",
+   "en": "Every river carries salt to your sea, but you can't taste it. How?",
+   "score": 49,
+   "used": true
+  },
+  {
+   "en": "The sea is 3.5% salt, rivers almost 0. Why?",
+   "score": 49
+  },
+  {
+   "en": "Rivers pour fresh water into the sea. So why is it salty?",
+   "score": 38
+  },
+  {
+   "en": "Rain is fresh, rivers are fresh, so why is the sea salty?",
+   "score": 37
+  },
+  {
+   "en": "The sun leaves the salt behind. How?",
+   "score": 36
+  }
+ ],
+ "test": "strong pattern: everyday 'why' question with a concrete number",
+ "facts": [
+  {
+   "claim": "Rain weathers rocks; rivers carry small amounts of dissolved salts to the sea",
+   "source": "NOAA Ocean Service, Why is the ocean salty but rivers are not?; USGS FAQ"
+  },
+  {
+   "claim": "Evaporation removes water and leaves salt; sodium and chloride accumulate over geologic time",
+   "source": "NOAA; WHOI, What makes the ocean salty?"
+  },
+  {
+   "claim": "Average seawater is about 3.5% salt (~35 g per liter)",
+   "source": "USGS; NOAA"
+  }
+ ]
+}

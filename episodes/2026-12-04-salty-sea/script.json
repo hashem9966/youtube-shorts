@@ -1,0 +1,214 @@
+{
+ "title": "لماذا البحر مالح والنهر عذب؟ 35 غرامًا في كل لتر",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+5%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "كل نهر يحمل ملحًا إلى البحر",
+   "tts": "كُلُّ نَهْرٍ يَحْمِلُ مِلْحًا إلى البَحْر",
+   "at": [
+    0.2,
+    1.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "لكنك لا تتذوقه فيه!",
+   "tts": "لكِنَّكَ لا تَتَذَوَّقُهُ فيه!",
+   "at": [
+    1.6,
+    2.9
+   ]
+  },
+  {
+   "caption": "لماذا؟",
+   "tts": "لِماذا؟",
+   "at": [
+    2.9,
+    4.2
+   ],
+   "pause_before": 0.25
+  },
+  {
+   "caption": "المطر يذيب أملاحًا من الصخور",
+   "tts": "المَطَرُ يُذيبُ أمْلاحًا مِنَ الصُّخور",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "والنهر يحملها بكميات صغيرة جدًا",
+   "tts": "والنَّهْرُ يَحْمِلُها بِكَمِّيّاتٍ صَغيرَةٍ جِدًّا",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "فيبقى ماؤه عذبًا",
+   "tts": "فَيَبْقى ماؤُهُ عَذْبًا",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "النهر يصب في البحر",
+   "tts": "النَّهْرُ يَصُبُّ في البَحْر",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "والشمس تبخر الماء وحده",
+   "tts": "والشَّمْسُ تُبَخِّرُ الماءَ وَحْدَه",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "ويبقى الملح في البحر",
+   "tts": "ويَبْقى المِلْحُ في البَحْر",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "يتكرر هذا ملايين السنين",
+   "tts": "يَتَكَرَّرُ هذا مَلايينَ السِّنين",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فيتراكم الملح شيئًا فشيئًا",
+   "tts": "فَيَتَراكَمُ المِلْحُ شَيْئًا فَشَيْئًا",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "حتى صار البحر مالحًا",
+   "tts": "حَتّى صارَ البَحْرُ مالِحًا",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "في كل لتر من البحر",
+   "tts": "في كُلِّ لِتْرٍ مِنَ البَحْر",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "حوالي ٣٥ غرامًا من الملح!",
+   "tts": "حَوالَيْ خَمْسَةٍ وثَلاثينَ غِرامًا مِنَ المِلْح!",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "النهر يجلب الملح… والشمس تتركه!",
+   "tts": "النَّهْرُ يَجْلِبُ المِلْح، والشَّمْسُ تَتْرُكُه!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "pop": [
+   1.7,
+   2.95,
+   4.5,
+   10.7,
+   12.7,
+   17.1,
+   23.3,
+   27.1
+  ],
+  "ding": [
+   15.0,
+   25.2
+  ],
+  "spark": [
+   22.0
+  ]
+ },
+ "en": {
+  "title": "35 Grams of Salt in Every Liter of Sea",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "Every river carries salt to the sea"
+   },
+   {
+    "caption": "but you can't taste it!"
+   },
+   {
+    "caption": "Why?"
+   },
+   {
+    "caption": "Rain dissolves salts from rocks"
+   },
+   {
+    "caption": "rivers carry just a tiny bit"
+   },
+   {
+    "caption": "so river water stays fresh"
+   },
+   {
+    "caption": "The river pours into the sea"
+   },
+   {
+    "caption": "the sun lifts only the water"
+   },
+   {
+    "caption": "and the salt stays behind"
+   },
+   {
+    "caption": "Repeat that for millions of years"
+   },
+   {
+    "caption": "the salt piles up bit by bit"
+   },
+   {
+    "caption": "until the sea turned salty"
+   },
+   {
+    "caption": "In every liter of seawater"
+   },
+   {
+    "caption": "about 35 grams of salt!"
+   },
+   {
+    "caption": "Rivers bring salt, the sun leaves it!"
+   }
+  ]
+ }
+}
