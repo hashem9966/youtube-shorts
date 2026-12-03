@@ -1,0 +1,218 @@
+{
+ "title": "How Banks Create Money Out of Thin Air",
+ "voice": "en-US-AndrewNeural",
+ "rate": "-6%",
+ "beats": [
+  {
+   "visual": "hook",
+   "chapter": "",
+   "lines": [
+    "Where does money actually come from?",
+    "Most people picture a printing press, spitting out fresh bills.",
+    "But in the United States, physical cash is only about one dollar out of every ten.",
+    "The other nine are just numbers in bank accounts.",
+    "And here's the surprising part.",
+    "Most of those numbers were not printed by anyone. They were typed into existence, the moment someone took out a loan.",
+    "Banks don't just store money. They create it.",
+    "Let's follow the money."
+   ]
+  },
+  {
+   "visual": "cashshare",
+   "chapter": "Cash is the small part",
+   "lines": [
+    "Let's start with the numbers.",
+    "In late 2025, the Federal Reserve measured a broad money supply, called M2, of about twenty two trillion dollars.",
+    "Physical cash, all the bills and coins held by the public, was only around two point three trillion.",
+    "Everything else lives in checking accounts, savings accounts, and similar places.",
+    "Even your salary is usually just a transfer from your employer's bank account to yours.",
+    "When you get paid, when you tap your card, when you send money to a friend, no bills move.",
+    "Numbers in one account go down, and numbers in another account go up.",
+    "So the real question is: where do those numbers come from?"
+   ]
+  },
+  {
+   "visual": "myth",
+   "chapter": "The story we were told",
+   "lines": [
+    "Here's the story most of us learned.",
+    "You put one hundred dollars in the bank.",
+    "The bank keeps a small part, and lends the rest to someone else.",
+    "In this story, the bank is just a middleman, passing savers' money to borrowers.",
+    "It sounds logical. But it's not how it really works.",
+    "Economists call the textbook version the money multiplier. Central banks themselves have said it gets the order backwards.",
+    "In 2014, the Bank of England published a paper called Money creation in the modern economy.",
+    "Its message was direct: most money is created by commercial banks, when they make loans."
+   ]
+  },
+  {
+   "visual": "iou",
+   "chapter": "Your balance is an IOU",
+   "lines": [
+    "Before we go further, it helps to see what a bank deposit really is.",
+    "When you see one thousand dollars in your account, the bank isn't holding one thousand dollars for you in a box.",
+    "Your balance is a debt the bank owes you. An IOU.",
+    "On the bank's books, your deposit is listed as a liability: money it owes to you.",
+    "And the loans the bank has made are its assets: money other people owe to the bank.",
+    "Keep those two columns in mind. Assets on one side, what the bank owes on the other.",
+    "Because creating money is simply the bank adding to both columns at the same time."
+   ]
+  },
+  {
+   "visual": "keystroke",
+   "chapter": "The keystroke",
+   "lines": [
+    "Let's see it happen.",
+    "Say you're approved for a three hundred thousand dollar mortgage.",
+    "The bank doesn't open a vault and hand you someone else's savings.",
+    "Instead, it does two things at once, on its books.",
+    "On one side, it writes down a new asset: your promise to pay back three hundred thousand dollars, plus interest.",
+    "On the other side, it adds three hundred thousand dollars to a deposit account in your name.",
+    "That deposit did not exist a second ago.",
+    "Nobody else's balance went down. The money supply just grew by three hundred thousand dollars.",
+    "That's what money out of thin air really means: a loan and a deposit, created together."
+   ]
+  },
+  {
+   "visual": "spend",
+   "chapter": "Where the new money goes",
+   "lines": [
+    "Of course, you don't keep that money. You use it to buy the house.",
+    "The seller's account at another bank goes up by three hundred thousand.",
+    "Your bank now has to pay the seller's bank.",
+    "Banks settle those payments with each other using reserves, which are accounts they keep at the central bank.",
+    "Every day, millions of payments flow in both directions, and most of them cancel each other out.",
+    "But the new deposit stays in the system. The seller now owns money that was created by your loan.",
+    "And the seller might spend it, or save it, or pay off their own loan."
+   ]
+  },
+  {
+   "visual": "destroy",
+   "chapter": "Repaying destroys money",
+   "lines": [
+    "Now here's the other half that almost nobody talks about.",
+    "When a loan is repaid, the process runs in reverse.",
+    "Your payment reduces your deposit, and it reduces the loan on the bank's books.",
+    "The money simply disappears.",
+    "That's why the total amount of money in an economy is always moving, rising and falling with the flow of lending.",
+    "So money is created when banks lend, and destroyed when loans are paid back.",
+    "When people and businesses borrow more than they repay, the money supply grows.",
+    "When they repay more than they borrow, it shrinks."
+   ]
+  },
+  {
+   "visual": "limits",
+   "chapter": "So why not infinite money?",
+   "lines": [
+    "If banks can create money by typing, why don't they create endless amounts?",
+    "You might think the answer is reserve requirements, a rule forcing banks to keep part of deposits on hand.",
+    "But in March 2020, the Federal Reserve cut those requirements to zero percent.",
+    "So what actually holds banks back?",
+    "First, profit. A bank only wants to lend to people who will pay it back.",
+    "A bad loan doesn't just earn nothing. The bank loses the money.",
+    "Second, rules on capital. Regulators require banks to fund part of their lending with their own money, so they can absorb losses.",
+    "That's why banks check your income, your credit history, and what you plan to do with the money.",
+    "Third, demand. Someone has to want to borrow at the interest rate on offer.",
+    "And that interest rate is where the central bank comes in."
+   ]
+  },
+  {
+   "visual": "centralbank",
+   "chapter": "The central bank's lever",
+   "lines": [
+    "The central bank doesn't decide how many loans get made.",
+    "Instead, it sets the price of money: interest rates.",
+    "When rates are low, borrowing is cheap. More people take loans, and more money gets created.",
+    "When rates are high, borrowing is expensive. Lending slows down, and money creation slows too.",
+    "That is the main way central banks try to cool down inflation, or warm up a weak economy.",
+    "The central bank can also create money directly, by buying bonds. That's called quantitative easing.",
+    "In that case, the central bank creates reserves and uses them to pay for the bonds, adding new money to the system.",
+    "But day to day, most new money starts at a loan desk, not at a printing press."
+   ]
+  },
+  {
+   "visual": "bankrun",
+   "chapter": "The catch",
+   "lines": [
+    "There's a catch in all of this.",
+    "Your deposit is not a pile of cash sitting in a vault with your name on it.",
+    "It's a promise from the bank to pay you, whenever you ask.",
+    "That works fine, as long as everyone doesn't ask at the same time.",
+    "Banks keep only a fraction of deposits as cash and reserves. The rest is tied up in loans and investments that can't be sold instantly.",
+    "In March 2023, customers of Silicon Valley Bank tried to pull out about forty two billion dollars in a single day.",
+    "The next morning, regulators closed the bank.",
+    "Fear spread on phones and social media, and the withdrawals came faster than any bank could pay.",
+    "That's why many countries insure deposits.",
+    "In the United States, the FDIC insures deposits up to two hundred fifty thousand dollars per depositor, per insured bank, for each account ownership category.",
+    "The insurance exists to stop panic before it starts."
+   ]
+  },
+  {
+   "visual": "matters",
+   "chapter": "Why this matters to you",
+   "lines": [
+    "So why should you care how money is created?",
+    "Because it explains a lot of what you see in the news.",
+    "When lending booms, money grows fast, and that new money chases houses, stocks, and goods.",
+    "When lending dries up, money growth slows, spending drops, and the economy can slide into a recession.",
+    "Think about a housing boom. Banks lend more, buyers have more money to spend, and prices climb.",
+    "Higher prices mean bigger loans, and bigger loans mean even more new money.",
+    "Until rates rise, or lenders get nervous, and the cycle turns around.",
+    "It also explains why interest rate decisions move markets so much.",
+    "A change in rates changes how much money banks create, and that ripples through every price you pay."
+   ]
+  },
+  {
+   "visual": "summary",
+   "chapter": "The full picture",
+   "lines": [
+    "So, how do banks create money out of thin air?",
+    "One: when a bank makes a loan, it creates a matching deposit. New money.",
+    "Two: when the loan is repaid, that money is destroyed.",
+    "Three: profit, capital rules and interest rates decide how much money gets created.",
+    "Most of the money you use every day began its life as somebody's debt."
+   ]
+  },
+  {
+   "visual": "outro",
+   "chapter": "",
+   "lines": [
+    "So the next time you look at your bank balance, remember: those numbers were born at a loan desk.",
+    "If you like seeing where money really goes, subscribe to How Money Moves.",
+    "This video explains how the banking system works. It is not financial advice."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Most money is created by commercial banks making loans; repaying loans destroys money; banks are not just intermediaries; lending is limited by profitability and regulation",
+   "source": "Bank of England Quarterly Bulletin 2014 Q1, McLeay, Radia and Thomas, Money creation in the modern economy",
+   "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy"
+  },
+  {
+   "claim": "M2 about $22.3 trillion (Nov 2025, seasonally adjusted)",
+   "source": "Federal Reserve H.6 Money Stock Measures",
+   "url": "https://www.federalreserve.gov/releases/h6/20251125"
+  },
+  {
+   "claim": "Currency component of M1 about $2.33 trillion (Oct 2025)",
+   "source": "Federal Reserve H.6 / FRED",
+   "url": "https://www.federalreserve.gov/releases/h6/20251125"
+  },
+  {
+   "claim": "Reserve requirement ratios reduced to zero percent effective March 26, 2020",
+   "source": "Federal Reserve Board, Reserve Requirements",
+   "url": "https://www.federalreserve.gov/monetarypolicy/reservereq.htm"
+  },
+  {
+   "claim": "About $42 billion in attempted withdrawals from Silicon Valley Bank on March 9, 2023; closed March 10, 2023",
+   "source": "FDIC speech March 29, 2023, and regulatory filings reported by Bloomberg",
+   "url": "https://www.fdic.gov/news/speeches/2023/spmar2923.html"
+  },
+  {
+   "claim": "FDIC standard insurance $250,000 per depositor, per insured bank, for each account ownership category",
+   "source": "FDIC, Deposit Insurance",
+   "url": "https://www.fdic.gov/resources/deposit-insurance"
+  }
+ ]
+}

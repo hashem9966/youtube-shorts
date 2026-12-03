@@ -1,0 +1,60 @@
+{
+ "title": "How Banks Create Money (Only 1 in 10 Dollars Is Cash)",
+ "thumbnail_text": "TYPED INTO EXISTENCE",
+ "description": "How do banks create money? When a bank makes a loan, it creates a brand new deposit at the same time, and that is where most of the money in the economy comes from. Only about 1 in 10 US dollars is physical cash.\n\nIn this video: why cash is the small part of the money supply, the textbook story vs what the Bank of England says, how a $300,000 mortgage creates new money, why repaying a loan destroys money, what limits banks, how central banks and interest rates steer it, and why bank runs like Silicon Valley Bank happen.\n\nChapters\n0:00 Where money comes from\n0:26 Cash is the small part\n1:03 The story we were told\n1:36 Your balance is an IOU\n2:09 The keystroke\n2:46 Where the new money goes\n3:17 Repaying destroys money\n3:49 So why not infinite money?\n4:36 The central bank's lever\n5:17 The catch\n6:09 Why this matters to you\n6:51 The full picture\n\nSources\n- Bank of England Quarterly Bulletin 2014 Q1, McLeay, Radia and Thomas, Money creation in the modern economy: https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy\n- Federal Reserve H.6 Money Stock Measures: https://www.federalreserve.gov/releases/h6/20251125\n- Federal Reserve H.6 / FRED: https://www.federalreserve.gov/releases/h6/20251125\n- Federal Reserve Board, Reserve Requirements: https://www.federalreserve.gov/monetarypolicy/reservereq.htm\n- FDIC speech March 29, 2023, and regulatory filings reported by Bloomberg: https://www.fdic.gov/news/speeches/2023/spmar2923.html\n- FDIC, Deposit Insurance: https://www.fdic.gov/resources/deposit-insurance\n\nThis video is for education only and is not financial advice. Narration uses a synthetic voice.\n\n#banking #money #economics",
+ "tags": [
+  "how banks create money",
+  "money creation",
+  "where does money come from",
+  "fractional reserve banking",
+  "money multiplier",
+  "bank of england money creation",
+  "how banks work",
+  "bank run",
+  "silicon valley bank",
+  "central bank interest rates",
+  "quantitative easing",
+  "economics explained",
+  "money explained",
+  "how money works"
+ ],
+ "duration_s": 448.85,
+ "title_candidates_scored": {
+  "How a $300,000 Loan Creates New Money": 100,
+  "How Banks Create Money (Only 1 in 10 Dollars Is Cash)": 94,
+  "Where Money Comes From: 9 of 10 Dollars Aren't Cash": 94,
+  "How Banks Create Money Out of Thin Air": 90
+ },
+ "sources": [
+  {
+   "claim": "Most money is created by commercial banks making loans; repaying loans destroys money; banks are not just intermediaries; lending is limited by profitability and regulation",
+   "source": "Bank of England Quarterly Bulletin 2014 Q1, McLeay, Radia and Thomas, Money creation in the modern economy",
+   "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy"
+  },
+  {
+   "claim": "M2 about $22.3 trillion (Nov 2025, seasonally adjusted)",
+   "source": "Federal Reserve H.6 Money Stock Measures",
+   "url": "https://www.federalreserve.gov/releases/h6/20251125"
+  },
+  {
+   "claim": "Currency component of M1 about $2.33 trillion (Oct 2025)",
+   "source": "Federal Reserve H.6 / FRED",
+   "url": "https://www.federalreserve.gov/releases/h6/20251125"
+  },
+  {
+   "claim": "Reserve requirement ratios reduced to zero percent effective March 26, 2020",
+   "source": "Federal Reserve Board, Reserve Requirements",
+   "url": "https://www.federalreserve.gov/monetarypolicy/reservereq.htm"
+  },
+  {
+   "claim": "About $42 billion in attempted withdrawals from Silicon Valley Bank on March 9, 2023; closed March 10, 2023",
+   "source": "FDIC speech March 29, 2023, and regulatory filings reported by Bloomberg",
+   "url": "https://www.fdic.gov/news/speeches/2023/spmar2923.html"
+  },
+  {
+   "claim": "FDIC standard insurance $250,000 per depositor, per insured bank, for each account ownership category",
+   "source": "FDIC, Deposit Insurance",
+   "url": "https://www.fdic.gov/resources/deposit-insurance"
+  }
+ ]
+}
