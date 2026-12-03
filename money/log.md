@@ -8,6 +8,7 @@
 | 2026-12-02 21:00 | short | Inflation Fell From 9% to 3%. Prices Didn't. | money/shorts/s01-inflation-speed/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=613464350425435983 | scheduled |
 | 2026-12-05 21:00 | short | You Pay in Full. They Still Make 2.3% | money/shorts/s02-card-swipe/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=-918518106749187829 | scheduled |
 | 2026-12-06 21:00 | short | Why the Fed Wants Prices to Rise 2% | money/shorts/s03-fed-wants-2/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=-7035942491492692412 | scheduled |
+| 2026-12-04 22:00 | long | How Banks Create Money (Only 1 in 10 Dollars Is Cash) | money/episodes/03-banks-create-money/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=-5145175508040988688 | scheduled, 7.5 min, custom thumbnail accepted |
 
 ## Numbers
 | Date | Subscribers | Views (7d) | Watch hours (total) | Notes |
