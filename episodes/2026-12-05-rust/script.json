@@ -1,0 +1,213 @@
+{
+ "title": "لماذا يصدأ الحديد ولا يصدأ الذهب؟ قناع عمره 3000 سنة",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+5%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "سيارتك تصدأ مع الوقت",
+   "tts": "سَيّارَتُكَ تَصْدَأُ مَعَ الوَقْت",
+   "at": [
+    0.2,
+    1.5
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "والذهب لا يصدأ أبدًا!",
+   "tts": "والذَّهَبُ لا يَصْدَأُ أبَدًا!",
+   "at": [
+    1.5,
+    2.9
+   ]
+  },
+  {
+   "caption": "لماذا؟",
+   "tts": "لِماذا؟",
+   "at": [
+    2.9,
+    4.2
+   ],
+   "pause_before": 0.25
+  },
+  {
+   "caption": "الصدأ تفاعل بين ثلاثة",
+   "tts": "الصَّدَأُ تَفاعُلٌ بَيْنَ ثَلاثَة",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "الحديد والأكسجين والماء",
+   "tts": "الحَديدُ والأُكْسِجينُ والماء",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "فيتكوّن أكسيد الحديد الأحمر",
+   "tts": "فَيَتَكَوَّنُ أُكْسيدُ الحَديدِ الأحْمَر",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "والصدأ هش يتقشر",
+   "tts": "والصَّدَأُ هَشٌّ يَتَقَشَّر",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فيكشف حديدًا جديدًا تحته",
+   "tts": "فَيَكْشِفُ حَديدًا جَديدًا تَحْتَه",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "ويستمر الأكل حتى يتآكل",
+   "tts": "ويَسْتَمِرُّ الأكْلُ حَتّى يَتَآكَل",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "أما الذهب فعنصر خامل",
+   "tts": "أمّا الذَّهَبُ فَعُنْصُرٌ خامِل",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "الأكسجين لا يرتبط به",
+   "tts": "الأُكْسِجينُ لا يَرْتَبِطُ بِه",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "فيرتد عنه ولا يغيّره",
+   "tts": "فَيَرْتَدُّ عَنْهُ ولا يُغَيِّرُه",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "ولهذا بقي قناع توت عنخ آمون",
+   "tts": "ولِهذا بَقِيَ قِناعُ توت عَنْخ آمون",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "لامعًا أكثر من ٣٠٠٠ سنة",
+   "tts": "لامِعًا أكْثَرَ مِنْ ثَلاثَةِ آلافِ سَنَة",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "الحديد يتفاعل… والذهب يرفض!",
+   "tts": "الحَديدُ يَتَفاعَل، والذَّهَبُ يَرْفُض!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "pop": [
+   1.6,
+   2.95,
+   4.5,
+   10.7,
+   17.1,
+   21.0,
+   23.3,
+   27.1
+  ],
+  "ding": [
+   25.2
+  ],
+  "spark": [
+   8.6
+  ]
+ },
+ "en": {
+  "title": "Iron vs Gold: Why Only 1 Rusts",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "Your car rusts over time"
+   },
+   {
+    "caption": "but gold never rusts!"
+   },
+   {
+    "caption": "Why?"
+   },
+   {
+    "caption": "Rust needs three things"
+   },
+   {
+    "caption": "iron, oxygen and water"
+   },
+   {
+    "caption": "making red iron oxide"
+   },
+   {
+    "caption": "Rust is flaky and peels off"
+   },
+   {
+    "caption": "exposing fresh iron underneath"
+   },
+   {
+    "caption": "so it keeps eating away"
+   },
+   {
+    "caption": "Gold is a lazy metal"
+   },
+   {
+    "caption": "oxygen won't bond with it"
+   },
+   {
+    "caption": "it just bounces right off"
+   },
+   {
+    "caption": "That's why Tutankhamun's mask"
+   },
+   {
+    "caption": "still shines after 3,000 years"
+   },
+   {
+    "caption": "Iron reacts, gold refuses!"
+   }
+  ]
+ }
+}

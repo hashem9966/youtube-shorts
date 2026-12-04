@@ -1,0 +1,59 @@
+1
+00:00:00,150 --> 00:00:01,005
+A tiny balloon
+
+2
+00:00:01,005 --> 00:00:02,467
+explains how rockets fly!
+
+3
+00:00:02,467 --> 00:00:02,909
+How?
+
+4
+00:00:03,109 --> 00:00:04,315
+There's no air in space
+
+5
+00:00:04,315 --> 00:00:05,797
+nothing for a rocket to push on
+
+6
+00:00:05,797 --> 00:00:06,822
+So how does it move?
+
+7
+00:00:07,022 --> 00:00:08,587
+Blow up a balloon, let go
+
+8
+00:00:08,587 --> 00:00:09,767
+air rushes out the back
+
+9
+00:00:09,767 --> 00:00:11,061
+and the balloon shoots forward!
+
+10
+00:00:11,261 --> 00:00:12,366
+That's Newton's third law
+
+11
+00:00:12,366 --> 00:00:13,819
+every action has a reaction
+
+12
+00:00:13,819 --> 00:00:15,022
+equal and opposite
+
+13
+00:00:15,222 --> 00:00:16,829
+A rocket blasts gas backward
+
+14
+00:00:16,829 --> 00:00:18,498
+carrying its own oxygen to burn
+
+15
+00:00:18,698 --> 00:00:20,235
+A rocket is a giant balloon!

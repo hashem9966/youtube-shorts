@@ -1,0 +1,77 @@
+{
+ "ar": {
+  "title": "كيف يطير الصاروخ في الفضاء بلا هواء؟ قانون نيوتن الثالث",
+  "cover_text": "سر الدفع!",
+  "description": "كيف يتحرك الصاروخ في الفضاء ولا يوجد هواء يستند إليه؟ انفخ بالونًا ثم اتركه: الهواء يندفع للخلف فيندفع البالون للأمام. هذا قانون نيوتن الثالث: لكل فعل رد فعل مساوٍ له ومعاكس في الاتجاه.\nوالصاروخ يقذف الغاز الساخن للخلف بقوة، ويحمل أكسجينه معه ليشتعل وقوده. الصاروخ بالون عملاق!\n\n#علوم #فضاء #shorts",
+  "tags": [
+   "كيف يطير الصاروخ",
+   "الصاروخ في الفضاء",
+   "قانون نيوتن الثالث",
+   "لكل فعل رد فعل",
+   "تجربة البالون",
+   "الفضاء",
+   "وقود الصواريخ",
+   "فيزياء",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "جربت تجربة البالون من قبل؟ 🎈🚀👇"
+ },
+ "en": {
+  "title": "How Rockets Fly With 0 Air: Newton's 3rd Law",
+  "cover_text": "The push secret!",
+  "description": "How does a rocket move in space with no air to push on? Blow up a balloon and let go: air rushes out the back and the balloon shoots forward. That's Newton's third law: every action has an equal and opposite reaction.\nA rocket blasts hot gas backward and carries its own oxygen to burn its fuel. A rocket is a giant balloon!\n\n#science #space #shorts",
+  "tags": [
+   "how do rockets work in space",
+   "how rockets fly without air",
+   "newton's third law",
+   "action and reaction",
+   "balloon rocket",
+   "rocket science",
+   "rocket oxidizer",
+   "physics",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "Ever made a balloon rocket? 🎈🚀👇"
+ },
+ "hooks": [
+  {
+   "ar": "بالون صغير يشرح لك كيف يطير الصاروخ! كيف؟",
+   "en": "A balloon explains how 1 rocket reaches space. How?",
+   "score": 46,
+   "used": true
+  },
+  {
+   "en": "Space has 0 air, so what pushes a rocket?",
+   "score": 43
+  },
+  {
+   "en": "A rocket flies with nothing to push against. How?",
+   "score": 38
+  },
+  {
+   "en": "There's no air in space, yet rockets speed up. How?",
+   "score": 38
+  },
+  {
+   "en": "Rockets carry their own air into space. Why?",
+   "score": 37
+  }
+ ],
+ "test": "new test: space topic explained through an everyday object (balloon analogy hook)",
+ "facts": [
+  {
+   "claim": "Rocket thrust comes from Newton's third law: exhaust pushed backward, rocket pushed forward",
+   "source": "NASA Glenn Research Center, Rocket thrust"
+  },
+  {
+   "claim": "Rockets need nothing external to push against; they work better in vacuum",
+   "source": "NASA Glenn; Live Science, How do space rockets work without air?"
+  },
+  {
+   "claim": "Rockets carry their own oxidizer (e.g. liquid oxygen) to burn fuel",
+   "source": "Live Science; NASA Glenn, Liquid rocket engine"
+  }
+ ]
+}

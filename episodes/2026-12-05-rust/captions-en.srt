@@ -1,0 +1,59 @@
+1
+00:00:00,150 --> 00:00:01,361
+Your car rusts over time
+
+2
+00:00:01,361 --> 00:00:02,584
+but gold never rusts!
+
+3
+00:00:02,584 --> 00:00:03,064
+Why?
+
+4
+00:00:03,264 --> 00:00:04,402
+Rust needs three things
+
+5
+00:00:04,402 --> 00:00:06,012
+iron, oxygen and water
+
+6
+00:00:06,012 --> 00:00:07,541
+making red iron oxide
+
+7
+00:00:07,741 --> 00:00:09,318
+Rust is flaky and peels off
+
+8
+00:00:09,318 --> 00:00:11,032
+exposing fresh iron underneath
+
+9
+00:00:11,032 --> 00:00:12,358
+so it keeps eating away
+
+10
+00:00:12,558 --> 00:00:13,808
+Gold is a lazy metal
+
+11
+00:00:13,808 --> 00:00:15,075
+oxygen won't bond with it
+
+12
+00:00:15,075 --> 00:00:16,527
+it just bounces right off
+
+13
+00:00:16,727 --> 00:00:18,196
+That's why Tutankhamun's mask
+
+14
+00:00:18,196 --> 00:00:20,233
+still shines after 3,000 years
+
+15
+00:00:20,433 --> 00:00:22,382
+Iron reacts, gold refuses!

@@ -1,0 +1,81 @@
+{
+ "ar": {
+  "title": "لماذا يصدأ الحديد ولا يصدأ الذهب؟ قناع عمره 3000 سنة",
+  "cover_text": "لامع للأبد!",
+  "description": "لماذا تصدأ سيارتك ولا يصدأ الذهب أبدًا؟ الصدأ تفاعل بين الحديد والأكسجين والماء، فيتكوّن أكسيد الحديد الأحمر. والصدأ هش يتقشر ويكشف حديدًا جديدًا، فيستمر التآكل.\nأما الذهب فعنصر خامل لا يرتبط به الأكسجين، ولهذا بقي قناع توت عنخ آمون لامعًا أكثر من 3000 سنة.\n\n#علوم #كيمياء #shorts",
+  "tags": [
+   "لماذا يصدأ الحديد",
+   "الصدأ",
+   "لماذا لا يصدأ الذهب",
+   "أكسيد الحديد",
+   "الذهب",
+   "التآكل",
+   "قناع توت عنخ آمون",
+   "كيمياء",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "ما أكثر شيء صدئ عندك في البيت؟ 🔩👇"
+ },
+ "en": {
+  "title": "Iron vs Gold: Why Only 1 Rusts",
+  "cover_text": "Shines forever!",
+  "description": "Why does your car rust while gold never does? Rust needs iron, oxygen and water, which make red iron oxide. Rust is flaky, so it peels off and exposes fresh iron, and the eating continues.\nGold is unreactive: oxygen won't bond with it. That's why Tutankhamun's gold mask still shines after more than 3,000 years.\n\n#science #chemistry #shorts",
+  "tags": [
+   "why does iron rust",
+   "why gold doesn't rust",
+   "rust",
+   "iron oxide",
+   "corrosion",
+   "gold",
+   "tutankhamun mask",
+   "chemistry",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "What's the rustiest thing you own? 🔩👇"
+ },
+ "hooks": [
+  {
+   "ar": "سيارتك تصدأ مع الوقت، والذهب لا يصدأ أبدًا! لماذا؟",
+   "en": "Your car rusts, but gold never does. Why?",
+   "score": 55,
+   "used": true
+  },
+  {
+   "en": "Iron falls apart in years, gold lasts 3000. Why?",
+   "score": 44
+  },
+  {
+   "en": "A gold mask stayed shiny for 3000 years. How?",
+   "score": 44
+  },
+  {
+   "en": "Oxygen is eating your iron right now. How?",
+   "score": 43
+  },
+  {
+   "en": "Iron turns red and crumbles, gold stays shiny forever. Why?",
+   "score": 38
+  }
+ ],
+ "test": "strong pattern: everyday 'why' contrast with a concrete number",
+ "facts": [
+  {
+   "claim": "Rust is hydrated iron(III) oxide formed by iron reacting with oxygen and water",
+   "source": "Royal Society of Chemistry (Education in Chemistry); BYJU'S chemistry"
+  },
+  {
+   "claim": "Rust is flaky/porous, exposing fresh iron so corrosion continues",
+   "source": "Royal Society of Chemistry"
+  },
+  {
+   "claim": "Gold is a noble, unreactive metal; oxygen does not bond to its surface",
+   "source": "Science News, Physics explains why gold stays pristine; Scientific American"
+  },
+  {
+   "claim": "Tutankhamun's gold mask (~1323 BC) is over 3,000 years old and still shines",
+   "source": "Encyclopaedia Britannica, Tutankhamun"
+  }
+ ]
+}
