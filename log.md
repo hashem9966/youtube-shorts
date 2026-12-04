@@ -45,6 +45,10 @@
 | 2026-12-04 | البحر المالح (إنجليزي) | 35 Grams of Salt in Every Liter of Sea | episodes/2026-12-04-salty-sea/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-8980967836493263030 | مجدول 4/12 15:30 |
 | 2026-12-04 | دوران الأرض (عربي) | لماذا لا تحس بدوران الأرض؟ 1600 كم في الساعة! | episodes/2026-12-04-earth-spin/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-5603459920174956220 | مجدول 4/12 18:00 |
 | 2026-12-04 | دوران الأرض (إنجليزي) | Earth Spins at 1,600 km/h. Why Can't You Feel It? | episodes/2026-12-04-earth-spin/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-6753504291393748504 | مجدول 4/12 21:00 |
+| 2026-12-05 | الصدأ (عربي) | لماذا يصدأ الحديد ولا يصدأ الذهب؟ قناع عمره 3000 سنة | episodes/2026-12-05-rust/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=2059372539125383937 | مجدول 5/12 13:00 |
+| 2026-12-05 | الصدأ (إنجليزي) | Iron vs Gold: Why Only 1 Rusts | episodes/2026-12-05-rust/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-3785846029691172002 | مجدول 5/12 15:30 |
+| 2026-12-05 | الصاروخ (عربي) | كيف يطير الصاروخ في الفضاء بلا هواء؟ قانون نيوتن الثالث | episodes/2026-12-05-rocket/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=526839764505872653 | مجدول 5/12 18:00 |
+| 2026-12-05 | الصاروخ (إنجليزي) | How Rockets Fly With 0 Air: Newton's 3rd Law | episodes/2026-12-05-rocket/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-4954630782595546260 | مجدول 5/12 21:00 |
 
 ## أرقام القناة اليومية
 | التاريخ | المشتركين | مشاهدات ٢٤ ساعة | مشاهدات ٧ أيام | أفضل فيديو | ملاحظة |
@@ -64,6 +68,7 @@
 | 2026-12-01 | 13 (+5) | غير متاح في Metricool | غير متاح | — | أول قفزة واضحة في المشتركين. منشورات اليوم الأربعة (السيارة السوداء وإيفرست) مجدولة وحالتها PENDING. |
 | 2026-12-02 | 14 (+1) | غير متاح في Metricool | غير متاح | — | منشورات اليوم الأربعة (قوس قزح وGPS) مجدولة وحالتها PENDING. |
 | 2026-12-03 | 17 (+3) | غير متاح في Metricool | غير متاح | — | منشورات اليوم الأربعة (الصابون وشاشة اللمس) مجدولة وحالتها PENDING. |
+| 2026-12-04 | 17 | غير متاح في Metricool | غير متاح | — | منشورات اليوم الأربعة (البحر المالح ودوران الأرض) مجدولة وحالتها PENDING. |
 
 ## مراجعة الجمعة 2026-12-04
 - **البيانات:** القناة عمرها 12 يومًا، وفيها حوالي 40 فيديو منشور (عربي وإنجليزي). المشتركون ارتفعوا من 7 (27/11) إلى 17. Metricool ما زال لا يعطي مشاهدات ولا مدة مشاهدة لأي فيديو (YTVP فارغة)، فلا يمكن ترتيب المواضيع أو الخطافات بالأرقام.
