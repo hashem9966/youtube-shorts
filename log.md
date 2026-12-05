@@ -49,6 +49,10 @@
 | 2026-12-05 | الصدأ (إنجليزي) | Iron vs Gold: Why Only 1 Rusts | episodes/2026-12-05-rust/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-3785846029691172002 | مجدول 5/12 15:30 |
 | 2026-12-05 | الصاروخ (عربي) | كيف يطير الصاروخ في الفضاء بلا هواء؟ قانون نيوتن الثالث | episodes/2026-12-05-rocket/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=526839764505872653 | مجدول 5/12 18:00 |
 | 2026-12-05 | الصاروخ (إنجليزي) | How Rockets Fly With 0 Air: Newton's 3rd Law | episodes/2026-12-05-rocket/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-4954630782595546260 | مجدول 5/12 21:00 |
+| 2026-12-06 | العاصفة الرملية (عربي) | كيف تتكوّن العاصفة الرملية؟ جدار بعرض كيلومترات | episodes/2026-12-06-sandstorm/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-5768156706565305512 | مجدول 6/12 13:00 |
+| 2026-12-06 | العاصفة الرملية (إنجليزي) | How Haboobs Form in 23 Seconds | episodes/2026-12-06-sandstorm/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-2232688526002337601 | مجدول 6/12 15:30 |
+| 2026-12-06 | ارتفاع الطائرات (عربي) | لماذا تطير الطائرات على ارتفاع 10 كم؟ | episodes/2026-12-06-plane-altitude/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-5340300755004535875 | مجدول 6/12 18:00 |
+| 2026-12-06 | ارتفاع الطائرات (إنجليزي) | Why Do Planes Cruise at 10 km? | episodes/2026-12-06-plane-altitude/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-7584985215412449467 | مجدول 6/12 21:00 |
 
 ## أرقام القناة اليومية
 | التاريخ | المشتركين | مشاهدات ٢٤ ساعة | مشاهدات ٧ أيام | أفضل فيديو | ملاحظة |
@@ -69,6 +73,7 @@
 | 2026-12-02 | 14 (+1) | غير متاح في Metricool | غير متاح | — | منشورات اليوم الأربعة (قوس قزح وGPS) مجدولة وحالتها PENDING. |
 | 2026-12-03 | 17 (+3) | غير متاح في Metricool | غير متاح | — | منشورات اليوم الأربعة (الصابون وشاشة اللمس) مجدولة وحالتها PENDING. |
 | 2026-12-04 | 17 | غير متاح في Metricool | غير متاح | — | منشورات اليوم الأربعة (البحر المالح ودوران الأرض) مجدولة وحالتها PENDING. |
+| 2026-12-05 | 19 (+2) | غير متاح في Metricool | غير متاح | — | منشورات اليوم الأربعة (الصدأ والصاروخ) مجدولة وحالتها PENDING. |
 
 ## مراجعة الجمعة 2026-12-04
 - **البيانات:** القناة عمرها 12 يومًا، وفيها حوالي 40 فيديو منشور (عربي وإنجليزي). المشتركون ارتفعوا من 7 (27/11) إلى 17. Metricool ما زال لا يعطي مشاهدات ولا مدة مشاهدة لأي فيديو (YTVP فارغة)، فلا يمكن ترتيب المواضيع أو الخطافات بالأرقام.
