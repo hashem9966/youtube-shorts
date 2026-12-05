@@ -1,0 +1,59 @@
+1
+00:00:00,150 --> 00:00:01,994
+Your plane flies 10 km high
+
+2
+00:00:01,994 --> 00:00:02,991
+for a hidden reason!
+
+3
+00:00:02,991 --> 00:00:03,531
+What is it?
+
+4
+00:00:03,731 --> 00:00:05,186
+Higher up, the air thins out
+
+5
+00:00:05,186 --> 00:00:06,341
+and at 10 kilometers
+
+6
+00:00:06,341 --> 00:00:08,112
+air is about 4 times thinner
+
+7
+00:00:08,312 --> 00:00:09,646
+Thick air pushes against the plane
+
+8
+00:00:09,646 --> 00:00:10,682
+like running through water
+
+9
+00:00:10,682 --> 00:00:11,987
+so it burns more fuel
+
+10
+00:00:12,187 --> 00:00:13,349
+Thin air means less drag
+
+11
+00:00:13,349 --> 00:00:14,525
+fast flight on less fuel
+
+12
+00:00:14,525 --> 00:00:15,367
+That's the secret!
+
+13
+00:00:15,567 --> 00:00:16,816
+But it won't climb much higher
+
+14
+00:00:16,816 --> 00:00:18,118
+its engines still need air
+
+15
+00:00:18,318 --> 00:00:20,221
+The hidden reason: saving fuel!

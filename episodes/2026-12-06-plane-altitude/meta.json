@@ -1,0 +1,77 @@
+{
+ "ar": {
+  "title": "لماذا تطير الطائرات على ارتفاع 10 كم؟",
+  "cover_text": "السبب الخفي",
+  "description": "لماذا تطير الطائرة على ارتفاع حوالي 10 كيلومترات؟ كلما صعدنا قل الهواء، وعلى هذا الارتفاع يصبح الهواء أخف بحوالي أربع مرات. والهواء الكثيف يقاوم الطائرة مثل الركض داخل الماء، فتحرق وقودًا أكثر.\nفي الهواء الخفيف مقاومة أقل، فتطير بسرعة بوقود أقل. لكنها لا تصعد أعلى بكثير لأن محركاتها تحتاج الهواء.\n\n#علوم #طيران #shorts",
+  "tags": [
+   "لماذا تطير الطائرات عاليا",
+   "ارتفاع الطيران",
+   "الطائرة",
+   "مقاومة الهواء",
+   "توفير الوقود",
+   "كثافة الهواء",
+   "الطيران",
+   "فيزياء",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "كم مرة سافرت بالطائرة هذه السنة؟ ✈️👇"
+ },
+ "en": {
+  "title": "Why Do Planes Cruise at 10 km?",
+  "cover_text": "The hidden reason",
+  "description": "Why do airliners cruise around 10 km up? Air thins as you climb, and at 10 km it's about four times less dense. Thick air pushes against a plane like running through water, so it burns more fuel.\nThin air means less drag: fast flight on less fuel. But the plane won't climb much higher, because its engines still need air.\n\n#science #aviation #shorts",
+  "tags": [
+   "why do planes fly so high",
+   "cruising altitude",
+   "35000 feet",
+   "air density",
+   "drag",
+   "fuel efficiency",
+   "aviation",
+   "physics",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "How many flights have you taken this year? ✈️👇"
+ },
+ "hooks": [
+  {
+   "ar": "طائرتك تطير على ارتفاع ١٠ كم لسبب خفي! ما هو؟",
+   "en": "Your plane flies 10 km high for 1 hidden reason. What?",
+   "score": 59,
+   "used": true
+  },
+  {
+   "en": "Planes climb 10 km just to save your fuel. Why?",
+   "score": 50
+  },
+  {
+   "en": "At 10 km up, the air is 4 times thinner. Why fly there?",
+   "score": 47
+  },
+  {
+   "en": "Why does every jet cruise at about 10 km?",
+   "score": 44
+  }
+ ],
+ "test": "new test: 'hidden reason' hook format",
+ "facts": [
+  {
+   "claim": "Airliners cruise around 10–12 km (33,000–39,000 ft)",
+   "source": "Military Aerospace, Why commercial aircraft cruise around 35,000 feet; Stanford WideScope"
+  },
+  {
+   "claim": "Air density at ~35,000 ft is about a quarter of sea level",
+   "source": "Standard atmosphere; Military Aerospace article"
+  },
+  {
+   "claim": "Thinner air means less drag, so less fuel for the same speed",
+   "source": "Military Aerospace; Stanford WideScope"
+  },
+  {
+   "claim": "Jet engines need air (oxygen) and wings need air for lift, limiting how high airliners fly",
+   "source": "Stanford WideScope; Military Aerospace"
+  }
+ ]
+}

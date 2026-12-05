@@ -1,0 +1,210 @@
+{
+ "title": "كيف تتكوّن العاصفة الرملية؟ جدار بعرض كيلومترات",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+5%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "عاصفة رملية ضخمة",
+   "tts": "عاصِفَةٌ رَمْلِيَّةٌ ضَخْمَة",
+   "at": [
+    0.2,
+    1.5
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "تبدأ من غيمة في السماء!",
+   "tts": "تَبْدَأُ مِنْ غَيْمَةٍ في السَّماء!",
+   "at": [
+    1.5,
+    2.9
+   ]
+  },
+  {
+   "caption": "كيف؟",
+   "tts": "كَيْف؟",
+   "at": [
+    2.9,
+    4.2
+   ],
+   "pause_before": 0.25
+  },
+  {
+   "caption": "كثير منها يبدأ بعاصفة رعدية",
+   "tts": "كَثيرٌ مِنْها يَبْدَأُ بِعاصِفَةٍ رَعْدِيَّة",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فيها هواء بارد ثقيل",
+   "tts": "فيها هَواءٌ بارِدٌ ثَقيل",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "يهبط بقوة نحو الأرض",
+   "tts": "يَهْبِطُ بِقُوَّةٍ نَحْوَ الأرْض",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "وعندما يرتطم بالأرض",
+   "tts": "وعِنْدَما يَرْتَطِمُ بِالأرْض",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "لا يجد طريقًا إلا للجوانب",
+   "tts": "لا يَجِدُ طَريقًا إلّا لِلْجَوانِب",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "فينطلق كرياح سريعة جدًا",
+   "tts": "فَيَنْطَلِقُ كَرِياحٍ سَريعَةٍ جِدًّا",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "الرياح تضرب حبات الرمل",
+   "tts": "الرِّياحُ تَضْرِبُ حَبّاتِ الرَّمْل",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فتقفز وتضرب غيرها",
+   "tts": "فَتَقْفِزُ وتَضْرِبُ غَيْرَها",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "والغبار الناعم يطير عاليًا",
+   "tts": "والغُبارُ النّاعِمُ يَطيرُ عالِيًا",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "فيتكوّن جدار بعرض كيلومترات",
+   "tts": "فَيَتَكَوَّنُ جِدارٌ بِعَرْضِ كيلومِترات",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "ويتحرك بسرعة السيارة!",
+   "tts": "ويَتَحَرَّكُ بِسُرْعَةِ السَّيّارَة!",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "العاصفة الرملية… تبدأ من السماء!",
+   "tts": "العاصِفَةُ الرَّمْلِيَّة، تَبْدَأُ مِنَ السَّماء!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8,
+   14.7
+  ],
+  "pop": [
+   1.6,
+   2.95,
+   4.5,
+   17.1,
+   19.0,
+   27.1
+  ],
+  "boom": [
+   6.5,
+   10.7
+  ]
+ },
+ "en": {
+  "title": "How Haboobs Form in 23 Seconds",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "A giant sandstorm"
+   },
+   {
+    "caption": "starts with a cloud in the sky!"
+   },
+   {
+    "caption": "How?"
+   },
+   {
+    "caption": "Many begin with a thunderstorm"
+   },
+   {
+    "caption": "full of cold, heavy air"
+   },
+   {
+    "caption": "that crashes down to the ground"
+   },
+   {
+    "caption": "When it hits the ground"
+   },
+   {
+    "caption": "it can only go sideways"
+   },
+   {
+    "caption": "so it bursts out as fierce wind"
+   },
+   {
+    "caption": "The wind hits the sand grains"
+   },
+   {
+    "caption": "they bounce and knock others loose"
+   },
+   {
+    "caption": "and fine dust flies up high"
+   },
+   {
+    "caption": "A wall kilometers wide forms"
+   },
+   {
+    "caption": "moving as fast as a car!"
+   },
+   {
+    "caption": "Sandstorms start in the sky!"
+   }
+  ]
+ }
+}

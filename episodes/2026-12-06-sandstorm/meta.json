@@ -1,0 +1,73 @@
+{
+ "ar": {
+  "title": "كيف تتكوّن العاصفة الرملية؟ جدار بعرض كيلومترات",
+  "cover_text": "من الغيمة!",
+  "description": "كيف تتكوّن العاصفة الرملية الضخمة؟ كثير منها يبدأ بعاصفة رعدية فيها هواء بارد ثقيل يهبط بقوة نحو الأرض، فلا يجد طريقًا إلا للجوانب، فينطلق كرياح سريعة جدًا.\nالرياح تضرب حبات الرمل فتقفز وتضرب غيرها، والغبار الناعم يطير عاليًا، فيتكوّن جدار بعرض كيلومترات يتحرك بسرعة قد تصل إلى 100 كم في الساعة.\n\n#علوم #طقس #shorts",
+  "tags": [
+   "كيف تتكون العاصفة الرملية",
+   "العاصفة الرملية",
+   "الهبوب",
+   "عاصفة غبار",
+   "العاصفة الرعدية",
+   "الرياح",
+   "الصحراء",
+   "طقس",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "متى آخر مرة شفت عاصفة رملية في مدينتك؟ 🌪️👇"
+ },
+ "en": {
+  "title": "How Haboobs Form in 23 Seconds",
+  "cover_text": "From a cloud!",
+  "description": "How does a giant sandstorm form? Many begin with a thunderstorm: cold, heavy air crashes down, hits the ground and can only go sideways, bursting out as fierce wind.\nThe wind makes sand grains bounce and knock others loose while fine dust flies high, building a wall kilometers wide that can move up to 100 km/h.\n\n#science #weather #shorts",
+  "tags": [
+   "how do sandstorms form",
+   "haboob",
+   "dust storm",
+   "sandstorm",
+   "thunderstorm downdraft",
+   "gust front",
+   "desert weather",
+   "weather",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "Have you ever been caught in a sandstorm? 🌪️👇"
+ },
+ "hooks": [
+  {
+   "ar": "عاصفة رملية ضخمة تبدأ من غيمة في السماء! كيف؟",
+   "en": "Your sandstorm begins with 1 thunderstorm. How?",
+   "score": 52,
+   "used": true
+  },
+  {
+   "en": "This dust wall is 100 km wide and moves like a car. How?",
+   "score": 44
+  },
+  {
+   "en": "A sandstorm starts in the sky, not the desert. How?",
+   "score": 38
+  },
+  {
+   "en": "A wall of sand taller than towers is coming. Where from?",
+   "score": 36
+  }
+ ],
+ "test": "strong pattern: local everyday phenomenon (Gulf sandstorms) with a surprising cause",
+ "facts": [
+  {
+   "claim": "Haboobs usually arise from thunderstorm downdrafts; air hits the ground and spreads outward as a gust front",
+   "source": "Wikipedia, Haboob; HowStuffWorks"
+  },
+  {
+   "claim": "Dust walls can be up to ~100 km wide and kilometers high; winds ~50–100 km/h",
+   "source": "Wikipedia, Haboob; PBS NewsHour"
+  },
+  {
+   "claim": "Wind makes sand grains bounce (saltation), knocking others loose and lifting fine dust",
+   "source": "Wikipedia, Saltation (geology)"
+  }
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "title": "لماذا تطير الطائرات على ارتفاع 10 كم؟",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+5%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "طائرتك تطير على ارتفاع ١٠ كم",
+   "tts": "طائِرَتُكَ تَطيرُ عَلى ارْتِفاعِ عَشَرَةِ كيلومِترات",
+   "at": [
+    0.2,
+    1.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "لسبب خفي!",
+   "tts": "لِسَبَبٍ خَفِيّ!",
+   "at": [
+    1.6,
+    2.9
+   ]
+  },
+  {
+   "caption": "ما هو؟",
+   "tts": "ما هُوَ؟",
+   "at": [
+    2.9,
+    4.2
+   ],
+   "pause_before": 0.25
+  },
+  {
+   "caption": "كلما صعدنا قل الهواء",
+   "tts": "كُلَّما صَعِدْنا قَلَّ الهَواء",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "وعلى ارتفاع ١٠ كيلومترات",
+   "tts": "وعَلى ارْتِفاعِ عَشَرَةِ كيلومِترات",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "الهواء أخف بأربع مرات تقريبًا",
+   "tts": "الهَواءُ أخَفُّ بِأرْبَعِ مَرّاتٍ تَقْريبًا",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "والهواء الكثيف يقاوم الطائرة",
+   "tts": "والهَواءُ الكَثيفُ يُقاوِمُ الطّائِرَة",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "مثل الركض داخل الماء",
+   "tts": "مِثْلَ الرَّكْضِ داخِلَ الماء",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "فتحرق وقودًا أكثر",
+   "tts": "فَتَحْرِقُ وَقودًا أكْثَر",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "في الهواء الخفيف مقاومة أقل",
+   "tts": "في الهَواءِ الخَفيفِ مُقاوَمَةٌ أقَلّ",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فتطير بسرعة بوقود أقل",
+   "tts": "فَتَطيرُ بِسُرْعَةٍ بِوَقودٍ أقَلّ",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "وهذا هو السر!",
+   "tts": "وهذا هُوَ السِّرّ!",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "لكنها لا تصعد أعلى بكثير",
+   "tts": "لكِنَّها لا تَصْعَدُ أعْلى بِكَثير",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "لأن محركاتها تحتاج الهواء",
+   "tts": "لأنَّ مُحَرِّكاتِها تَحْتاجُ الهَواء",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "السبب الخفي… توفير الوقود!",
+   "tts": "السَّبَبُ الخَفِيّ، تَوْفيرُ الوَقود!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "pop": [
+   1.7,
+   2.95,
+   4.5,
+   8.5,
+   10.7,
+   17.1,
+   23.3,
+   27.1
+  ],
+  "ding": [
+   21.0
+  ]
+ },
+ "en": {
+  "title": "Why Do Planes Cruise at 10 km?",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "Your plane flies 10 km high"
+   },
+   {
+    "caption": "for a hidden reason!"
+   },
+   {
+    "caption": "What is it?"
+   },
+   {
+    "caption": "Higher up, the air thins out"
+   },
+   {
+    "caption": "and at 10 kilometers"
+   },
+   {
+    "caption": "air is about 4 times thinner"
+   },
+   {
+    "caption": "Thick air pushes against the plane"
+   },
+   {
+    "caption": "like running through water"
+   },
+   {
+    "caption": "so it burns more fuel"
+   },
+   {
+    "caption": "Thin air means less drag"
+   },
+   {
+    "caption": "fast flight on less fuel"
+   },
+   {
+    "caption": "That's the secret!"
+   },
+   {
+    "caption": "But it won't climb much higher"
+   },
+   {
+    "caption": "its engines still need air"
+   },
+   {
+    "caption": "The hidden reason: saving fuel!"
+   }
+  ]
+ }
+}
