@@ -1,0 +1,214 @@
+{
+ "title": "كيف يتكوّن البرق؟ الغيمة بطارية عملاقة",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+5%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "الغيمة تشحن نفسها مثل جوالك",
+   "tts": "الغَيْمَةُ تَشْحَنُ نَفْسَها مِثْلَ جَوّالِك",
+   "at": [
+    0.2,
+    1.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "ثم تطلق شرارة عملاقة!",
+   "tts": "ثُمَّ تُطْلِقُ شَرارَةً عِمْلاقَة!",
+   "at": [
+    1.6,
+    2.9
+   ]
+  },
+  {
+   "caption": "كيف؟",
+   "tts": "كَيْف؟",
+   "at": [
+    2.9,
+    4.2
+   ],
+   "pause_before": 0.25
+  },
+  {
+   "caption": "داخل الغيمة رياح صاعدة قوية",
+   "tts": "داخِلَ الغَيْمَةِ رِياحٌ صاعِدَةٌ قَوِيَّة",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "تحمل بلورات جليد صغيرة",
+   "tts": "تَحْمِلُ بِلَّوْراتِ جَليدٍ صَغيرَة",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "وحبات بَرَد لينة",
+   "tts": "وحَبّاتِ بَرَدٍ لَيِّنَة",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "تتصادم ملايين المرات",
+   "tts": "تَتَصادَمُ مَلايينَ المَرّات",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فتنتقل الشحنات بينها",
+   "tts": "فَتَنْتَقِلُ الشُّحْناتُ بَيْنَها",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "مثل البالون حين تحكه بشعرك",
+   "tts": "مِثْلَ البالونِ حينَ تَحُكُّهُ بِشَعْرِك",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "البلورات الخفيفة تصعد موجبة",
+   "tts": "البِلَّوْراتُ الخَفيفَةُ تَصْعَدُ موجِبَة",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "والحبات الثقيلة تبقى سالبة",
+   "tts": "والحَبّاتُ الثَّقيلَةُ تَبْقى سالِبَة",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "فتصبح الغيمة بطارية ضخمة",
+   "tts": "فَتُصْبِحُ الغَيْمَةُ بَطّارِيَّةً ضَخْمَة",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "وعندما يكبر الفرق جدًا",
+   "tts": "وعِنْدَما يَكْبُرُ الفَرْقُ جِدًّا",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "تقفز الشحنة… برقًا!",
+   "tts": "تَقْفِزُ الشُّحْنَة، بَرْقًا!",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "البرق… شرارة بطارية في السماء!",
+   "tts": "البَرْق، شَرارَةُ بَطّارِيَّةٍ في السَّماء!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "pop": [
+   1.7,
+   2.95,
+   4.5,
+   10.7,
+   17.1,
+   19.0,
+   23.3,
+   27.1
+  ],
+  "boom": [
+   25.1
+  ],
+  "spark": [
+   1.8,
+   12.8
+  ]
+ },
+ "en": {
+  "title": "How Ice Makes Lightning in 25 Seconds",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "A cloud charges like your phone"
+   },
+   {
+    "caption": "then fires a giant spark!"
+   },
+   {
+    "caption": "How?"
+   },
+   {
+    "caption": "Inside, strong winds blow upward"
+   },
+   {
+    "caption": "carrying tiny ice crystals"
+   },
+   {
+    "caption": "and soft hail pellets"
+   },
+   {
+    "caption": "They collide millions of times"
+   },
+   {
+    "caption": "and swap electric charge"
+   },
+   {
+    "caption": "like rubbing a balloon on hair"
+   },
+   {
+    "caption": "Light crystals rise, positive"
+   },
+   {
+    "caption": "heavy pellets stay low, negative"
+   },
+   {
+    "caption": "the cloud becomes a huge battery"
+   },
+   {
+    "caption": "When the difference grows too big"
+   },
+   {
+    "caption": "the charge jumps: lightning!"
+   },
+   {
+    "caption": "Lightning: a battery spark in the sky!"
+   }
+  ]
+ }
+}

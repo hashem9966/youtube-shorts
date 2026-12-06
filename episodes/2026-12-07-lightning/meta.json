@@ -1,0 +1,73 @@
+{
+ "ar": {
+  "title": "كيف يتكوّن البرق؟ الغيمة بطارية عملاقة",
+  "cover_text": "شرارة السماء!",
+  "description": "كيف يتكوّن البرق؟ داخل الغيمة رياح صاعدة قوية تحمل بلورات جليد صغيرة وحبات بَرَد لينة، تتصادم ملايين المرات فتنتقل الشحنات بينها، مثل البالون حين تحكه بشعرك.\nالبلورات الخفيفة تصعد بشحنة موجبة والحبات الثقيلة تبقى بشحنة سالبة، فتصبح الغيمة بطارية ضخمة، وعندما يكبر الفرق جدًا تقفز الشحنة برقًا!\n\n#علوم #طقس #shorts",
+  "tags": [
+   "كيف يتكون البرق",
+   "البرق",
+   "العاصفة الرعدية",
+   "الشحنات الكهربائية",
+   "الغيمة",
+   "البرد",
+   "الكهرباء الساكنة",
+   "طقس",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "هل تخاف من البرق؟ ⚡👇"
+ },
+ "en": {
+  "title": "How Ice Makes Lightning in 25 Seconds",
+  "cover_text": "Sky spark!",
+  "description": "How does lightning form? Inside a storm cloud, strong updrafts carry tiny ice crystals and soft hail. They collide millions of times and swap electric charge, like rubbing a balloon on your hair.\nLight crystals rise positive, heavier pellets stay low and negative, and the cloud becomes a huge battery. When the difference grows too big, the charge jumps: lightning!\n\n#science #weather #shorts",
+  "tags": [
+   "how does lightning form",
+   "lightning",
+   "thunderstorm",
+   "charge separation",
+   "graupel",
+   "static electricity",
+   "storm cloud",
+   "weather",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "Are you scared of lightning? ⚡👇"
+ },
+ "hooks": [
+  {
+   "ar": "الغيمة تشحن نفسها مثل جوالك، ثم تطلق شرارة عملاقة! كيف؟",
+   "en": "A cloud charges up like your phone, then fires. How?",
+   "score": 44,
+   "used": true
+  },
+  {
+   "en": "Tiny ice balls crash and build 1 giant spark. How?",
+   "score": 44
+  },
+  {
+   "en": "Every storm cloud is a giant battery. How?",
+   "score": 37
+  },
+  {
+   "en": "Lightning starts with ice, not fire. How?",
+   "score": 36
+  }
+ ],
+ "test": "strong pattern: everyday comparison (phone battery) for a weather phenomenon",
+ "facts": [
+  {
+   "claim": "Updrafts carry ice crystals and graupel (soft hail); collisions transfer charge",
+   "source": "NOAA NSSL, Severe Weather 101: Lightning; NOAA JetStream, How lightning is created"
+  },
+  {
+   "claim": "Lighter ice crystals carry positive charge to the top; graupel holds negative charge lower in the cloud",
+   "source": "NOAA NSSL"
+  },
+  {
+   "claim": "When the charge difference becomes large enough, a discharge (lightning) occurs",
+   "source": "NOAA JetStream; NWS lightning science"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "ar": {
+  "title": "كيف يصنع اللوح الشمسي الكهرباء؟ سر السيليكون",
+  "cover_text": "بلا محرك!",
+  "description": "كيف يصنع اللوح الشمسي الكهرباء بلا أي جزء يتحرك؟ ضوء الشمس حبات طاقة صغيرة اسمها الفوتونات، تضرب السيليكون فتحرر إلكترونات كانت مربوطة بذراتها.\nوفي اللوح طبقتان بينهما حقل كهربائي يدفع الإلكترونات في اتجاه واحد، فتجري في السلك إلى بيتك، وهذا الجريان هو الكهرباء. لا محرك ولا وقود، فقط ضوء!\n\n#علوم #طاقة #shorts",
+  "tags": [
+   "كيف تعمل الألواح الشمسية",
+   "الطاقة الشمسية",
+   "اللوح الشمسي",
+   "الفوتونات",
+   "السيليكون",
+   "الخلايا الشمسية",
+   "الكهرباء",
+   "طاقة",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "هل عندكم ألواح شمسية في البيت؟ ☀️👇"
+ },
+ "en": {
+  "title": "How Solar Panels Make Power With 0 Moving Parts",
+  "cover_text": "No engine!",
+  "description": "How does a solar panel make electricity with zero moving parts? Sunlight is made of tiny energy packets called photons. They hit the silicon and free electrons that were tied to atoms.\nTwo layers inside the panel create an electric field that pushes those electrons one way, so they flow through wires to your home. That flow is electricity. No engine, no fuel, just light!\n\n#science #energy #shorts",
+  "tags": [
+   "how do solar panels work",
+   "solar panel",
+   "photovoltaic",
+   "photons",
+   "silicon solar cell",
+   "p-n junction",
+   "renewable energy",
+   "energy",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "Do you have solar panels at home? ☀️👇"
+ },
+ "hooks": [
+  {
+   "ar": "اللوح الشمسي يصنع كهرباء بلا أي جزء يتحرك! كيف؟",
+   "en": "Your solar panel turns light into power with 0 moving parts. How?",
+   "score": 54,
+   "used": true
+  },
+  {
+   "en": "Sunlight kicks electrons, and your lamp turns on. How?",
+   "score": 44
+  },
+  {
+   "en": "1 ray of sunlight pushes electrons into a wire. How?",
+   "score": 44
+  },
+  {
+   "en": "Solar panels catch light like a net. How?",
+   "score": 37
+  }
+ ],
+ "test": "new test: energy/technology topic with a 'zero moving parts' surprise",
+ "facts": [
+  {
+   "claim": "Light (photons) knocks electrons loose in silicon",
+   "source": "IEEE TechNav, Photovoltaic cells; Penn State EME 812"
+  },
+  {
+   "claim": "A p-n junction (two differently doped layers) creates an electric field that pushes current one way",
+   "source": "Union of Concerned Scientists, How solar panels work"
+  },
+  {
+   "claim": "The moving electrons through an external circuit are the electric current; no moving parts or fuel",
+   "source": "UCS; IEEE"
+  }
+ ]
+}

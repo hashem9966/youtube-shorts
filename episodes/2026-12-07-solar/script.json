@@ -1,0 +1,213 @@
+{
+ "title": "كيف يصنع اللوح الشمسي الكهرباء؟ سر السيليكون",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+5%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "اللوح الشمسي يصنع كهرباء",
+   "tts": "اللَّوْحُ الشَّمْسِيُّ يَصْنَعُ كَهْرَباء",
+   "at": [
+    0.2,
+    1.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "بلا أي جزء يتحرك!",
+   "tts": "بِلا أيِّ جُزْءٍ يَتَحَرَّك!",
+   "at": [
+    1.6,
+    2.9
+   ]
+  },
+  {
+   "caption": "كيف؟",
+   "tts": "كَيْف؟",
+   "at": [
+    2.9,
+    4.2
+   ],
+   "pause_before": 0.25
+  },
+  {
+   "caption": "ضوء الشمس حبات طاقة صغيرة",
+   "tts": "ضَوْءُ الشَّمْسِ حَبّاتُ طاقَةٍ صَغيرَة",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "اسمها الفوتونات",
+   "tts": "اسْمُها الفوتونات",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "تنهمر على اللوح كالمطر",
+   "tts": "تَنْهَمِرُ عَلى اللَّوْحِ كَالمَطَر",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "اللوح مصنوع من السيليكون",
+   "tts": "اللَّوْحُ مَصْنوعٌ مِنَ السّيليكون",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فيه إلكترونات مربوطة بذراتها",
+   "tts": "فيهِ إلِكْتروناتٌ مَرْبوطَةٌ بِذَرّاتِها",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "الفوتون يضربها فيحررها",
+   "tts": "الفوتونُ يَضْرِبُها فَيُحَرِّرُها",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "وفي اللوح طبقتان مختلفتان",
+   "tts": "وفي اللَّوْحِ طَبَقَتانِ مُخْتَلِفَتان",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "بينهما حقل كهربائي",
+   "tts": "بَيْنَهُما حَقْلٌ كَهْرَبائِيّ",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "يدفع الإلكترونات في اتجاه واحد",
+   "tts": "يَدْفَعُ الإلِكْتروناتِ في اتِّجاهٍ واحِد",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "فتجري في السلك إلى بيتك",
+   "tts": "فَتَجْري في السِّلْكِ إلى بَيْتِك",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "وهذا الجريان هو الكهرباء!",
+   "tts": "وهذا الجَرَيانُ هُوَ الكَهْرَباء!",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "لا محرك ولا وقود… فقط ضوء!",
+   "tts": "لا مُحَرِّكَ ولا وَقود، فَقَطْ ضَوْء!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "pop": [
+   1.7,
+   2.95,
+   4.5,
+   6.5,
+   10.7,
+   17.1,
+   23.3,
+   27.1
+  ],
+  "spark": [
+   14.8
+  ],
+  "ding": [
+   25.2
+  ]
+ },
+ "en": {
+  "title": "How Solar Panels Make Power With 0 Moving Parts",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "A solar panel makes electricity"
+   },
+   {
+    "caption": "with zero moving parts!"
+   },
+   {
+    "caption": "How?"
+   },
+   {
+    "caption": "Sunlight is tiny energy packets"
+   },
+   {
+    "caption": "called photons"
+   },
+   {
+    "caption": "raining down on the panel"
+   },
+   {
+    "caption": "The panel is made of silicon"
+   },
+   {
+    "caption": "its electrons are tied to atoms"
+   },
+   {
+    "caption": "a photon hits and frees them"
+   },
+   {
+    "caption": "The panel has two different layers"
+   },
+   {
+    "caption": "with an electric field between"
+   },
+   {
+    "caption": "pushing electrons one way"
+   },
+   {
+    "caption": "They flow through wires home"
+   },
+   {
+    "caption": "and that flow is electricity!"
+   },
+   {
+    "caption": "No engine, no fuel, just light!"
+   }
+  ]
+ }
+}

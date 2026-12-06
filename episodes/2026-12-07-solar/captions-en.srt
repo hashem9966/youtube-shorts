@@ -1,0 +1,59 @@
+1
+00:00:00,150 --> 00:00:01,859
+A solar panel makes electricity
+
+2
+00:00:01,859 --> 00:00:03,249
+with zero moving parts!
+
+3
+00:00:03,249 --> 00:00:03,691
+How?
+
+4
+00:00:03,891 --> 00:00:05,767
+Sunlight is tiny energy packets
+
+5
+00:00:05,767 --> 00:00:06,674
+called photons
+
+6
+00:00:06,674 --> 00:00:07,899
+raining down on the panel
+
+7
+00:00:08,099 --> 00:00:09,483
+The panel is made of silicon
+
+8
+00:00:09,483 --> 00:00:11,125
+its electrons are tied to atoms
+
+9
+00:00:11,125 --> 00:00:12,786
+a photon hits and frees them
+
+10
+00:00:12,986 --> 00:00:14,563
+The panel has two different layers
+
+11
+00:00:14,563 --> 00:00:15,911
+with an electric field between
+
+12
+00:00:15,911 --> 00:00:17,247
+pushing electrons one way
+
+13
+00:00:17,447 --> 00:00:18,686
+They flow through wires home
+
+14
+00:00:18,686 --> 00:00:20,159
+and that flow is electricity!
+
+15
+00:00:20,359 --> 00:00:22,676
+No engine, no fuel, just light!
