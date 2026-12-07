@@ -1,0 +1,73 @@
+{
+ "ar": {
+  "title": "لماذا يبدو صوتك المسجّل غريبًا؟ السر في جمجمتك",
+  "cover_text": "هذا أنت؟",
+  "description": "لماذا يبدو صوتك غريبًا في التسجيل؟ عندما تتكلم يصلك صوتك بطريقين: عبر الهواء إلى أذنك، وداخل عظام رأسك. والعظام تنقل الأصوات الغليظة أكثر، فتسمع صوتك أعمق وأدفأ مما هو في الحقيقة.\nأما الميكروفون فيسمع الهواء فقط مثل كل من حولك، فيبدو صوتك المسجّل أرفع، وهذا صوتك كما يسمعه الناس!\n\n#علوم #جسم_الإنسان #shorts",
+  "tags": [
+   "لماذا صوتي غريب في التسجيل",
+   "صوتي المسجل",
+   "التوصيل العظمي",
+   "كيف نسمع",
+   "الصوت",
+   "الأذن",
+   "الميكروفون",
+   "جسم الإنسان",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "هل تحب صوتك في التسجيل؟ 🎙️👇"
+ },
+ "en": {
+  "title": "Your Skull Changes Your Voice: 2 Paths",
+  "cover_text": "Is that you?",
+  "description": "Why does your recorded voice sound so strange? When you talk, your voice reaches you two ways: through the air to your ears, and through the bones of your head. Bone carries deep tones best, so you sound deeper and warmer to yourself than you really are.\nA microphone hears only the air, just like everyone around you, so your recording sounds thinner. That's how people really hear you!\n\n#science #humanbody #shorts",
+  "tags": [
+   "why does my voice sound different recorded",
+   "recorded voice",
+   "bone conduction",
+   "how we hear",
+   "own voice",
+   "voice recording",
+   "hearing",
+   "human body",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "Do you like the sound of your recorded voice? 🎙️👇"
+ },
+ "hooks": [
+  {
+   "ar": "جمجمتك تغيّر صوتك قبل أن تسمعه أنت! كيف؟",
+   "en": "Your skull changes your voice before you hear it. How?",
+   "score": 60,
+   "used": true
+  },
+  {
+   "en": "You've never heard your real voice. Why?",
+   "score": 55
+  },
+  {
+   "en": "That weird voice on your recording is your real voice. Why?",
+   "score": 47
+  },
+  {
+   "en": "Everyone hears a different voice than you do. Why?",
+   "score": 41
+  }
+ ],
+ "test": "new test: human-body subject area with a self-surprise hook",
+ "facts": [
+  {
+   "claim": "You hear your own voice by air conduction and bone conduction",
+   "source": "Scientific American, Why does my voice sound different?; Frontiers for Young Minds (2025)"
+  },
+  {
+   "claim": "Bone conduction boosts lower frequencies, so your voice sounds deeper to you",
+   "source": "Scientific American; Popular Science"
+  },
+  {
+   "claim": "A microphone captures only air-conducted sound, as other listeners hear it",
+   "source": "Scientific American; WHYY"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+1
+00:00:00,150 --> 00:00:01,565
+Your skull changes your voice
+
+2
+00:00:01,565 --> 00:00:02,670
+before you even hear it!
+
+3
+00:00:02,670 --> 00:00:03,112
+How?
+
+4
+00:00:03,312 --> 00:00:05,205
+When you talk, sound takes two paths
+
+5
+00:00:05,205 --> 00:00:06,263
+one through the air to your ear
+
+6
+00:00:06,263 --> 00:00:07,618
+one through the bones of your head
+
+7
+00:00:07,818 --> 00:00:09,441
+Bones carry the deep tones best
+
+8
+00:00:09,441 --> 00:00:10,961
+so you sound deeper and warmer
+
+9
+00:00:10,961 --> 00:00:11,940
+than you really are
+
+10
+00:00:12,140 --> 00:00:13,629
+A microphone hears only the air
+
+11
+00:00:13,629 --> 00:00:14,825
+just like everyone around you
+
+12
+00:00:14,825 --> 00:00:15,952
+with no bone layer
+
+13
+00:00:16,152 --> 00:00:17,464
+So your recording sounds thinner
+
+14
+00:00:17,464 --> 00:00:18,781
+and that's how people hear you!
+
+15
+00:00:18,981 --> 00:00:20,562
+People hear a voice you never hear!

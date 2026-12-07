@@ -1,0 +1,211 @@
+{
+ "title": "كيف يضخ قلبك الدم؟ 100 ألف دقة في اليوم",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+5%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "في قلبك أربع غرف وأربعة أبواب",
+   "tts": "في قَلْبِكَ أرْبَعُ غُرَفٍ وأرْبَعَةُ أبْواب",
+   "at": [
+    0.2,
+    1.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "تُفتح مئة ألف مرة يوميًا!",
+   "tts": "تُفْتَحُ مِئَةَ ألْفِ مَرَّةٍ يَوْمِيًّا!",
+   "at": [
+    1.6,
+    2.9
+   ]
+  },
+  {
+   "caption": "كيف؟",
+   "tts": "كَيْف؟",
+   "at": [
+    2.9,
+    4.2
+   ],
+   "pause_before": 0.25
+  },
+  {
+   "caption": "القلب عضلة بحجم قبضتك",
+   "tts": "القَلْبُ عَضَلَةٌ بِحَجْمِ قَبْضَتِك",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فيه غرفتان فوق وغرفتان تحت",
+   "tts": "فيهِ غُرْفَتانِ فَوْقَ وغُرْفَتانِ تَحْت",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "وجدار بين اليمين واليسار",
+   "tts": "وجِدارٌ بَيْنَ اليَمينِ واليَسار",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "اليمين يستقبل الدم المتعب",
+   "tts": "اليَمينُ يَسْتَقْبِلُ الدَّمَ المُتْعَب",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "ويضخه إلى الرئتين",
+   "tts": "ويَضُخُّهُ إلى الرِّئَتَيْن",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "ليأخذ الأكسجين",
+   "tts": "لِيَأْخُذَ الأُكْسِجين",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "ثم يعود إلى الجانب الأيسر",
+   "tts": "ثُمَّ يَعودُ إلى الجانِبِ الأيْسَر",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فيضخه إلى كل الجسم",
+   "tts": "فَيَضُخُّهُ إلى كُلِّ الجِسْم",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "من رأسك حتى أصابع قدميك",
+   "tts": "مِنْ رَأْسِكَ حَتّى أصابِعِ قَدَمَيْك",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "والأبواب صمامات باتجاه واحد",
+   "tts": "والأبْوابُ صِمّاماتٌ بِاتِّجاهٍ واحِد",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "وصوت إغلاقها هو دقات قلبك!",
+   "tts": "وصَوْتُ إغْلاقِها هُوَ دَقّاتُ قَلْبِك!",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "أربع غرف وأربعة أبواب… بلا توقف!",
+   "tts": "أرْبَعُ غُرَفٍ وأرْبَعَةُ أبْواب، بِلا تَوَقُّف!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "pop": [
+   1.7,
+   2.95,
+   4.5,
+   6.5,
+   10.7,
+   17.1,
+   23.3,
+   27.1
+  ],
+  "ding": [
+   15.0,
+   25.2
+  ]
+ },
+ "en": {
+  "title": "Your Heart Beats 100,000 Times a Day. How?",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "Your heart has 4 rooms, 4 doors"
+   },
+   {
+    "caption": "opening 100,000 times a day!"
+   },
+   {
+    "caption": "How?"
+   },
+   {
+    "caption": "It's a muscle about fist-sized"
+   },
+   {
+    "caption": "two rooms on top, two below"
+   },
+   {
+    "caption": "a wall splits right from left"
+   },
+   {
+    "caption": "The right side gets tired blood"
+   },
+   {
+    "caption": "and pumps it to the lungs"
+   },
+   {
+    "caption": "to pick up oxygen"
+   },
+   {
+    "caption": "Then it returns to the left"
+   },
+   {
+    "caption": "which pumps it to your whole body"
+   },
+   {
+    "caption": "from your head to your toes"
+   },
+   {
+    "caption": "The doors are one-way valves"
+   },
+   {
+    "caption": "and their closing is your heartbeat!"
+   },
+   {
+    "caption": "Four rooms, four doors, nonstop!"
+   }
+  ]
+ }
+}

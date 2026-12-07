@@ -1,0 +1,211 @@
+{
+ "title": "لماذا يبدو صوتك المسجّل غريبًا؟ السر في جمجمتك",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+5%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "جمجمتك تغيّر صوتك",
+   "tts": "جُمْجُمَتُكَ تُغَيِّرُ صَوْتَك",
+   "at": [
+    0.2,
+    1.5
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "قبل أن تسمعه أنت!",
+   "tts": "قَبْلَ أنْ تَسْمَعَهُ أنْت!",
+   "at": [
+    1.5,
+    2.9
+   ]
+  },
+  {
+   "caption": "كيف؟",
+   "tts": "كَيْف؟",
+   "at": [
+    2.9,
+    4.2
+   ],
+   "pause_before": 0.25
+  },
+  {
+   "caption": "عندما تتكلم يصلك صوتك بطريقين",
+   "tts": "عِنْدَما تَتَكَلَّمُ يَصِلُكَ صَوْتُكَ بِطَريقَيْن",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "طريق عبر الهواء إلى أذنك",
+   "tts": "طَريقٌ عَبْرَ الهَواءِ إلى أُذُنِك",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "وطريق داخل عظام رأسك",
+   "tts": "وطَريقٌ داخِلَ عِظامِ رَأْسِك",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "العظام تنقل الأصوات الغليظة أكثر",
+   "tts": "العِظامُ تَنْقُلُ الأصْواتَ الغَليظَةَ أكْثَر",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فتسمع صوتك أعمق وأدفأ",
+   "tts": "فَتَسْمَعُ صَوْتَكَ أعْمَقَ وأدْفَأ",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "مما هو في الحقيقة",
+   "tts": "مِمّا هُوَ في الحَقيقَة",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "أما الميكروفون فيسمع الهواء فقط",
+   "tts": "أمّا الميكروفونُ فَيَسْمَعُ الهَواءَ فَقَط",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "مثل كل من حولك",
+   "tts": "مِثْلَ كُلِّ مَنْ حَوْلَك",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "بلا طبقة العظام",
+   "tts": "بِلا طَبَقَةِ العِظام",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "فيبدو صوتك المسجّل أرفع",
+   "tts": "فَيَبْدو صَوْتُكَ المُسَجَّلُ أرْفَع",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "وهذا صوتك كما يسمعه الناس!",
+   "tts": "وهذا صَوْتُكَ كَما يَسْمَعُهُ النّاس!",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "الناس يسمعون صوتًا… لم تسمعه أنت!",
+   "tts": "النّاسُ يَسْمَعونَ صَوْتًا، لَمْ تَسْمَعْهُ أنْت!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "pop": [
+   1.6,
+   2.95,
+   4.5,
+   6.5,
+   8.5,
+   10.7,
+   17.1,
+   23.3,
+   27.1
+  ],
+  "ding": [
+   25.2
+  ]
+ },
+ "en": {
+  "title": "Your Skull Changes Your Voice: 2 Paths",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "Your skull changes your voice"
+   },
+   {
+    "caption": "before you even hear it!"
+   },
+   {
+    "caption": "How?"
+   },
+   {
+    "caption": "When you talk, sound takes two paths"
+   },
+   {
+    "caption": "one through the air to your ear"
+   },
+   {
+    "caption": "one through the bones of your head"
+   },
+   {
+    "caption": "Bones carry the deep tones best"
+   },
+   {
+    "caption": "so you sound deeper and warmer"
+   },
+   {
+    "caption": "than you really are"
+   },
+   {
+    "caption": "A microphone hears only the air"
+   },
+   {
+    "caption": "just like everyone around you"
+   },
+   {
+    "caption": "with no bone layer"
+   },
+   {
+    "caption": "So your recording sounds thinner"
+   },
+   {
+    "caption": "and that's how people hear you!"
+   },
+   {
+    "caption": "People hear a voice you never hear!"
+   }
+  ]
+ }
+}

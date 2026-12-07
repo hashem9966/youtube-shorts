@@ -1,0 +1,73 @@
+{
+ "ar": {
+  "title": "كيف يضخ قلبك الدم؟ 100 ألف دقة في اليوم",
+  "cover_text": "٤ غرف",
+  "description": "كيف يضخ القلب الدم؟ القلب عضلة بحجم قبضتك فيها أربع غرف: غرفتان فوق وغرفتان تحت، وجدار بين اليمين واليسار. الجانب الأيمن يستقبل الدم المتعب ويضخه إلى الرئتين ليأخذ الأكسجين، ثم يعود إلى الجانب الأيسر فيضخه إلى كل الجسم.\nوالأبواب صمامات تُفتح باتجاه واحد، وصوت إغلاقها هو دقات قلبك، حوالي 100 ألف مرة في اليوم.\n\n#علوم #جسم_الإنسان #shorts",
+  "tags": [
+   "كيف يعمل القلب",
+   "القلب",
+   "كيف يضخ القلب الدم",
+   "غرف القلب",
+   "صمامات القلب",
+   "الدورة الدموية",
+   "دقات القلب",
+   "جسم الإنسان",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "كم دقة يدق قلبك في الدقيقة الآن؟ جرّب تعدّها! ❤️👇"
+ },
+ "en": {
+  "title": "Your Heart Beats 100,000 Times a Day. How?",
+  "cover_text": "4 rooms",
+  "description": "How does your heart pump blood? It's a fist-sized muscle with four rooms: two on top, two below, and a wall between right and left. The right side sends tired blood to the lungs for oxygen; the left side pumps it to your whole body.\nThe doors are one-way valves, and the sound of them closing is your heartbeat, about 100,000 times a day.\n\n#science #humanbody #shorts",
+  "tags": [
+   "how does the heart work",
+   "how the heart pumps blood",
+   "heart chambers",
+   "heart valves",
+   "circulation",
+   "heartbeat",
+   "100000 beats a day",
+   "human body",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "Count your heartbeats for 15 seconds. What did you get? ❤️👇"
+ },
+ "hooks": [
+  {
+   "ar": "في قلبك أربع غرف وأربعة أبواب، تُفتح مئة ألف مرة يوميًا! كيف؟",
+   "en": "Your heart has 4 rooms and 4 doors. How?",
+   "score": 57,
+   "used": true
+  },
+  {
+   "en": "Your heart beats about 100,000 times a day. How?",
+   "score": 54
+  },
+  {
+   "en": "A fist-sized pump never stops for 1 second. How?",
+   "score": 47
+  }
+ ],
+ "test": "strong pattern: number-led 'how' question; function-only explanation (no medical advice)",
+ "facts": [
+  {
+   "claim": "The heart beats about 100,000 times a day (60–100 beats per minute at rest)",
+   "source": "NHLBI, How the Heart Works (archived)"
+  },
+  {
+   "claim": "Four chambers; right side pumps to the lungs, left side to the body",
+   "source": "Live Science, Human heart: anatomy & function; NHLBI"
+  },
+  {
+   "claim": "Valves open one way; the lub-dub sound comes from valves closing",
+   "source": "NHLBI; Live Science"
+  },
+  {
+   "claim": "The heart is roughly the size of a fist",
+   "source": "Cleveland Clinic, facts about the heart"
+  }
+ ]
+}
