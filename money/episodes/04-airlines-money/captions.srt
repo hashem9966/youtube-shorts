@@ -1,0 +1,395 @@
+1
+00:00:00,600 --> 00:00:04,494
+When you buy a plane ticket, how much profit does the airline actually keep?
+
+2
+00:00:04,814 --> 00:00:11,514
+Worldwide, the airline industry's own trade group estimates it's about seven dollars and ninety cents per passenger.
+
+3
+00:00:11,834 --> 00:00:13,548
+That's less than many phone cases.
+
+4
+00:00:13,868 --> 00:00:21,033
+And yet, in just the last three months of 2024, American Express paid Delta Air Lines nearly two billion dollars.
+
+5
+00:00:21,353 --> 00:00:25,474
+Not for flights. For something airlines invent out of nothing: miles.
+
+6
+00:00:25,794 --> 00:00:27,780
+So what business are airlines really in?
+
+7
+00:00:28,100 --> 00:00:28,987
+This is the story of the hidden business sitting inside almost every big airline.
+
+8
+00:00:29,307 --> 00:00:30,195
+Let's follow the money.
+
+9
+00:00:31,095 --> 00:00:32,372
+First, the size of it.
+
+10
+00:00:32,692 --> 00:00:42,146
+The International Air Transport Association, known as IATA, expected the world's airlines to bring in close to one trillion dollars of revenue in 2025.
+
+11
+00:00:42,466 --> 00:00:48,130
+But in December 2025, it estimated net profit at about thirty nine and a half billion dollars.
+
+12
+00:00:48,450 --> 00:00:51,131
+That's a net margin of about three point nine percent.
+
+13
+00:00:51,451 --> 00:00:56,505
+Out of every one hundred dollars airlines take in, only about four dollars are left at the end.
+
+14
+00:00:56,825 --> 00:01:03,188
+Fuel, aircraft, staff, maintenance, airport fees, and interest eat almost everything else.
+
+15
+00:01:03,508 --> 00:01:09,599
+And that's in a good year. In 2020, when travel stopped, the whole industry lost money on a massive scale.
+
+16
+00:01:10,499 --> 00:01:13,224
+Why is flying people around so hard to profit from?
+
+17
+00:01:13,544 --> 00:01:21,579
+Start with the planes. A single airliner can cost tens of millions of dollars, and it has to be paid for whether it flies full or not.
+
+18
+00:01:21,899 --> 00:01:23,120
+Pilots, crews and mechanics need years of training, and they're paid whether the season is busy or slow.
+
+19
+00:01:23,440 --> 00:01:29,657
+Then there's the seat itself.
+
+20
+00:01:29,977 --> 00:01:31,790
+An empty seat on today's flight can never be sold again. Once the door closes, its value is gone forever.
+
+21
+00:01:32,110 --> 00:01:35,067
+Fuel prices can jump without warning.
+
+22
+00:01:35,387 --> 00:01:40,775
+Competitors can cut fares on the same route the next morning.
+
+23
+00:01:41,095 --> 00:01:44,687
+And when something big hits, like the pandemic in 2020, demand can collapse almost overnight.
+
+24
+00:01:45,007 --> 00:01:48,600
+So airlines needed money that doesn't depend on every single flight.
+
+25
+00:01:49,500 --> 00:01:51,011
+The first trick is pricing.
+
+26
+00:01:51,331 --> 00:01:55,358
+The person next to you on a flight may have paid half what you paid, or double.
+
+27
+00:01:55,678 --> 00:02:01,121
+Airlines split each cabin into many fare levels, and open or close them depending on demand.
+
+28
+00:02:01,441 --> 00:02:04,489
+Book early on a quiet day, and you might get a cheap seat.
+
+29
+00:02:04,809 --> 00:02:07,910
+Book late, for a busy holiday, and the price climbs.
+
+30
+00:02:08,230 --> 00:02:09,518
+Then they unbundle the ticket.
+
+31
+00:02:09,838 --> 00:02:17,176
+A basic fare gets you a seat. Choosing your seat, more legroom, early boarding, or a checked bag can each cost extra.
+
+32
+00:02:17,496 --> 00:02:20,703
+Airlines also sometimes sell more tickets than there are seats.
+
+33
+00:02:21,023 --> 00:02:24,824
+Why? Because on many flights, some passengers never show up.
+
+34
+00:02:25,144 --> 00:02:34,076
+Selling a few extra tickets helps fill seats that would otherwise fly empty, and when too many people do show up, the airline offers vouchers to volunteers.
+
+35
+00:02:34,976 --> 00:02:36,434
+Those extras add up fast.
+
+36
+00:02:36,754 --> 00:02:45,964
+According to the US Bureau of Transportation Statistics, US airlines collected about seven point three billion dollars in checked bag fees in 2024.
+
+37
+00:02:46,284 --> 00:02:48,845
+Now compare that with something else from the same agency.
+
+38
+00:02:49,165 --> 00:02:54,698
+US airlines' combined net profit for 2024 was about six point seven billion dollars.
+
+39
+00:02:55,018 --> 00:03:00,050
+In other words, bag fees alone brought in more money than the entire industry's profit that year.
+
+40
+00:03:00,370 --> 00:03:02,627
+But even bag fees are not the biggest secret.
+
+41
+00:03:03,527 --> 00:03:05,867
+The real money machine is the loyalty program.
+
+42
+00:03:06,187 --> 00:03:08,026
+Think about what a mile actually is.
+
+43
+00:03:08,346 --> 00:03:11,536
+The airline creates it out of nothing, like a private currency.
+
+44
+00:03:11,856 --> 00:03:14,250
+It costs the airline almost nothing to create.
+
+45
+00:03:14,570 --> 00:03:19,682
+The airline decides how many miles a flight costs to redeem, and it can change that price.
+
+46
+00:03:20,002 --> 00:03:23,271
+And it doesn't only hand miles to flyers. It sells them.
+
+47
+00:03:23,591 --> 00:03:25,965
+Hotels buy them, to reward their guests.
+
+48
+00:03:26,285 --> 00:03:30,829
+Car rental companies, online shopping portals and dining programs buy them too.
+
+49
+00:03:31,149 --> 00:03:33,523
+Who buys millions of miles? Banks.
+
+50
+00:03:33,843 --> 00:03:35,611
+And they buy far more than anyone else.
+
+51
+00:03:36,511 --> 00:03:37,415
+Here's how it works.
+
+52
+00:03:37,735 --> 00:03:41,417
+When you use an airline credit card, the bank gives you miles as a reward.
+
+53
+00:03:41,737 --> 00:03:44,672
+But the bank has to buy those miles from the airline first.
+
+54
+00:03:44,992 --> 00:03:50,982
+Remember from our credit card video: every card purchase pays a swipe fee to the bank that issued the card.
+
+55
+00:03:51,302 --> 00:03:55,393
+The bank uses part of that fee to buy miles, and the miles keep you using the card.
+
+56
+00:03:55,713 --> 00:04:04,574
+Everyone gets something. You get rewards. The bank gets a loyal customer. And the airline gets cash, today, for seats you might use years from now.
+
+57
+00:04:04,894 --> 00:04:11,345
+For Delta, American Express payments reached nearly two billion dollars in the last quarter of 2024 alone.
+
+58
+00:04:11,665 --> 00:04:15,785
+Industry reports put the full year at about seven point four billion dollars.
+
+59
+00:04:16,105 --> 00:04:20,299
+That's real cash, coming in month after month, even when planes are half empty.
+
+60
+00:04:21,199 --> 00:04:23,035
+Now look at how all of this connects.
+
+61
+00:04:23,355 --> 00:04:28,341
+You fly with one airline, so you earn miles and maybe elite status.
+
+62
+00:04:28,661 --> 00:04:32,031
+Status gives you perks: better seats, free bags, early boarding.
+
+63
+00:04:32,351 --> 00:04:36,769
+So you get that airline's credit card, to earn miles faster.
+
+64
+00:04:37,089 --> 00:04:41,008
+Every coffee, every grocery bill and every online order now earns the airline's currency.
+
+65
+00:04:41,328 --> 00:04:44,461
+Which makes you even more likely to fly that same airline next time.
+
+66
+00:04:44,781 --> 00:04:49,325
+It's a loop. And every turn of it sends cash to the airline, even on days you never leave the ground.
+
+67
+00:04:49,645 --> 00:04:53,862
+That's why airlines fight so hard for your loyalty, and not just for your next ticket.
+
+68
+00:04:54,762 --> 00:04:56,610
+Just how valuable are these programs?
+
+69
+00:04:56,930 --> 00:05:01,946
+In 2020, as the pandemic emptied planes, United Airlines needed to borrow money.
+
+70
+00:05:02,266 --> 00:05:06,496
+So it used its MileagePlus loyalty program as collateral.
+
+71
+00:05:06,816 --> 00:05:14,544
+United put the program's value at about twenty one point nine billion dollars.
+
+72
+00:05:14,864 --> 00:05:17,340
+That was based on twelve times the program's earnings in 2019.
+
+73
+00:05:17,660 --> 00:05:23,421
+Against it, United raised a five billion dollar loan.
+
+74
+00:05:23,741 --> 00:05:26,096
+Not backed by planes. Backed by miles, customer data, and the brand.
+
+75
+00:05:26,416 --> 00:05:30,632
+Other big airlines did similar deals backed by their own loyalty programs.
+
+76
+00:05:30,952 --> 00:05:35,698
+Lenders were betting that even in a crisis, people would keep earning and wanting miles.
+
+77
+00:05:36,598 --> 00:05:38,529
+So why are miles such a good business?
+
+78
+00:05:38,849 --> 00:05:43,040
+First, the airline gets paid when miles are sold, but provides the seat much later.
+
+79
+00:05:43,360 --> 00:05:48,154
+Second, award seats can often fill seats that might otherwise have flown empty.
+
+80
+00:05:48,474 --> 00:05:53,001
+Third, the airline controls the price. If it raises how many miles a seat costs, every mile in your account quietly buys less.
+
+81
+00:05:53,321 --> 00:05:59,744
+And fourth, some miles are never used at all.
+
+82
+00:06:00,064 --> 00:06:05,825
+Accountants call this breakage. Miles that expire or sit forever become pure revenue for the airline.
+
+83
+00:06:06,145 --> 00:06:08,500
+Some programs let miles expire after a stretch with no activity. Others keep them alive forever, but change what they can buy.
+
+84
+00:06:08,820 --> 00:06:11,176
+It's a little like a gift card that never gets spent.
+
+85
+00:06:12,076 --> 00:06:13,918
+So what does this mean for you as a traveler?
+
+86
+00:06:14,238 --> 00:06:20,009
+When you earn miles, you're holding a currency that the airline issues and controls.
+
+87
+00:06:20,329 --> 00:06:25,018
+Its value isn't fixed. It can change whenever the program changes its award prices.
+
+88
+00:06:25,338 --> 00:06:29,864
+That's why many travelers compare how much a mile is actually worth before redeeming it.
+
+89
+00:06:30,184 --> 00:06:36,195
+It also helps explain why status perks feel so generous.
+
+90
+00:06:36,515 --> 00:06:40,058
+They're not just a thank you. They are designed to keep you inside the loop.
+
+91
+00:06:40,378 --> 00:06:46,801
+And it's why airlines care so much about who holds their credit card. That customer is worth more than a single ticket.
+
+92
+00:06:47,701 --> 00:06:52,956
+So how do airlines really make money?
+
+93
+00:06:53,276 --> 00:06:56,835
+One: tickets, priced differently for almost every seat. But the profit per passenger is thin.
+
+94
+00:06:57,155 --> 00:07:01,946
+Two: extras, like bag fees, that can rival the whole industry's profit.
+
+95
+00:07:02,266 --> 00:07:06,792
+Three: loyalty programs, which sell miles to banks for billions in cash.
+
+96
+00:07:07,112 --> 00:07:13,123
+An airline is an airline. But financially, many of them look a lot like a bank that also flies planes.
+
+97
+00:07:14,023 --> 00:07:19,278
+So next time you collect miles, remember: you're holding the airline's most valuable product.
+
+98
+00:07:19,598 --> 00:07:23,157
+If you like seeing where money really goes, subscribe to How Money Moves.
+
+99
+00:07:23,477 --> 00:07:28,268
+This video explains how airlines make money. It is not financial advice.
