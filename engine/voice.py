@@ -24,7 +24,7 @@ if voice=='clone':
     import tempfile
     vpy=subprocess.run(['bash',os.path.join(os.path.dirname(__file__),'setup_clone.sh')],capture_output=True,text=True,check=True).stdout.strip().splitlines()[-1]
     CLONE=os.path.join(B,'clone'); lj=os.path.join(B,'clone_lines.json')
-    json.dump([L.get('tts',L['caption']) for L in sc['lines']],open(lj,'w'),ensure_ascii=False)
+    json.dump([[L.get('tts',L['caption']),L['caption']] for L in sc['lines']],open(lj,'w'),ensure_ascii=False)
     subprocess.run([vpy,os.path.join(os.path.dirname(__file__),'clone_tts.py'),lj,CLONE],env=dict(env,HF_HUB_DISABLE_XET='1'),check=True)
 def tts(text,i):
     if CLONE:
