@@ -1,0 +1,210 @@
+{
+ "title": "",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+5%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "البنزين في سيارتك",
+   "tts": "البَنْزينُ في سَيّارَتِك",
+   "at": [
+    0.2,
+    1.5
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "كان كائنات حية!",
+   "tts": "كانَ كائِناتٍ حَيَّة!",
+   "at": [
+    1.5,
+    2.9
+   ]
+  },
+  {
+   "caption": "كيف؟",
+   "tts": "كَيْف؟",
+   "at": [
+    2.9,
+    4.2
+   ],
+   "pause_before": 0.25
+  },
+  {
+   "caption": "قبل ملايين السنين في البحار",
+   "tts": "قَبْلَ مَلايينِ السِّنينَ في البِحار",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "عاشت كائنات صغيرة جدًا",
+   "tts": "عاشَتْ كائِناتٌ صَغيرَةٌ جِدًّا",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "اسمها العوالق",
+   "tts": "اسْمُها العَوالِق",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "عندما ماتت سقطت إلى القاع",
+   "tts": "عِنْدَما ماتَتْ سَقَطَتْ إلى القاع",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "واختلطت بالطين والرمل",
+   "tts": "واخْتَلَطَتْ بِالطّينِ والرَّمْل",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "في ماء قليل الأكسجين فلم تتحلل",
+   "tts": "في ماءٍ قَليلِ الأُكْسِجينِ فَلَمْ تَتَحَلَّل",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "ثم دُفنت تحت طبقات كثيرة",
+   "tts": "ثُمَّ دُفِنَتْ تَحْتَ طَبَقاتٍ كَثيرَة",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فارتفعت الحرارة والضغط",
+   "tts": "فَارْتَفَعَتِ الحَرارَةُ والضَّغْط",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "وتحوّلت ببطء إلى نفط",
+   "tts": "وتَحَوَّلَتْ بِبُطْءٍ إلى نِفْط",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "والنفط أخف من الماء",
+   "tts": "والنِّفْطُ أخَفُّ مِنَ الماء",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فيصعد حتى تحبسه صخرة",
+   "tts": "فَيَصْعَدُ حَتّى تَحْبِسَهُ صَخْرَة",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "في خزانك… بحر عمره ملايين السنين!",
+   "tts": "في خَزّانِك، بَحْرٌ عُمْرُهُ مَلايينُ السِّنين!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "pop": [
+   1.6,
+   2.95,
+   4.5,
+   8.5,
+   10.7,
+   17.1,
+   23.3,
+   27.1
+  ],
+  "ding": [
+   21.2
+  ]
+ },
+ "en": {
+  "title": "",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "The fuel in your car"
+   },
+   {
+    "caption": "was once alive!"
+   },
+   {
+    "caption": "How?"
+   },
+   {
+    "caption": "Millions of years ago, in the seas"
+   },
+   {
+    "caption": "lived tiny creatures"
+   },
+   {
+    "caption": "called plankton"
+   },
+   {
+    "caption": "When they died, they sank"
+   },
+   {
+    "caption": "and mixed with mud and sand"
+   },
+   {
+    "caption": "low oxygen kept them from rotting"
+   },
+   {
+    "caption": "Then layers buried them deep"
+   },
+   {
+    "caption": "heat and pressure rose"
+   },
+   {
+    "caption": "and slowly turned them into oil"
+   },
+   {
+    "caption": "Oil is lighter than water"
+   },
+   {
+    "caption": "so it rises until rock traps it"
+   },
+   {
+    "caption": "Your tank holds an ancient sea!"
+   }
+  ]
+ }
+}

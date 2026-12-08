@@ -1,0 +1,57 @@
+{
+ "ar": {
+  "title": "كيف تغيّر الحرباء لونها؟ بلورات لا أصباغ",
+  "cover_text": "مرايا صغيرة!",
+  "description": "كيف تغير الحرباء لونها؟ ظننا أنها تلوّن جلدها بأصباغ، لكن السر أغرب: تحت جلدها خلايا فيها بلورات صغيرة جدًا مرتبة كالشبكة، تعكس لونًا واحدًا من الضوء.\nعندما تتحمس الحرباء تتباعد البلورات، فيتحول اللون من الأزرق والأخضر إلى الأصفر والأحمر. الحرباء لا تلوّن جلدها، بل ترتّبه.\n\n#علوم #الحيوانات #shorts",
+  "tags": [
+   "كيف تغير الحرباء لونها",
+   "الحرباء",
+   "تغير لون الحرباء",
+   "بلورات الجلد",
+   "الألوان التركيبية",
+   "عالم الحيوان",
+   "أحياء",
+   "علوم",
+   "حقائق علمية",
+   "حقائق عن الحيوانات"
+  ],
+  "first_comment": "ما أغرب حيوان تعرفه يغيّر لونه؟ 🦎👇"
+ },
+ "en": {
+  "title": "Chameleons Change Color With Crystals, Not Pigment",
+  "cover_text": "Tiny mirrors!",
+  "description": "How do chameleons change color? Not with paint-like pigments. Under the skin, cells hold a grid of tiny crystals that reflect one color of light.\nWhen a chameleon gets excited, the crystals spread apart and the color shifts from blue and green to yellow and red. It doesn't repaint its skin, it rearranges it.\n\n#science #animals #shorts",
+  "tags": [
+   "how do chameleons change color",
+   "chameleon",
+   "chameleon color change",
+   "structural color",
+   "iridophores",
+   "nanocrystals",
+   "animal facts",
+   "biology",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "What's the coolest color-changing animal you know? 🦎👇"
+ },
+ "hooks": [
+  {
+   "ar": "جلد الحرباء مليء بمرايا صغيرة! كيف؟",
+   "en": "Your chameleon's skin is full of tiny mirrors. How?",
+   "score": 44,
+   "used": true
+  }
+ ],
+ "test": "new test: biology/animals subject area (content-plan row 2026-12-09 B)",
+ "facts": [
+  {
+   "claim": "Chameleons change color mainly by tuning a lattice of guanine nanocrystals in iridophore skin cells, not only pigments",
+   "source": "Teyssier et al., Nature Communications 6, 6368 (2015)"
+  },
+  {
+   "claim": "When excited, crystal spacing increases (about 30%), shifting reflection from blue/green toward yellow/orange/red",
+   "source": "Teyssier et al. 2015; The Scientist coverage"
+  }
+ ]
+}

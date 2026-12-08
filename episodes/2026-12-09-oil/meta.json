@@ -1,0 +1,65 @@
+{
+ "ar": {
+  "title": "كيف تحوّلت كائنات صغيرة إلى نفط؟ قصة ملايين السنين",
+  "cover_text": "كان حيًّا!",
+  "description": "من أين يأتي النفط؟ كيف يتكوّن البترول؟ قبل ملايين السنين عاشت في البحار كائنات صغيرة جدًا اسمها العوالق. عندما ماتت سقطت إلى القاع واختلطت بالطين في ماء قليل الأكسجين فلم تتحلل.\nثم دُفنت تحت طبقات كثيرة، فحوّلتها الحرارة والضغط ببطء إلى نفط، ولأنه أخف من الماء يصعد حتى تحبسه صخرة.\n\n#علوم #النفط #shorts",
+  "tags": [
+   "كيف يتكون النفط",
+   "من أين يأتي النفط",
+   "تكون البترول",
+   "النفط",
+   "البنزين",
+   "العوالق",
+   "الوقود الأحفوري",
+   "جيولوجيا",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "هل كنت تعرف أن البنزين أصله كائنات بحرية؟ 🤔👇"
+ },
+ "en": {
+  "title": "How Tiny Sea Plankton Became Oil Over Millions of Years",
+  "cover_text": "It was alive!",
+  "description": "Where does oil come from? How is petroleum formed? Millions of years ago, tiny sea creatures called plankton died, sank and mixed with mud in low-oxygen water, so they didn't rot.\nLayers buried them deep, heat and pressure slowly turned them into oil, and because oil is lighter than water it rises until rock traps it.\n\n#science #geology #shorts",
+  "tags": [
+   "how is oil formed",
+   "where does oil come from",
+   "petroleum formation",
+   "fossil fuels",
+   "plankton",
+   "crude oil",
+   "gasoline",
+   "geology",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "Did you know your fuel started as ocean plankton? 🤔👇"
+ },
+ "hooks": [
+  {
+   "ar": "البنزين في سيارتك كان كائنات حية! كيف؟",
+   "en": "The fuel in your car was once alive. How?",
+   "score": 44,
+   "used": true
+  }
+ ],
+ "test": "strong pattern: surprising everyday-object 'how' hook (content-plan row 2026-12-09 A)",
+ "facts": [
+  {
+   "claim": "Most oil formed from remains of marine plankton/algae that settled on ancient sea floors",
+   "source": "U.S. EIA, Oil and petroleum products explained; Smithsonian Ocean"
+  },
+  {
+   "claim": "Low-oxygen bottom water prevented full decay; organic matter mixed with mud and was buried",
+   "source": "USGS, Organic Origins of Petroleum"
+  },
+  {
+   "claim": "Heat and pressure over millions of years converted it to oil",
+   "source": "U.S. EIA; Wyoming State Geological Survey"
+  },
+  {
+   "claim": "Oil is less dense than water and migrates upward until trapped by impermeable cap rock",
+   "source": "Wyoming State Geological Survey; USGS"
+  }
+ ]
+}

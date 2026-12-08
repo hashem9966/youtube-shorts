@@ -1,0 +1,59 @@
+1
+00:00:00,150 --> 00:00:01,649
+A chameleon's skin is full
+
+2
+00:00:01,649 --> 00:00:02,704
+of tiny mirrors!
+
+3
+00:00:02,704 --> 00:00:03,146
+How?
+
+4
+00:00:03,346 --> 00:00:04,581
+We thought it painted its skin
+
+5
+00:00:04,581 --> 00:00:06,208
+with pigments, like watercolors
+
+6
+00:00:06,208 --> 00:00:07,562
+but the secret is stranger
+
+7
+00:00:07,762 --> 00:00:09,581
+Under its skin are cells with crystals
+
+8
+00:00:09,581 --> 00:00:11,168
+tiny, arranged like a grid
+
+9
+00:00:11,168 --> 00:00:12,723
+reflecting one color of light
+
+10
+00:00:12,923 --> 00:00:14,371
+When the chameleon gets excited
+
+11
+00:00:14,371 --> 00:00:15,623
+the crystals spread apart
+
+12
+00:00:15,623 --> 00:00:17,007
+and a new color reflects!
+
+13
+00:00:17,207 --> 00:00:19,254
+Close together: blue and green
+
+14
+00:00:19,254 --> 00:00:21,063
+Spread apart: yellow and red
+
+15
+00:00:21,263 --> 00:00:23,210
+No paint, it rearranges its skin!
