@@ -12,7 +12,7 @@ Language for everything the viewer sees or hears in Arabic: **simplified Modern 
 - `tts`: the same sentence **fully vowelled with tashkeel** (e.g. «جَرَّةُ الفَخّارِ تُبَرِّدُ الماء!»), numbers written as words, «،» instead of «…». Diacritics are what make the voice pronounce correctly; never skip them.
 - Voice `ar-SA-HamedNeural` at rate `+5%` (the owner listened to samples and picked this). No dialect words in narration or on-screen labels.
 - The 2026-11-24 episodes are the reference for wording, tashkeel and labels.
-Report to the owner in Arabic.
+Report to the owner in Arabic. **Anything the owner may copy (links, titles, keys names, text to paste) goes in its own code block** (```), so the app shows a copy button next to it (owner's request 2026-12-08).
 The skills mention `~/.claude/youtube/voice.md` and asking for the creator's videos: this channel has no voice file and nobody to ask during the run. The voice is the reference episode's style. Skip that step and do not wait for input. The skills' "ship it, or change it?" gate is replaced by the owner's standing approval above.
 
 ## Fixed facts
