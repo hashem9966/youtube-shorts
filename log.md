@@ -61,6 +61,10 @@
 | 2026-12-08 | القلب (إنجليزي) | Your Heart Beats 100,000 Times a Day. How? | episodes/2026-12-08-heart/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=6264658353954179542 | مجدول 8/12 15:30 |
 | 2026-12-08 | الصوت المسجّل (عربي) | لماذا يبدو صوتك المسجّل غريبًا؟ السر في جمجمتك | episodes/2026-12-08-own-voice/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-135491567077274051 | مجدول 8/12 18:00 |
 | 2026-12-08 | الصوت المسجّل (إنجليزي) | Your Skull Changes Your Voice: 2 Paths | episodes/2026-12-08-own-voice/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=3549106853189272765 | مجدول 8/12 21:00 |
+| 2026-12-09 | النفط (عربي) | كيف تحوّلت كائنات صغيرة إلى نفط؟ قصة ملايين السنين | episodes/2026-12-09-oil/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=2478980478968614732 | مجدول 9/12 13:00 |
+| 2026-12-09 | النفط (إنجليزي) | How Tiny Sea Plankton Became Oil Over Millions of Years | episodes/2026-12-09-oil/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=479932854855025345 | مجدول 9/12 15:30 |
+| 2026-12-09 | الحرباء (عربي) | كيف تغيّر الحرباء لونها؟ بلورات لا أصباغ | episodes/2026-12-09-chameleon/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=2331905947465369959 | مجدول 9/12 18:00 |
+| 2026-12-09 | الحرباء (إنجليزي) | Chameleons Change Color With Crystals, Not Pigment | episodes/2026-12-09-chameleon/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=6082365556035830270 | مجدول 9/12 21:00 |
 
 ## أرقام القناة اليومية
 | التاريخ | المشتركين | مشاهدات ٢٤ ساعة | مشاهدات ٧ أيام | أفضل فيديو | ملاحظة |
@@ -84,6 +88,7 @@
 | 2026-12-05 | 19 (+2) | غير متاح في Metricool | غير متاح | — | منشورات اليوم الأربعة (الصدأ والصاروخ) مجدولة وحالتها PENDING. |
 | 2026-12-06 | 22 (+3) | غير متاح في Metricool | غير متاح | — | منشورات اليوم الأربعة (العاصفة الرملية وارتفاع الطائرات) مجدولة وحالتها PENDING. |
 | 2026-12-07 | 24 (+2) | غير متاح في Metricool | غير متاح | — | منشورات اليوم الأربعة (البرق والألواح الشمسية) مجدولة وحالتها PENDING. |
+| 2026-12-08 | 27 (+3) | غير متاح في Metricool | غير متاح | — | منشورات اليوم الأربعة (القلب والصوت المسجّل) مجدولة وحالتها PENDING. |
 
 ## مراجعة الجمعة 2026-12-04
 - **البيانات:** القناة عمرها 12 يومًا، وفيها حوالي 40 فيديو منشور (عربي وإنجليزي). المشتركون ارتفعوا من 7 (27/11) إلى 17. Metricool ما زال لا يعطي مشاهدات ولا مدة مشاهدة لأي فيديو (YTVP فارغة)، فلا يمكن ترتيب المواضيع أو الخطافات بالأرقام.
