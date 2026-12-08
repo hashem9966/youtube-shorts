@@ -5,7 +5,11 @@ The goal the owner set: steady growth toward YouTube monetization. Optimise for 
 **Every video also gets an English version** (owner's request, 2026-11-24): same animation, English captions, English voice, English title. Build and publish it too (see "English version" below).
 **The owner chose fully automatic publishing.** Publish only if every check below passes. If anything fails, publish nothing and report the failure.
 
-Language for everything the viewer sees or hears in Arabic: **simplified Modern Standard Arabic (فصحى مبسطة)** (owner's choice 2026-11-24, after dialect narration sounded bad).
+**Arabic voice and language (owner's decision 2026-12-08, replaces the fusha rule below):** narrate in **white Saudi dialect (لهجة سعودية بيضاء)** with the **cloned voice** (`"voice":"clone"` in script.json, `"rate":"+10%"`; engine/clone_tts.py + voice/ref.wav, the owner has the voice owner's permission). Style = the reference ad: short spoken lines, talking straight to one person («لا تتعب نفسك»، «اللي»، «شوي شوي»، «لين»), opening question, a short pause before the key point («والأهم،»), clear ending. Captions are the same dialect words. No tashkeel needed in `tts`; write numbers as words. The clone takes about 6 min per video on CPU; English is unchanged (edge-tts).
+After `voice.py`, transcribe `build/audio.wav` back with faster-whisper (`HF_HUB_DISABLE_XET=1`, model medium, language ar) and compare with the script; re-generate or reword any line that comes out wrong. Keep the final Arabic video under 40 s.
+The rules below about fusha/tashkeel/HamedNeural applied before 2026-12-08 and are kept only as the fallback if the clone fails (say so in the report).
+
+(Old rule) Language for everything the viewer sees or hears in Arabic: **simplified Modern Standard Arabic (فصحى مبسطة)** (owner's choice 2026-11-24, after dialect narration sounded bad).
 - `caption`: clear fusha without diacritics, short.
 - `tts`: the same sentence **fully vowelled with tashkeel** (e.g. «جَرَّةُ الفَخّارِ تُبَرِّدُ الماء!»), numbers written as words, «،» instead of «…». Diacritics are what make the voice pronounce correctly; never skip them.
 - Voice `ar-SA-HamedNeural` at rate `+5%` (the owner listened to samples and picked this). No dialect words in narration or on-screen labels.
