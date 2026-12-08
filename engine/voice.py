@@ -90,9 +90,19 @@ def pop(at):
 def ding(at):
     L=int(.6*sr); x=np.arange(L)/sr; add((np.sin(2*np.pi*1320*x)+.5*np.sin(2*np.pi*1980*x))*envl(L,.002,.18)*.12,at)
 FX=dict(whoosh=whoosh,spark=spark,boom=boom,pop=pop,ding=ding)
+SFXDIR=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','sfx'); _cache={}
+def sample(name):
+    if name not in _cache:
+        raw=subprocess.run(['ffmpeg','-nostdin','-loglevel','error','-i',os.path.join(SFXDIR,name+'.mp3'),'-f','s16le','-ac','1','-ar',str(sr),'-'],capture_output=True,check=True).stdout
+        a=np.frombuffer(raw,np.int16).astype(float)/32768; a=a/max(1e-6,np.max(np.abs(a)))*0.6
+        f=int(.03*sr); a[-f:]*=np.linspace(1,0,f); _cache[name]=a
+    return _cache[name]
 for k,times in sc.get('sfx',{}).items():
-    for o in times: FX[k](newt(o))
+    for o in times:
+        o,vol=(o if isinstance(o,list) else (o,1.0))
+        if os.path.exists(os.path.join(SFXDIR,k+'.mp3')): add(sample(k)*vol,newt(o))
+        else: FX[k](newt(o))
 mix=vo+sfx*0.55; mix*=np.minimum(1,(E-np.arange(n)/sr)/0.4); mix=mix/np.max(np.abs(mix))*0.9
 d=(mix*32767).astype(np.int16); w=wave.open(os.path.join(B,'audio.wav'),'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(sr); w.writeframes(np.stack([d,d],1).tobytes()); w.close()
-json.dump({'E':E,'anchors':anchors,'caps':caps},open(os.path.join(B,'timeline.json'),'w'),ensure_ascii=False)
+json.dump({'E':E,'anchors':anchors,'caps':caps,'scenes':[L['at'][0] for L in sc['lines'] if L.get('scene_start')]},open(os.path.join(B,'timeline.json'),'w'),ensure_ascii=False)
 print(f'voice ok ({LANG}): {E:.1f}s, {len(caps)} lines')

@@ -9,9 +9,9 @@ const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,he
 const errs=[];p.on('pageerror',e=>errs.push(e.message));
 await p.goto('file://'+eng+'/page.html?ep='+encodeURIComponent('file://'+ep)+'&lang='+LANG);await p.evaluate(()=>window.ready);
 if(errs.length){console.error('page errors:',errs);process.exit(1)}
-await p.evaluate(TL=>{CAPS.length=0;TL.caps.forEach(c=>CAPS.push(c));const A=TL.anchors;
+await p.evaluate(TL=>{window.SCENES=TL.scenes||[];CAPS.length=0;TL.caps.forEach(c=>CAPS.push(c));const A=TL.anchors;
  window.warp=t=>{for(let i=1;i<A.length;i++){if(t<=A[i][0]){const [n0,o0]=A[i-1],[n1,o1]=A[i];return n1===n0?o1:o0+(o1-o0)*(t-n0)/(n1-n0)}}return A[A.length-1][1]};
- window.frame=t=>{const tw=warp(t);X.setTransform(1,0,0,1,0,0);X.globalAlpha=1;bg(tw);drawScenes(tw);X.setTransform(1,0,0,1,0,0);X.globalAlpha=1;captions(t)}},TL);
+ window.frame=t=>{const tw=warp(t);X.setTransform(1,0,0,1,0,0);X.globalAlpha=1;bg(tw);X.save();camera(tw);drawScenes(tw);X.restore();X.setTransform(1,0,0,1,0,0);X.globalAlpha=1;grade();captions(t)}},TL);
 const grab=async(fn,arg,type)=>{const d=await p.evaluate(([fn,arg,type])=>{window[fn](arg);return document.getElementById('c').toDataURL(type,.95)},[fn,arg,type]);return Buffer.from(d.split(',')[1],'base64')};
 if(preview){fs.mkdirSync(B+'/preview',{recursive:true});for(const t of preview)fs.writeFileSync(`${B}/preview/${t}.png`,await grab('frame',t,'image/png'));
  fs.writeFileSync(B+'/preview/cover.png',await grab('drawCover',0,'image/png'));if(errs.length)console.error(errs);await b.close();console.log('preview ok');return}
