@@ -4,6 +4,7 @@ usage: python3 engine/voice.py episodes/<slug> [ar|en]
 Reads <ep>/script.json, writes <ep>/build/ (Arabic) or <ep>/build-en/ (English) with timeline.json and audio.wav.
 English uses script.json "en": {"voice", "rate", "lines":[{"caption","tts"}...]} with one entry per Arabic line;
 timing ("at", "scene_start", "pause_before") and sfx are shared with the Arabic lines.
+Arabic "voice":"clone" uses the cloned voice (engine/clone_tts.py, voice/ref.wav).
 Needs: pip install edge-tts ; network host speech.platform.bing.com (via the session proxy)."""
 import json, os, subprocess, sys, wave
 import numpy as np
@@ -18,7 +19,20 @@ if LANG!='ar':
 sr=44100
 env=dict(os.environ, SSL_CERT_FILE=os.environ.get('SSL_CERT_FILE','/root/.ccr/ca-bundle.crt'))
 proxy=os.environ.get('HTTPS_PROXY') or os.environ.get('https_proxy')
+CLONE=None
+if voice=='clone':
+    import tempfile
+    vpy=subprocess.run(['bash',os.path.join(os.path.dirname(__file__),'setup_clone.sh')],capture_output=True,text=True,check=True).stdout.strip().splitlines()[-1]
+    CLONE=os.path.join(B,'clone'); lj=os.path.join(B,'clone_lines.json')
+    json.dump([L.get('tts',L['caption']) for L in sc['lines']],open(lj,'w'),ensure_ascii=False)
+    subprocess.run([vpy,os.path.join(os.path.dirname(__file__),'clone_tts.py'),lj,CLONE],env=dict(env,HF_HUB_DISABLE_XET='1'),check=True)
 def tts(text,i):
+    if CLONE:
+        src=os.path.join(CLONE,f'c{i}.wav'); wav=os.path.join(B,f'l{i}.wav')
+        tempo=float(rate.strip('%+'))/100+1 if rate.endswith('%') else 1.0
+        af=f'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,atempo={tempo}'
+        subprocess.run(['ffmpeg','-nostdin','-loglevel','error','-y','-i',src,'-af',af,'-ar',str(sr),'-ac','1',wav],check=True)
+        w=wave.open(wav); return np.frombuffer(w.readframes(w.getnframes()),np.int16).astype(float)/32768
     mp3=os.path.join(B,f'l{i}.mp3'); wav=os.path.join(B,f'l{i}.wav')
     cmd=['edge-tts','--voice',voice,f'--rate={rate}','--text',text,'--write-media',mp3]
     if proxy: cmd[1:1]=['--proxy',proxy]
