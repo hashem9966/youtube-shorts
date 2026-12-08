@@ -5,9 +5,14 @@ The goal the owner set: steady growth toward YouTube monetization. Optimise for 
 **Every video also gets an English version** (owner's request, 2026-11-24): same animation, English captions, English voice, English title. Build and publish it too (see "English version" below).
 **The owner chose fully automatic publishing.** Publish only if every check below passes. If anything fails, publish nothing and report the failure.
 
-**Arabic voice (2026-12-08):** the owner wants the cloned voice in white Saudi dialect, but rejected the free clone's quality («جداً سيئ»). Until an ElevenLabs API key is configured, keep using the rules below (fusha, tashkeel, ar-SA-HamedNeural +5%). Do NOT use `"voice":"clone"` (engine/clone_tts.py) in published videos. Mention in the report that the ElevenLabs subscription and key are still awaited.
+**Arabic voice and language (owner's decision 2026-12-08, replaces the fusha rules below):** narrate with the owner-approved **cloned voice on ElevenLabs** in **white Saudi dialect (لهجة سعودية بيضاء)**. In script.json set `"voice":"elevenlabs"`, `"voice_id":"8SZpXaNXnp05c6v5xLyv"`, `"model":"eleven_v3"`, `"rate":"+0%"` (the owner compared samples and chose v3). The API key is injected by the session proxy for api.elevenlabs.io; never put a key in files. The owner has the voice owner's permission.
+- Style = the reference ad: short spoken lines talking straight to one person («اللي»، «شوي شوي»، «لين»، «مرّة»، «بعدين»), an opening question, a short pause before the key point («والأهم،»), a clear ending. Easy white dialect any Arab understands; no slang that only one region uses.
+- `caption` = the dialect line without diacritics; `tts` = the same line (light tashkeel only where a word is ambiguous), numbers as words, «،» for pauses.
+- After `voice.py`, transcribe `build/audio.wav` with faster-whisper (`HF_HUB_DISABLE_XET=1`, model medium, language ar) and compare with the captions; reword and regenerate any line that comes out wrong. Keep the Arabic video 30–35 s.
+- Credits: Starter plan, 40,000 characters/month (about 600 per day for two videos). Check `GET /v1/user/subscription` at the start of a run; if fewer than 2,000 remain, or ElevenLabs fails after retries, fall back to the fusha rules below with ar-SA-HamedNeural, and tell the owner in the report and by PushNotification.
+- First comments for Arabic videos may be in the same white dialect.
 
-Language for everything the viewer sees or hears in Arabic: **simplified Modern Standard Arabic (فصحى مبسطة)** (owner's choice 2026-11-24, after dialect narration sounded bad).
+**Fallback only** (when ElevenLabs is unavailable): Language for everything the viewer sees or hears in Arabic: **simplified Modern Standard Arabic (فصحى مبسطة)** (owner's choice 2026-11-24, after dialect narration sounded bad).
 - `caption`: clear fusha without diacritics, short.
 - `tts`: the same sentence **fully vowelled with tashkeel** (e.g. «جَرَّةُ الفَخّارِ تُبَرِّدُ الماء!»), numbers written as words, «،» instead of «…». Diacritics are what make the voice pronounce correctly; never skip them.
 - Voice `ar-SA-HamedNeural` at rate `+5%` (the owner listened to samples and picked this). No dialect words in narration or on-screen labels.

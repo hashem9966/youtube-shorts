@@ -4,6 +4,7 @@ usage: python3 engine/voice.py episodes/<slug> [ar|en]
 Reads <ep>/script.json, writes <ep>/build/ (Arabic) or <ep>/build-en/ (English) with timeline.json and audio.wav.
 English uses script.json "en": {"voice", "rate", "lines":[{"caption","tts"}...]} with one entry per Arabic line;
 timing ("at", "scene_start", "pause_before") and sfx are shared with the Arabic lines.
+Arabic "voice":"elevenlabs" uses the owner-approved cloned voice on ElevenLabs (model eleven_v3, key injected by the proxy for api.elevenlabs.io).
 Arabic "voice":"clone" uses the cloned voice (engine/clone_tts.py, voice/ref.wav).
 Needs: pip install edge-tts ; network host speech.platform.bing.com (via the session proxy)."""
 import json, os, subprocess, sys, wave
@@ -26,7 +27,26 @@ if voice=='clone':
     CLONE=os.path.join(B,'clone'); lj=os.path.join(B,'clone_lines.json')
     json.dump([[L.get('tts',L['caption']),L['caption']] for L in sc['lines']],open(lj,'w'),ensure_ascii=False)
     subprocess.run([vpy,os.path.join(os.path.dirname(__file__),'clone_tts.py'),lj,CLONE],env=dict(env,HF_HUB_DISABLE_XET='1'),check=True)
+EL_ID=sc.get('voice_id','8SZpXaNXnp05c6v5xLyv')
+def eleven(text,mp3):
+    import urllib.request,ssl
+    body=json.dumps({'text':text,'model_id':sc.get('model','eleven_v3'),'language_code':'ar',
+        'voice_settings':{'stability':0.5,'similarity_boost':0.85,'style':0.2,'use_speaker_boost':True}}).encode()
+    rq=urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{EL_ID}?output_format=mp3_44100_128',data=body,
+        headers={'xi-api-key':'proxy-injected','Content-Type':'application/json'})  # real key is injected by the session proxy
+    ctx=ssl.create_default_context(cafile=env['SSL_CERT_FILE']) if os.path.exists(env['SSL_CERT_FILE']) else None
+    for k in range(3):
+        try:
+            open(mp3,'wb').write(urllib.request.urlopen(rq,context=ctx,timeout=120).read()); return
+        except Exception as e: err=e
+    sys.exit(f'ElevenLabs failed: {err}')
 def tts(text,i):
+    if voice=='elevenlabs':
+        mp3=os.path.join(B,f'l{i}.mp3'); wav=os.path.join(B,f'l{i}.wav'); eleven(text,mp3)
+        tempo=float(rate.strip('%+'))/100+1 if rate.endswith('%') else 1.0
+        af=f'silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse,atempo={tempo}'
+        subprocess.run(['ffmpeg','-nostdin','-loglevel','error','-y','-i',mp3,'-af',af,'-ar',str(sr),'-ac','1',wav],check=True)
+        w=wave.open(wav); return np.frombuffer(w.readframes(w.getnframes()),np.int16).astype(float)/32768
     if CLONE:
         src=os.path.join(CLONE,f'c{i}.wav'); wav=os.path.join(B,f'l{i}.wav')
         tempo=float(rate.strip('%+'))/100+1 if rate.endswith('%') else 1.0
