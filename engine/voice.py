@@ -64,7 +64,33 @@ def tts(text,i):
     subprocess.run(['ffmpeg','-nostdin','-loglevel','error','-y','-i',mp3,'-af',af,'-ar',str(sr),'-ac','1',wav],check=True)
     w=wave.open(wav); a=np.frombuffer(w.readframes(w.getnframes()),np.int16).astype(float)/32768; return a
 t=0.2; anchors=[(0.0,0.0)]; caps=[]; clips=[]
-for i,L in enumerate(sc['lines']):
+if voice=='elevenlabs':
+    # one continuous read of the whole script (same as the owner-approved sample), split by ElevenLabs character timestamps
+    import base64,urllib.request,ssl
+    texts=[L.get('tts',L['caption']).strip() for L in sc['lines']]; full=''; spans=[]
+    for x in texts:
+        if full: full+=' '
+        spans.append((len(full),len(full)+len(x))); full+=x
+    body=json.dumps({'text':full,'seed':sc.get('seed',7),'model_id':sc.get('model','eleven_v3'),'language_code':'ar',
+        'voice_settings':{'stability':0.5,'similarity_boost':0.85,'style':0.2,'use_speaker_boost':True}}).encode()
+    rq=urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{EL_ID}/with-timestamps?output_format=mp3_44100_128',data=body,
+        headers={'xi-api-key':'proxy-injected','Content-Type':'application/json'})
+    ctx=ssl.create_default_context(cafile=env['SSL_CERT_FILE']) if os.path.exists(env['SSL_CERT_FILE']) else None
+    for k in range(3):
+        try: d=json.loads(urllib.request.urlopen(rq,context=ctx,timeout=300).read()); break
+        except Exception as e: err=e
+    else: sys.exit(f'ElevenLabs failed: {err}')
+    mp3=os.path.join(B,'full.mp3'); open(mp3,'wb').write(base64.b64decode(d['audio_base64']))
+    raw=subprocess.run(['ffmpeg','-nostdin','-loglevel','error','-i',mp3,'-f','s16le','-ac','1','-ar',str(sr),'-'],capture_output=True,check=True).stdout
+    full_a=np.frombuffer(raw,np.int16).astype(float)/32768
+    al=d['alignment']; cs=al['character_start_times_seconds']; ce=al['character_end_times_seconds']
+    assert len(cs)==len(full), 'alignment length mismatch'
+    clips.append((t,full_a))
+    for (a0,a1),L in zip(spans,sc['lines']):
+        st=t+cs[a0]; en=t+ce[a1-1]; a,b=L['at']; anchors+=[(st,a),(en,b)]; caps.append([round(st-0.05,3),round(en+0.2,3),L['caption']])
+    t+=len(full_a)/sr
+else:
+  for i,L in enumerate(sc['lines']):
     if i>0: t+=L.get('pause_before', 0.45 if L.get('scene_start') else 0.12)
     clip=tts(L.get('tts',L['caption']),i); d=len(clip)/sr
     a,b=L['at']; anchors+= [(t,a),(t+d,b)]; clips.append((t,clip)); caps.append([round(t-0.05,3),round(t+d+0.2,3),L['caption']])
