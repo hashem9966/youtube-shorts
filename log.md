@@ -65,6 +65,10 @@
 | 2026-12-09 | النفط (إنجليزي) | How Tiny Sea Plankton Became Oil Over Millions of Years | episodes/2026-12-09-oil/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=479932854855025345 | مجدول 9/12 15:30، أُعيد بالصوت الجديد (ElevenLabs) والأصوات الواقعية |
 | 2026-12-09 | الحرباء (عربي) | كيف تغيّر الحرباء لونها؟ بلورات لا أصباغ | episodes/2026-12-09-chameleon/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=2331905947465369959 | مجدول 9/12 18:00، أُعيد بالصوت الجديد (ElevenLabs) والأصوات الواقعية |
 | 2026-12-09 | الحرباء (إنجليزي) | Chameleons Change Color With Crystals, Not Pigment | episodes/2026-12-09-chameleon/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=6082365556035830270 | مجدول 9/12 21:00، أُعيد بالصوت الجديد (ElevenLabs) والأصوات الواقعية |
+| 2026-12-10 | السفينة الحديد (عربي) | لماذا لا تغرق السفينة الضخمة؟ سر أرخميدس | episodes/2026-12-10-iron-ship/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=8175122272591823677 | مجدول 10/12 13:00 (صوت ElevenLabs باللهجة) |
+| 2026-12-10 | السفينة الحديد (إنجليزي) | Why Huge Ships Don't Sink: Archimedes' Secret | episodes/2026-12-10-iron-ship/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=6796433203136121818 | مجدول 10/12 15:30 |
+| 2026-12-10 | عيون القطط (عربي) | قطتك ترى بضوء أقل منك 6 مرات! كيف؟ | episodes/2026-12-10-cat-eyes/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=505420616326334226 | مجدول 10/12 18:00 (صوت ElevenLabs باللهجة) |
+| 2026-12-10 | عيون القطط (إنجليزي) | Your Cat Needs 6 Times Less Light Than You | episodes/2026-12-10-cat-eyes/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=7407111324540618964 | مجدول 10/12 21:00 |
 
 ## أرقام القناة اليومية
 | التاريخ | المشتركين | مشاهدات ٢٤ ساعة | مشاهدات ٧ أيام | أفضل فيديو | ملاحظة |
@@ -89,6 +93,7 @@
 | 2026-12-06 | 22 (+3) | غير متاح في Metricool | غير متاح | — | منشورات اليوم الأربعة (العاصفة الرملية وارتفاع الطائرات) مجدولة وحالتها PENDING. |
 | 2026-12-07 | 24 (+2) | غير متاح في Metricool | غير متاح | — | منشورات اليوم الأربعة (البرق والألواح الشمسية) مجدولة وحالتها PENDING. |
 | 2026-12-08 | 27 (+3) | غير متاح في Metricool | غير متاح | — | منشورات اليوم الأربعة (القلب والصوت المسجّل) مجدولة وحالتها PENDING. |
+| 2026-12-09 | 27 (+0) | غير متاح في Metricool | غير متاح | — | منشورات اليوم الأربعة (النفط والحرباء) مجدولة PENDING بالصوت الجديد. |
 
 ## مراجعة الجمعة 2026-12-04
 - **البيانات:** القناة عمرها 12 يومًا، وفيها حوالي 40 فيديو منشور (عربي وإنجليزي). المشتركون ارتفعوا من 7 (27/11) إلى 17. Metricool ما زال لا يعطي مشاهدات ولا مدة مشاهدة لأي فيديو (YTVP فارغة)، فلا يمكن ترتيب المواضيع أو الخطافات بالأرقام.
