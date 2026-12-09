@@ -1,0 +1,69 @@
+{
+ "ar": {
+  "title": "قطتك ترى بضوء أقل منك 6 مرات! كيف؟",
+  "cover_text": "عيون تلمع!",
+  "description": "كيف ترى القطط في الظلام؟ ولماذا تلمع عيون القطط في الليل؟ بؤبؤ عين القطة يتسع من شق رفيع إلى دائرة كبيرة، وشبكيتها مليئة بخلايا تحس بالضوء الخافت أكثر منا بكثير.\nوخلف الشبكية طبقة عاكسة كالمرآة (البساط الشفاف) ترجع الضوء مرة ثانية، وهي التي تلمع عندما يصيبها ضوء. لذلك تحتاج القطة حوالي سدس الضوء الذي نحتاجه.\n\n#علوم #الحيوانات #shorts",
+  "tags": [
+   "كيف ترى القطط في الظلام",
+   "لماذا تلمع عيون القطط",
+   "عيون القطط",
+   "البساط الشفاف",
+   "رؤية القطط",
+   "القطط",
+   "عالم الحيوان",
+   "أحياء",
+   "علوم",
+   "حقائق عن الحيوانات"
+  ],
+  "first_comment": "لاحظت عيون قطتك تلمع بالليل؟ بأي لون؟ 🐱👇"
+ },
+ "en": {
+  "title": "Your Cat Needs 6 Times Less Light Than You",
+  "cover_text": "Glowing eyes!",
+  "description": "How do cats see in the dark, and why do cat eyes glow at night? A cat's pupil opens from a thin slit into a wide circle, and its retina is packed with dim-light cells, far more than ours.\nBehind the retina sits a mirror-like layer, the tapetum lucidum, that bounces light back for a second chance. That's the glow you see, and why cats need roughly a sixth of the light we do.\n\n#science #animals #shorts",
+  "tags": [
+   "how do cats see in the dark",
+   "why do cat eyes glow",
+   "tapetum lucidum",
+   "cat night vision",
+   "cat eyes",
+   "eyeshine",
+   "animal facts",
+   "biology",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "What color do your cat's eyes glow at night? 🐱👇"
+ },
+ "hooks": [
+  {
+   "ar": "عيون قطتك تلمع بالليل، وتشوف بضوء أقل منك بست مرات! طيب كيف؟",
+   "en": "Your cat sees in light 6 times dimmer than you can. How?",
+   "score": 57,
+   "used": true
+  },
+  {
+   "en": "There is a mirror inside your cat's eye. Why?",
+   "score": 44
+  }
+ ],
+ "test": "new test: number-led hook (57, our highest so far) + biology/animals second episode (content-plan row 2026-12-10 B)",
+ "facts": [
+  {
+   "claim": "Cats need roughly one-sixth the light humans need to see (threshold about 6x lower)",
+   "source": "Ofri, WSAVA 2014 congress (VIN); Wikipedia, Cat senses"
+  },
+  {
+   "claim": "Cats have several times more rods per area of retina than humans",
+   "source": "Chewy, veterinary ophthalmologist K. Fischer; PetMD (P. Miller)"
+  },
+  {
+   "claim": "The tapetum lucidum behind the retina reflects light back through it, causing eyeshine",
+   "source": "Wikipedia, Tapetum lucidum; VIN"
+  },
+  {
+   "claim": "A cat's slit pupil opens to a wide circle in dim light",
+   "source": "PetMD, cat vision"
+  }
+ ]
+}

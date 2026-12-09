@@ -1,0 +1,65 @@
+{
+ "ar": {
+  "title": "لماذا لا تغرق السفينة الضخمة؟ سر أرخميدس",
+  "cover_text": "حديد يطفو!",
+  "description": "لماذا تطفو السفن الحديدية؟ كيف لا تغرق سفينة وزنها آلاف الأطنان؟ الحديد أثقل من الماء بحوالي 8 مرات، لذلك يغرق المسمار. لكن جسم السفينة مجوّف وأغلبه هواء.\nعندما تنزل السفينة في البحر تزيح ماءً كثيرًا، والماء يدفعها للأعلى، فتطفو عندما يساوي وزن الماء المُزاح وزنها (مبدأ أرخميدس).\n\n#علوم #فيزياء #shorts",
+  "tags": [
+   "لماذا تطفو السفن",
+   "مبدأ أرخميدس",
+   "كيف تطفو السفينة",
+   "الطفو",
+   "السفن",
+   "الحديد",
+   "قوة الدفع",
+   "فيزياء",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "لو صنعنا سفينة من ذهب، تتوقع تطفو؟ 🚢👇"
+ },
+ "en": {
+  "title": "Why Huge Ships Don't Sink: Archimedes' Secret",
+  "cover_text": "Iron floats!",
+  "description": "Why do steel ships float? How does a ship of thousands of tons stay up? Iron is about 8 times denser than water, so a nail sinks. But a ship's hull is hollow and mostly air.\nAs the ship settles, it pushes water aside, and the water pushes it up. It floats once the pushed water weighs as much as the ship (Archimedes' principle).\n\n#science #physics #shorts",
+  "tags": [
+   "why do ships float",
+   "archimedes principle",
+   "buoyancy",
+   "how ships float",
+   "steel ship",
+   "displacement",
+   "physics",
+   "science shorts",
+   "science facts",
+   "why don't ships sink"
+  ],
+  "first_comment": "Would a ship made of gold float? 🚢👇"
+ },
+ "hooks": [
+  {
+   "ar": "مسمار صغير يغرق، وسفينة حديد ضخمة تطفو! طيب كيف؟",
+   "en": "A tiny nail sinks. A giant iron ship floats. How?",
+   "score": 45,
+   "used": true
+  },
+  {
+   "en": "Iron is 8 times heavier than water. So why do ships float?",
+   "score": 44
+  }
+ ],
+ "test": "strong pattern: everyday paradox 'how' hook (content-plan row 2026-12-10 A); first ElevenLabs-dialect daily episode",
+ "facts": [
+  {
+   "claim": "Iron is about 8 times denser than water (7.87 g/cm3)",
+   "source": "Britannica, Iron; standard density tables"
+  },
+  {
+   "claim": "An object floats when the weight of water it displaces equals its own weight (Archimedes' principle)",
+   "source": "Britannica, Archimedes' principle"
+  },
+  {
+   "claim": "A ship's hull is hollow, so its average density is below water's",
+   "source": "Britannica, Buoyancy / ship stability"
+  }
+ ]
+}

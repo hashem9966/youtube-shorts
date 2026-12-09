@@ -1,0 +1,293 @@
+{
+ "title": "",
+ "voice": "elevenlabs",
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "seed": 7,
+ "rate": "+6%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "مسمار صغير يغرق",
+   "tts": "مسمار صغير يغرق،",
+   "at": [
+    0.2,
+    1.5
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "وسفينة حديد ضخمة تطفو!",
+   "tts": "وسفينة حديد ضخمة تطفو!",
+   "at": [
+    1.5,
+    2.9
+   ]
+  },
+  {
+   "caption": "طيب كيف؟",
+   "tts": "طيب، كيف؟",
+   "at": [
+    2.9,
+    4.2
+   ]
+  },
+  {
+   "caption": "الحديد أثقل من الموية",
+   "tts": "الحديد أثقل من المويّة،",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "بحوالي ثمان مرات!",
+   "tts": "بحوالي ثمان مرّات!",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "فالمسمار ينزل على طول",
+   "tts": "فالمسمار ينزل على طول.",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "بس السفينة مو حديد مليان",
+   "tts": "بس السفينة مو حديد مليان،",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "جسمها مجوّف وأغلبه هوا",
+   "tts": "جسمها مجوّف، وأغلبه هوا،",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "فوزنها موزّع على حجم كبير",
+   "tts": "فوزنها موزّع على حجم كبير.",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "لما تنزل السفينة في البحر",
+   "tts": "لما تنزل السفينة في البحر،",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "تدفع موية كثيرة من مكانها",
+   "tts": "تدفع مويّة كثيرة من مكانها،",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "والموية تدفعها لفوق!",
+   "tts": "والمويّة تدفعها لفوق!",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "ولما يصير وزن الموية المدفوعة",
+   "tts": "ولمّا يصير وزن المويّة المدفوعة،",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "نفس وزن السفينة تطفو",
+   "tts": "نفس وزن السفينة، تطفو.",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "المسمار يغرق والسفينة تطفو بالهوا!",
+   "tts": "المسمار يغرق، والسفينة تطفو بالهوا!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "water_drop": [
+   [
+    0.7,
+    0.9
+   ]
+  ],
+  "metal_ship_horn": [
+   [
+    1.6,
+    0.6
+   ]
+  ],
+  "pop": [
+   [
+    2.95,
+    0.6
+   ],
+   [
+    28.6,
+    0.5
+   ]
+  ],
+  "metal_clank": [
+   [
+    4.6,
+    0.8
+   ]
+  ],
+  "water_splash": [
+   [
+    8.5,
+    0.8
+   ]
+  ],
+  "bubbles": [
+   [
+    9.0,
+    0.6
+   ]
+  ],
+  "metal_creak": [
+   [
+    10.8,
+    0.7
+   ]
+  ],
+  "air_hiss": [
+   [
+    12.8,
+    0.6
+   ]
+  ],
+  "slide": [
+   [
+    14.7,
+    0.6
+   ]
+  ],
+  "waves": [
+   [
+    17.0,
+    0.6
+   ]
+  ],
+  "water_pour": [
+   [
+    18.9,
+    0.7
+   ]
+  ],
+  "swell_reveal": [
+   [
+    20.9,
+    0.7
+   ]
+  ],
+  "magic_shimmer": [
+   [
+    23.3,
+    0.6
+   ]
+  ],
+  "ding": [
+   [
+    25.2,
+    0.7
+   ]
+  ],
+  "impact": [
+   [
+    27.1,
+    0.5
+   ]
+  ]
+ },
+ "en": {
+  "title": "",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "A tiny nail sinks,"
+   },
+   {
+    "caption": "but a giant iron ship floats!"
+   },
+   {
+    "caption": "How?"
+   },
+   {
+    "caption": "Iron is heavier than water,"
+   },
+   {
+    "caption": "about eight times heavier!"
+   },
+   {
+    "caption": "so the nail drops straight down."
+   },
+   {
+    "caption": "But a ship isn't solid iron."
+   },
+   {
+    "caption": "Its hull is hollow, mostly air,"
+   },
+   {
+    "caption": "spreading its weight over huge space."
+   },
+   {
+    "caption": "When the ship sits in the sea,"
+   },
+   {
+    "caption": "it pushes lots of water aside,"
+   },
+   {
+    "caption": "and the water pushes it up!"
+   },
+   {
+    "caption": "Once that pushed water weighs"
+   },
+   {
+    "caption": "as much as the ship, it floats."
+   },
+   {
+    "caption": "The nail sinks. Air floats the ship!"
+   }
+  ]
+ }
+}

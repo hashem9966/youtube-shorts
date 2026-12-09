@@ -76,14 +76,20 @@ if voice=='elevenlabs':
     rq=urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{EL_ID}/with-timestamps?output_format=mp3_44100_128',data=body,
         headers={'xi-api-key':'proxy-injected','Content-Type':'application/json'})
     ctx=ssl.create_default_context(cafile=env['SSL_CERT_FILE']) if os.path.exists(env['SSL_CERT_FILE']) else None
-    for k in range(3):
-        try: d=json.loads(urllib.request.urlopen(rq,context=ctx,timeout=300).read()); break
-        except Exception as e: err=e
-    else: sys.exit(f'ElevenLabs failed: {err}')
+    cache=os.path.join(B,'full.json')  # reuse the paid read when the text and voice settings are unchanged
+    key=body.decode()
+    if os.path.exists(cache) and json.load(open(cache)).get('key')==key: d=json.load(open(cache))
+    else:
+        for k in range(3):
+            try: d=json.loads(urllib.request.urlopen(rq,context=ctx,timeout=300).read()); break
+            except Exception as e: err=e
+        else: sys.exit(f'ElevenLabs failed: {err}')
+        d['key']=key; json.dump(d,open(cache,'w'))
     mp3=os.path.join(B,'full.mp3'); open(mp3,'wb').write(base64.b64decode(d['audio_base64']))
-    raw=subprocess.run(['ffmpeg','-nostdin','-loglevel','error','-i',mp3,'-f','s16le','-ac','1','-ar',str(sr),'-'],capture_output=True,check=True).stdout
+    tempo=float(rate.strip('%+'))/100+1 if rate.endswith('%') else 1.0  # e.g. "+6%" speeds the read up; timestamps scale with it
+    raw=subprocess.run(['ffmpeg','-nostdin','-loglevel','error','-i',mp3,'-af',f'atempo={tempo}','-f','s16le','-ac','1','-ar',str(sr),'-'],capture_output=True,check=True).stdout
     full_a=np.frombuffer(raw,np.int16).astype(float)/32768
-    al=d['alignment']; cs=al['character_start_times_seconds']; ce=al['character_end_times_seconds']
+    al=d['alignment']; cs=[x/tempo for x in al['character_start_times_seconds']]; ce=[x/tempo for x in al['character_end_times_seconds']]
     assert len(cs)==len(full), 'alignment length mismatch'
     clips.append((t,full_a))
     for (a0,a1),L in zip(spans,sc['lines']):

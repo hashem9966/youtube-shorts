@@ -1,0 +1,269 @@
+{
+ "title": "",
+ "voice": "elevenlabs",
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "seed": 7,
+ "rate": "+0%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "عيون قطتك تلمع بالليل",
+   "tts": "عيون قطّتك تلمع بالليل،",
+   "at": [
+    0.2,
+    1.5
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "وتشوف بضوء أقل منك بست مرات!",
+   "tts": "وتشوف بضوء أقل منك بستّ مرّات!",
+   "at": [
+    1.5,
+    2.9
+   ]
+  },
+  {
+   "caption": "طيب كيف؟",
+   "tts": "طيب، كيف؟",
+   "at": [
+    2.9,
+    4.2
+   ]
+  },
+  {
+   "caption": "أول سر بؤبؤ عينها",
+   "tts": "أوّل سر، بؤبؤ عينها،",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "يتسع بالليل لين يصير دائرة",
+   "tts": "يتّسع بالليل، لين يصير دائرة كبيرة،",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "فيدخل ضوء أكثر",
+   "tts": "فيدخل ضوء أكثر.",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "ثاني سر في شبكية عينها",
+   "tts": "ثاني سر، في شبكية عينها،",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "خلايا كثيرة تحس بالضوء الخافت",
+   "tts": "خلايا كثيرة تحسّ بالضوء الخافت،",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "أكثر من اللي عندك بكثير",
+   "tts": "أكثر من اللي عندك بكثير.",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "والأهم ورا الشبكية مراية!",
+   "tts": "والأهم، ورا الشبكية فيه مراية!",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "الضوء اللي يفوت ترجّعه المراية",
+   "tts": "الضوء اللي يفوت، ترجّعه المراية،",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "فتشوفه الخلايا مرة ثانية!",
+   "tts": "فتشوفه الخلايا مرّة ثانية!",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "وهذي المراية هي اللي تلمع",
+   "tts": "وهذي المراية هي اللي تلمع،",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "لما يجيها ضوء بالليل",
+   "tts": "لمّا يجيها ضوء بالليل.",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "عشان كذا عيون قطتك تلمع بالليل!",
+   "tts": "عشان كذا، عيون قطّتك تلمع بالليل!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "cat_meow": [
+   [
+    0.4,
+    0.7
+   ],
+   [
+    27.6,
+    0.6
+   ]
+  ],
+  "magic_shimmer": [
+   [
+    1.6,
+    0.7
+   ],
+   [
+    12.7,
+    0.6
+   ],
+   [
+    23.3,
+    0.6
+   ]
+  ],
+  "pop": [
+   [
+    2.95,
+    0.6
+   ],
+   [
+    14.7,
+    0.5
+   ]
+  ],
+  "camera_shutter": [
+   [
+    6.5,
+    0.7
+   ]
+  ],
+  "slide": [
+   [
+    8.5,
+    0.5
+   ]
+  ],
+  "swell_reveal": [
+   [
+    17.1,
+    0.6
+   ]
+  ],
+  "glass_clink": [
+   [
+    18.9,
+    0.7
+   ]
+  ],
+  "ding": [
+   [
+    20.9,
+    0.7
+   ]
+  ],
+  "car_pass": [
+   [
+    25.0,
+    0.6
+   ]
+  ]
+ },
+ "en": {
+  "title": "",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "Your cat's eyes glow at night,"
+   },
+   {
+    "caption": "and see in six times dimmer light!"
+   },
+   {
+    "caption": "How?"
+   },
+   {
+    "caption": "Secret one: her pupil."
+   },
+   {
+    "caption": "At night it opens into a circle,"
+   },
+   {
+    "caption": "letting in more light."
+   },
+   {
+    "caption": "Secret two: her retina"
+   },
+   {
+    "caption": "is packed with dim-light cells,"
+   },
+   {
+    "caption": "far more than you have."
+   },
+   {
+    "caption": "And the key: a mirror behind it!"
+   },
+   {
+    "caption": "Light that slips past bounces back,"
+   },
+   {
+    "caption": "so the cells catch it twice!"
+   },
+   {
+    "caption": "That mirror is what glows"
+   },
+   {
+    "caption": "when light hits it at night."
+   },
+   {
+    "caption": "That's why her eyes glow at night!"
+   }
+  ]
+ }
+}
