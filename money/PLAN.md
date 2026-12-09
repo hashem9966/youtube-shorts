@@ -25,7 +25,7 @@ The owner's goal is at least $5,000 a month from YouTube ads. Nothing here is gu
 5. Check the full video visually before publishing: readable text, no overlaps, audio in sync, correct spelling.
 6. Packaging: the title and thumbnail are one unit (use the `yt-package` rules). Titles carry a number or a name, and the thumbnail uses at most 3 words.
 
-## First 10 videos (verify every fact at production time)
+## Video list (order from 2026-12-09: BNPL next, then supermarkets, printing money, Gulf, stock market, tap your card, casinos, gas stations, ride-hailing) (verify every fact at production time)
 | # | Working title | Hook idea |
 |---|---|---|
 | 1 | ✅ How Credit Card Companies Make Money (Even If You Pay in Full) | "You never pay interest, yet they still profit from you." |
@@ -38,6 +38,9 @@ The owner's goal is at least $5,000 a month from YouTube ads. Nothing here is gu
 | 8 | How Gulf Countries Fund Themselves With No Income Tax | Oil, sovereign funds and fees. |
 | 9 | How the Stock Market Actually Works | From an IPO to your app, in plain steps. |
 | 10 | Where Your Money Goes When You Tap Your Card | The 2-second journey through networks and banks. |
+| 11 | How Casinos Make Money (The House Edge) | Small edges times millions of bets; verify edge numbers from gaming regulators. |
+| 12 | How Gas Stations Make Money (It's Not Gas) | Fuel margins are thin; the store inside pays the bills. |
+| 13 | How Uber and Ride-Hailing Make Money | Take rates, surge pricing, and why profits came so late. |
 
 ## Monetization milestones
 - **YouTube Partner Program:** 1,000 subscribers plus 4,000 public watch hours in 12 months (check YouTube Studio → Earn for the current rules).

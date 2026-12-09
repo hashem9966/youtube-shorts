@@ -9,7 +9,10 @@
 | 2026-12-05 21:00 | short | You Pay in Full. They Still Make 2.3% | money/shorts/s02-card-swipe/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=-918518106749187829 | published: https://www.youtube.com/shorts/wd9PHYMm3zM |
 | 2026-12-06 21:00 | short | Why the Fed Wants Prices to Rise 2% | money/shorts/s03-fed-wants-2/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=-7035942491492692412 | published: https://www.youtube.com/shorts/aki6sZD_V_8 |
 | 2026-12-04 22:00 | long | How Banks Create Money (Only 1 in 10 Dollars Is Cash) | money/episodes/03-banks-create-money/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=-5145175508040988688 | published: https://www.youtube.com/watch?v=g-Fk2Sb63OQ (YouTube rejected the custom thumbnail: 'Could not upload video thumbnail') |
-| 2026-12-08 22:00 | long | How Airlines Make Money: $7.90 Profit Per Passenger | money/episodes/04-airlines-money/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=-5621648654307472911 | scheduled, 7.5 min, thumbnail sent (may be rejected like ep 03) |
+| 2026-12-08 22:00 | long | How Airlines Make Money: $7.90 Profit Per Passenger | money/episodes/04-airlines-money/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=-5621648654307472911 | published: https://www.youtube.com/watch?v=ZtkoqHAuOLI (custom thumbnail rejected again) |
+| 2026-12-09 21:00 | short | Banks Don't Lend Your Savings. They Create Money | money/shorts/s04-loan-creates-money/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=-1747816782805643853 | scheduled |
+| 2026-12-12 21:00 | short | US Airlines Made More From Bags Than Profit | money/shorts/s05-bag-fees/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=-6520241250151739933 | scheduled |
+| 2026-12-13 21:00 | short | United Borrowed $5B Against Its Miles | money/shorts/s06-miles-collateral/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=8245800142204193591 | scheduled |
 
 ## Numbers
 | Date | Subscribers | Views (7d) | Watch hours (total) | Notes |
@@ -17,6 +20,7 @@
 | 2026-12-01 | 1 | not available in Metricool | not available | 1 video live (4.5 min). Metricool returns no views/watch time yet. |
 | 2026-12-02 | 1 | not available in Metricool | not available | 2 long videos live; first 3 Shorts scheduled. |
 | 2026-12-07 | Metricool shows +1 (still about 1-2) | not available | not available | 3 long + 3 Shorts live. Ep 03 thumbnail rejected by YouTube. |
+| 2026-12-09 | about 1-2 (Metricool shows +1/day blips) | not available | not available | 4 long + 3 Shorts live; 3 more Shorts scheduled. |
 
 ## Reviews
 
@@ -35,3 +39,11 @@
 - Channel phone-verified by the owner (custom thumbnails unlocked).
 - Last 28 days: 7 views, 106 impressions (≈ 6.6% views per impression), all on ep 01. Traffic: suggested 42.9%, channel pages 28.6%, YouTube search 28.6%.
 - Reading: the problem is reach (106 impressions), not the click rate. YouTube has barely tested the channel yet. Search already brings views, so search-led titles stay. Custom thumbnails from now on.
+
+### Weekly review 2026-12-09 (Wednesday)
+- **Output this week:** 2 long videos (banks, airlines, 7.5 min each) and 3 Shorts, all on time. Total live: 4 long, 3 Shorts.
+- **Data:** Metricool still gives no views or watch time for this channel. Last real numbers are the owner's Studio screenshot (to Nov 30): 7 views, 106 impressions, about 6.6% clicks.
+- **Problem found:** YouTube rejected the custom thumbnail on ep 03 and ep 04 ("Could not upload video thumbnail"), so both run on auto-frames. Owner notified to check Feature eligibility and upload by hand. Keep sending thumbnails; they cost nothing when rejected.
+- **Path to monetization:** about 1-2 of 1,000 subscribers; watch hours unknown. No honest date estimate until Studio numbers arrive.
+- **ONE change for next week:** start the "How X Makes Money" business series in earnest (search-led topics with steady demand): Buy Now Pay Later on Thursday, then supermarkets. Same title pattern: "How <X> Make(s) Money: <number>".
+- **PLAN.md:** BNPL first, then supermarkets, printing money, Gulf, stock market, tap your card, plus 3 new: casinos, gas stations, ride-hailing. 9 ahead.
