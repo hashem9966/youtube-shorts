@@ -1,0 +1,179 @@
+{
+ "title": "Banks Don't Lend Your Savings. They Create Money",
+ "voice": "en-US-AndrewNeural",
+ "rate": "-6%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "sfx": {
+  "whoosh": [
+   6.43,
+   10.71,
+   17.14,
+   21.43,
+   27.86
+  ],
+  "pop": [
+   0.1,
+   2.24,
+   4.39
+  ],
+  "ding": [
+   27.86
+  ]
+ },
+ "lines": [
+  {
+   "caption": "Banks don't lend out your savings.",
+   "at": [
+    0.0,
+    2.14
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "They create new money.",
+   "at": [
+    2.14,
+    4.29
+   ]
+  },
+  {
+   "caption": "Here's how.",
+   "at": [
+    4.29,
+    6.43
+   ]
+  },
+  {
+   "caption": "You get a $300,000 mortgage.",
+   "at": [
+    6.43,
+    8.57
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "No vault opens.",
+   "at": [
+    8.57,
+    10.71
+   ]
+  },
+  {
+   "caption": "The bank types two numbers.",
+   "at": [
+    10.71,
+    12.86
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "Your loan: $300,000.",
+   "at": [
+    12.86,
+    15.0
+   ]
+  },
+  {
+   "caption": "Your deposit: $300,000.",
+   "at": [
+    15.0,
+    17.14
+   ]
+  },
+  {
+   "caption": "That deposit didn't exist before.",
+   "at": [
+    17.14,
+    19.29
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "It's brand new money.",
+   "at": [
+    19.29,
+    21.43
+   ]
+  },
+  {
+   "caption": "Pay the loan back, and it disappears.",
+   "at": [
+    21.43,
+    23.57
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "That's how most money is born.",
+   "at": [
+    23.57,
+    25.71
+   ]
+  },
+  {
+   "caption": "Says the Bank of England.",
+   "at": [
+    25.71,
+    27.86
+   ]
+  },
+  {
+   "caption": "Full video on the channel.",
+   "at": [
+    27.86,
+    30.0
+   ],
+   "scene_start": true
+  }
+ ],
+ "en": {
+  "title": "Banks Don't Lend Your Savings. They Create Money",
+  "voice": "en-US-AndrewNeural",
+  "rate": "-6%",
+  "lines": [
+   {
+    "caption": "Banks don't lend out your savings."
+   },
+   {
+    "caption": "They create new money."
+   },
+   {
+    "caption": "Here's how."
+   },
+   {
+    "caption": "You get a $300,000 mortgage."
+   },
+   {
+    "caption": "No vault opens."
+   },
+   {
+    "caption": "The bank types two numbers."
+   },
+   {
+    "caption": "Your loan: $300,000."
+   },
+   {
+    "caption": "Your deposit: $300,000."
+   },
+   {
+    "caption": "That deposit didn't exist before."
+   },
+   {
+    "caption": "It's brand new money."
+   },
+   {
+    "caption": "Pay the loan back, and it disappears."
+   },
+   {
+    "caption": "That's how most money is born."
+   },
+   {
+    "caption": "Says the Bank of England."
+   },
+   {
+    "caption": "Full video on the channel."
+   }
+  ]
+ }
+}

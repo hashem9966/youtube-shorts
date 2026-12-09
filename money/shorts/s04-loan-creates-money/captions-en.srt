@@ -1,0 +1,55 @@
+1
+00:00:00,150 --> 00:00:01,921
+Banks don't lend out your savings.
+
+2
+00:00:01,921 --> 00:00:03,029
+They create new money.
+
+3
+00:00:03,029 --> 00:00:03,745
+Here's how.
+
+4
+00:00:03,945 --> 00:00:06,203
+You get a $300,000 mortgage.
+
+5
+00:00:06,203 --> 00:00:07,461
+No vault opens.
+
+6
+00:00:07,661 --> 00:00:09,228
+The bank types two numbers.
+
+7
+00:00:09,228 --> 00:00:11,668
+Your loan: $300,000.
+
+8
+00:00:11,668 --> 00:00:14,409
+Your deposit: $300,000.
+
+9
+00:00:14,609 --> 00:00:16,677
+That deposit didn't exist before.
+
+10
+00:00:16,677 --> 00:00:17,860
+It's brand new money.
+
+11
+00:00:18,060 --> 00:00:20,245
+Pay the loan back, and it disappears.
+
+12
+00:00:20,245 --> 00:00:21,732
+That's how most money is born.
+
+13
+00:00:21,732 --> 00:00:23,181
+Says the Bank of England.
+
+14
+00:00:23,381 --> 00:00:24,943
+Full video on the channel.

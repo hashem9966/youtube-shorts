@@ -1,0 +1,169 @@
+{
+ "title": "United Borrowed $5B Against Its Miles",
+ "voice": "en-US-AndrewNeural",
+ "rate": "-6%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "sfx": {
+  "whoosh": [
+   4.62,
+   9.23,
+   13.85,
+   23.08,
+   27.69
+  ],
+  "pop": [
+   0.1,
+   2.41,
+   4.72
+  ],
+  "ding": [
+   27.69
+  ]
+ },
+ "lines": [
+  {
+   "caption": "In 2020, planes sat empty.",
+   "at": [
+    0.0,
+    2.31
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "United needed cash.",
+   "at": [
+    2.31,
+    4.62
+   ]
+  },
+  {
+   "caption": "So it borrowed against... miles.",
+   "at": [
+    4.62,
+    6.92
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "Its MileagePlus program.",
+   "at": [
+    6.92,
+    9.23
+   ]
+  },
+  {
+   "caption": "United valued it at $21.9 billion.",
+   "at": [
+    9.23,
+    11.54
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "And raised a $5 billion loan.",
+   "at": [
+    11.54,
+    13.85
+   ]
+  },
+  {
+   "caption": "Why are miles worth so much?",
+   "at": [
+    13.85,
+    16.15
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "Banks buy them by the billions.",
+   "at": [
+    16.15,
+    18.46
+   ]
+  },
+  {
+   "caption": "To give you card rewards.",
+   "at": [
+    18.46,
+    20.77
+   ]
+  },
+  {
+   "caption": "The airline gets cash now.",
+   "at": [
+    20.77,
+    23.08
+   ]
+  },
+  {
+   "caption": "You fly much later, or never.",
+   "at": [
+    23.08,
+    25.38
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "Airlines are part bank.",
+   "at": [
+    25.38,
+    27.69
+   ]
+  },
+  {
+   "caption": "Full video on the channel.",
+   "at": [
+    27.69,
+    30.0
+   ],
+   "scene_start": true
+  }
+ ],
+ "en": {
+  "title": "United Borrowed $5B Against Its Miles",
+  "voice": "en-US-AndrewNeural",
+  "rate": "-6%",
+  "lines": [
+   {
+    "caption": "In 2020, planes sat empty."
+   },
+   {
+    "caption": "United needed cash."
+   },
+   {
+    "caption": "So it borrowed against... miles."
+   },
+   {
+    "caption": "Its MileagePlus program."
+   },
+   {
+    "caption": "United valued it at $21.9 billion."
+   },
+   {
+    "caption": "And raised a $5 billion loan."
+   },
+   {
+    "caption": "Why are miles worth so much?"
+   },
+   {
+    "caption": "Banks buy them by the billions."
+   },
+   {
+    "caption": "To give you card rewards."
+   },
+   {
+    "caption": "The airline gets cash now."
+   },
+   {
+    "caption": "You fly much later, or never."
+   },
+   {
+    "caption": "Airlines are part bank."
+   },
+   {
+    "caption": "Full video on the channel."
+   }
+  ]
+ }
+}

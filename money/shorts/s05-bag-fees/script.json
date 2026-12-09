@@ -1,0 +1,169 @@
+{
+ "title": "US Airlines Made More From Bags Than Profit",
+ "voice": "en-US-AndrewNeural",
+ "rate": "-6%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "sfx": {
+  "whoosh": [
+   4.62,
+   11.54,
+   18.46,
+   25.38,
+   27.69
+  ],
+  "pop": [
+   0.1,
+   2.41,
+   4.72
+  ],
+  "ding": [
+   27.69
+  ]
+ },
+ "lines": [
+  {
+   "caption": "US airlines, 2024.",
+   "at": [
+    0.0,
+    2.31
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "Total net profit: $6.7 billion.",
+   "at": [
+    2.31,
+    4.62
+   ]
+  },
+  {
+   "caption": "Now look at bag fees.",
+   "at": [
+    4.62,
+    6.92
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "$7.3 billion.",
+   "at": [
+    6.92,
+    9.23
+   ]
+  },
+  {
+   "caption": "More than the whole profit!",
+   "at": [
+    9.23,
+    11.54
+   ]
+  },
+  {
+   "caption": "Why?",
+   "at": [
+    11.54,
+    13.85
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "Flying barely pays.",
+   "at": [
+    13.85,
+    16.15
+   ]
+  },
+  {
+   "caption": "About $7.90 profit per passenger.",
+   "at": [
+    16.15,
+    18.46
+   ]
+  },
+  {
+   "caption": "So airlines charge for extras.",
+   "at": [
+    18.46,
+    20.77
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "Bags. Seats. Legroom.",
+   "at": [
+    20.77,
+    23.08
+   ]
+  },
+  {
+   "caption": "But the biggest money?",
+   "at": [
+    23.08,
+    25.38
+   ]
+  },
+  {
+   "caption": "It's not bags. It's miles.",
+   "at": [
+    25.38,
+    27.69
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "Full video on the channel.",
+   "at": [
+    27.69,
+    30.0
+   ],
+   "scene_start": true
+  }
+ ],
+ "en": {
+  "title": "US Airlines Made More From Bags Than Profit",
+  "voice": "en-US-AndrewNeural",
+  "rate": "-6%",
+  "lines": [
+   {
+    "caption": "US airlines, 2024."
+   },
+   {
+    "caption": "Total net profit: $6.7 billion."
+   },
+   {
+    "caption": "Now look at bag fees."
+   },
+   {
+    "caption": "$7.3 billion."
+   },
+   {
+    "caption": "More than the whole profit!"
+   },
+   {
+    "caption": "Why?"
+   },
+   {
+    "caption": "Flying barely pays."
+   },
+   {
+    "caption": "About $7.90 profit per passenger."
+   },
+   {
+    "caption": "So airlines charge for extras."
+   },
+   {
+    "caption": "Bags. Seats. Legroom."
+   },
+   {
+    "caption": "But the biggest money?"
+   },
+   {
+    "caption": "It's not bags. It's miles."
+   },
+   {
+    "caption": "Full video on the channel."
+   }
+  ]
+ }
+}
