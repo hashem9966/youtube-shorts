@@ -1,0 +1,69 @@
+{
+ "ar": {
+  "title": "كيف يطير المنطاد بدون محرك؟ هواء بحرارة 100 درجة",
+  "cover_text": "نار بس!",
+  "description": "كيف يطير المنطاد؟ ولماذا يرتفع منطاد الهواء الساخن بدون محرك؟ الشعلة تسخّن الهواء داخل المنطاد إلى حوالي 100 درجة، فيتمدد وتتحرك جزيئاته أسرع وتتباعد، ويخرج بعضه من الفتحة السفلية.\nفيصبح المنطاد أخف من الهواء البارد حوله، والهواء البارد يدفعه للأعلى. وللنزول يترك الطيار الهواء يبرد.\n\n#علوم #فيزياء #shorts",
+  "tags": [
+   "كيف يطير المنطاد",
+   "منطاد الهواء الساخن",
+   "لماذا يرتفع الهواء الساخن",
+   "المنطاد",
+   "الهواء الساخن",
+   "كثافة الهواء",
+   "الطفو",
+   "فيزياء",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "تتجرأ تركب منطاد؟ ولا تخاف من الارتفاع؟ 🎈👇"
+ },
+ "en": {
+  "title": "Air at 100 Degrees Lifts This Balloon. How?",
+  "cover_text": "Just fire!",
+  "description": "How does a hot air balloon fly with no engine? A burner heats the air inside to about 100 degrees Celsius. The air expands, its molecules speed up and spread out, and some escapes out the bottom.\nNow the balloon holds less air and is lighter than the cooler air around it, so that air pushes it up. To come down, the pilot lets the air cool.\n\n#science #physics #shorts",
+  "tags": [
+   "how do hot air balloons work",
+   "hot air balloon",
+   "why does hot air rise",
+   "buoyancy",
+   "air density",
+   "hot air balloon science",
+   "physics",
+   "science shorts",
+   "science facts",
+   "how balloons fly"
+  ],
+  "first_comment": "Would you ride a hot air balloon? 🎈👇"
+ },
+ "hooks": [
+  {
+   "ar": "منطاد بدون محرك يرفعك للسما! طيب كيف؟",
+   "en": "Your balloon has no engine, just air at 100 degrees. How?",
+   "score": 54,
+   "used": true
+  },
+  {
+   "en": "Hot air can lift 3 people into the sky. How?",
+   "score": 44
+  }
+ ],
+ "test": "strong pattern: everyday 'how' with a number in the hook (content-plan row 2026-12-11 A)",
+ "facts": [
+  {
+   "claim": "Heated air is less dense than cooler air; the cooler surrounding air pushes the balloon up (buoyancy)",
+   "source": "Albuquerque Balloon Museum, How a Hot Air Balloon Works; Britannica Kids, balloon"
+  },
+  {
+   "claim": "Envelope air is typically around 100 C (about 190-225 F) in flight",
+   "source": "Rainbow Ryders, temperature inside a hot air balloon; Explain That Stuff"
+  },
+  {
+   "claim": "Hot air expands and some leaves through the open bottom, so less air mass is inside",
+   "source": "Explain That Stuff, how hot-air balloons work"
+  },
+  {
+   "claim": "Pilots descend by letting the air cool",
+   "source": "Albuquerque Balloon Museum"
+  }
+ ]
+}

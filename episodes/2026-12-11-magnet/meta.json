@@ -1,0 +1,69 @@
+{
+ "ar": {
+  "title": "كيف يجذب المغناطيس المسمار؟ السر داخل الحديد",
+  "cover_text": "جيش صغير!",
+  "description": "كيف يعمل المغناطيس؟ ولماذا يجذب الحديد؟ الحديد مكوّن من مناطق صغيرة جدًا، كل منطقة تتصرف مثل مغناطيس صغير. في المسمار العادي اتجاهاتها عشوائية فتلغي بعضها.\nأما في المغناطيس فكلها تتجه لنفس الاتجاه فتتجمع قوتها. وعندما تقرّب المغناطيس من مسمار تتعدل مناطقه فينجذب.\n\n#علوم #فيزياء #shorts",
+  "tags": [
+   "كيف يعمل المغناطيس",
+   "المغناطيس",
+   "لماذا يجذب المغناطيس الحديد",
+   "المجالات المغناطيسية",
+   "مغناطيس الثلاجة",
+   "الحديد",
+   "المغناطيسية",
+   "فيزياء",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "كم مغناطيس عندك على الثلاجة؟ 🧲👇"
+ },
+ "en": {
+  "title": "How Magnets Pull Iron: Domains Explained",
+  "cover_text": "Tiny army!",
+  "description": "How do magnets work, and why do they pull iron? Iron is made of tiny regions called magnetic domains, and each one acts like a little magnet. In an ordinary nail they point every which way and cancel out.\nIn a magnet they all line up, so their pull adds up. Bring a magnet near a nail and the nail's domains line up too, so it sticks.\n\n#science #physics #shorts",
+  "tags": [
+   "how do magnets work",
+   "magnetic domains",
+   "why do magnets attract iron",
+   "fridge magnet",
+   "magnetism",
+   "ferromagnetism",
+   "physics",
+   "science shorts",
+   "science facts",
+   "magnet explained"
+  ],
+  "first_comment": "How many magnets are on your fridge? 🧲👇"
+ },
+ "hooks": [
+  {
+   "ar": "مغناطيس الثلاجة مليان مغناطيسات صغيرة مرّة! طيب كيف؟",
+   "en": "Your fridge magnet holds 1 secret: tiny magnets inside. How?",
+   "score": 52,
+   "used": true
+  },
+  {
+   "en": "Inside your magnet are millions of tiny magnets. How?",
+   "score": 44
+  }
+ ],
+ "test": "new test: physics + 'zoom in' hook (content-plan row 2026-12-11 B)",
+ "facts": [
+  {
+   "claim": "Ferromagnetic materials like iron consist of magnetic domains, each magnetized in one direction",
+   "source": "Britannica, Magnetic domain; Britannica, Ferromagnetism"
+  },
+  {
+   "claim": "In unmagnetized iron the domains point in random directions and cancel",
+   "source": "Britannica, Ferromagnetism"
+  },
+  {
+   "claim": "In a magnet the domains are aligned so their fields add up",
+   "source": "Britannica, Magnetic domain"
+  },
+  {
+   "claim": "An external magnet aligns a nail's domains, so it is attracted",
+   "source": "Britannica, Ferromagnetism"
+  }
+ ]
+}

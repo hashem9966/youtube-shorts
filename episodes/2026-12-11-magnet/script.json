@@ -1,0 +1,285 @@
+{
+ "title": "",
+ "voice": "elevenlabs",
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "seed": 7,
+ "rate": "+0%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "مغناطيس الثلاجة",
+   "tts": "مغناطيس الثلّاجة،",
+   "at": [
+    0.2,
+    1.5
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "مليان مغناطيسات صغيرة مرّة!",
+   "tts": "مليان مغناطيسات صغيرة مرّة!",
+   "at": [
+    1.5,
+    2.9
+   ]
+  },
+  {
+   "caption": "طيب كيف؟",
+   "tts": "طيب، كيف؟",
+   "at": [
+    2.9,
+    4.2
+   ]
+  },
+  {
+   "caption": "لو كبّرنا قطعة حديد",
+   "tts": "لو كبّرنا قِطْعة حديد،",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "بنشوف مناطق صغيرة",
+   "tts": "بنشوف مناطق صغيرة،",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "كل وحدة مثل مغناطيس صغير",
+   "tts": "كل وحدة مثل مغناطيس صغير.",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "في المسمار العادي",
+   "tts": "في المسمار العادي،",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "اتجاهاتها عشوائية",
+   "tts": "اتجاهاتها عشوائية،",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "فتلغي بعضها وما يجذب شي",
+   "tts": "فتلغي بعضها، وما يجذب شي.",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "بس في المغناطيس",
+   "tts": "بس في المغناطيس،",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "كلها تتجه لنفس الاتجاه",
+   "tts": "كلها تتجه لنفس الاتجاه،",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "فتتجمع قوتها وتصير قوية!",
+   "tts": "فتتجمّع قوتها، وتصير قوية!",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "ولما تقرّبه من مسمار",
+   "tts": "ولمّا تقرّبه من مسمار،",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "تتعدل مناطقه وينجذب",
+   "tts": "تتعدّل مَناطِقه، وينجذب!",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "مغناطيس الثلاجة مغناطيسات صغيرة مصففة!",
+   "tts": "يعني مغناطيس الثلّاجة، مغناطيسات صغيرة مْصَفّفة!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "magnet_snap": [
+   [
+    0.4,
+    0.8
+   ],
+   [
+    27.2,
+    0.6
+   ]
+  ],
+  "magic_shimmer": [
+   [
+    1.6,
+    0.6
+   ]
+  ],
+  "pop": [
+   [
+    2.95,
+    0.6
+   ],
+   [
+    28.6,
+    0.5
+   ]
+  ],
+  "zoom_in": [
+   [
+    4.5,
+    0.8
+   ]
+  ],
+  "glass_clink": [
+   [
+    6.5,
+    0.5
+   ]
+  ],
+  "click": [
+   [
+    8.5,
+    0.6
+   ]
+  ],
+  "slide": [
+   [
+    10.8,
+    0.5
+   ]
+  ],
+  "electric_hum": [
+   [
+    12.7,
+    0.4
+   ]
+  ],
+  "tick": [
+   [
+    14.6,
+    0.4
+   ]
+  ],
+  "swell_reveal": [
+   [
+    17.1,
+    0.6
+   ]
+  ],
+  "electric_zap": [
+   [
+    19.0,
+    0.6
+   ]
+  ],
+  "impact": [
+   [
+    20.9,
+    0.6
+   ]
+  ],
+  "metal_clank": [
+   [
+    25.2,
+    0.9
+   ]
+  ]
+ },
+ "en": {
+  "title": "",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "Your fridge magnet"
+   },
+   {
+    "caption": "is full of tiny magnets!"
+   },
+   {
+    "caption": "How?"
+   },
+   {
+    "caption": "Zoom into a piece of iron,"
+   },
+   {
+    "caption": "and you'll see tiny zones."
+   },
+   {
+    "caption": "Each one is a tiny magnet."
+   },
+   {
+    "caption": "In an ordinary nail,"
+   },
+   {
+    "caption": "they point every which way,"
+   },
+   {
+    "caption": "cancelling out, so it pulls nothing."
+   },
+   {
+    "caption": "But in a magnet,"
+   },
+   {
+    "caption": "they all point the same way,"
+   },
+   {
+    "caption": "adding up to a strong pull!"
+   },
+   {
+    "caption": "Bring it near a nail:"
+   },
+   {
+    "caption": "its zones line up. It sticks!"
+   },
+   {
+    "caption": "Your fridge magnet: tiny magnets, lined up!"
+   }
+  ]
+ }
+}

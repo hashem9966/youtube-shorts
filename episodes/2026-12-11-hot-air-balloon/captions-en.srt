@@ -1,0 +1,59 @@
+1
+00:00:00,150 --> 00:00:01,219
+A balloon with no engine
+
+2
+00:00:01,219 --> 00:00:02,196
+lifts you into the sky!
+
+3
+00:00:02,196 --> 00:00:02,638
+How?
+
+4
+00:00:02,838 --> 00:00:04,299
+The secret is the air inside.
+
+5
+00:00:04,299 --> 00:00:05,961
+heated to about 100 degrees,
+
+6
+00:00:05,961 --> 00:00:07,260
+and hot air expands.
+
+7
+00:00:07,460 --> 00:00:09,506
+Its molecules speed up and spread apart,
+
+8
+00:00:09,506 --> 00:00:10,870
+so some escapes out the bottom,
+
+9
+00:00:10,870 --> 00:00:12,157
+leaving less air inside.
+
+10
+00:00:12,357 --> 00:00:13,652
+So the balloon is now lighter
+
+11
+00:00:13,652 --> 00:00:14,758
+than the cold air around it,
+
+12
+00:00:14,758 --> 00:00:16,161
+and the cold air pushes it up!
+
+13
+00:00:16,361 --> 00:00:17,202
+To come back down,
+
+14
+00:00:17,202 --> 00:00:18,624
+the pilot lets the air cool.
+
+15
+00:00:18,824 --> 00:00:20,621
+No engine. Heat alone lifts it!

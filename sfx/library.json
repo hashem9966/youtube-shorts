@@ -1,52 +1,210 @@
 {
-"whoosh":["quick cinematic whoosh transition, airy swoosh",1.0],
-"whoosh_big":["deep powerful cinematic whoosh with low rumble",1.5],
-"pop":["soft cartoon bubble pop, clean UI pop",0.5],
-"ding":["bright single bell ding, positive notification",1.0],
-"click":["crisp mechanical click of a button",0.5],
-"tick":["clock ticking, a few ticks",1.5],
-"wind":["strong wind gust blowing, outdoor",2.5],
-"air_hiss":["air hissing out of a valve, pressure release",1.5],
-"breath":["calm human breath in and out",2.0],
-"water_splash":["small water splash",1.0],
-"water_drop":["single water droplet falling into water, plop",0.6],
-"water_pour":["water pouring into a glass",2.0],
-"bubbles":["underwater bubbles rising, gurgling",2.0],
-"underwater":["muffled deep underwater ambience",3.0],
-"waves":["ocean waves washing on a beach",3.0],
-"rain":["rain falling, steady",3.0],
-"thunder":["loud thunder crack and rumble",2.5],
-"electric_zap":["electric spark zap, crackling electricity",1.0],
-"electric_hum":["electrical buzzing hum of a transformer",2.0],
-"metal_clank":["heavy metal clank, iron hitting iron",1.0],
-"metal_creak":["large steel structure creaking under stress",2.0],
-"metal_ship_horn":["big ship horn blast in a harbor",2.5],
-"car_engine":["car engine starting and revving",2.5],
-"car_pass":["car driving past quickly",2.0],
-"fuel_pump":["gas station fuel nozzle pumping fuel",2.0],
-"jet_plane":["jet airplane flying overhead roar",3.0],
-"rocket_launch":["rocket launch roar with rumble",3.0],
-"fire_crackle":["fire crackling and burning",2.5],
-"sizzle":["hot sizzling, steam hiss on a hot plate",1.5],
-"boil":["water boiling and bubbling in a pot",2.5],
-"rumble":["deep earth rumble, underground tremor",2.5],
-"rock_slide":["rocks and stones tumbling",2.0],
-"sand_storm":["sandstorm wind with sand grains hitting",3.0],
-"glass_clink":["glass clink, two glasses touching",0.8],
-"paper":["paper sheet rustle and flip",1.0],
-"heartbeat":["human heartbeat, two beats lub dub",2.0],
-"cat_meow":["short cat meow",1.0],
-"bird_flap":["bird wings flapping as it takes off",1.5],
-"bees":["bees buzzing around a hive",2.5],
-"crowd_wow":["small crowd saying wow, amazed",1.5],
-"magic_shimmer":["magical sparkle shimmer chime",1.5],
-"swell_reveal":["cinematic rising swell then soft impact, reveal",2.0],
-"impact":["deep cinematic boom impact",1.5],
-"typing":["fast keyboard typing",1.5],
-"phone_vibrate":["phone vibrating on a table",1.5],
-"balloon_inflate":["balloon being inflated with air",2.0],
-"magnet_snap":["metal objects snapping onto a magnet, clack",0.8],
-"camera_shutter":["camera shutter click",0.5],
-"slide":["object sliding smoothly on a table",1.0],
-"stretch":["rubbery stretching creak",1.0]
+"whoosh": [
+"quick cinematic whoosh transition, airy swoosh",
+1.0
+],
+"whoosh_big": [
+"deep powerful cinematic whoosh with low rumble",
+1.5
+],
+"pop": [
+"soft cartoon bubble pop, clean UI pop",
+0.5
+],
+"ding": [
+"bright single bell ding, positive notification",
+1.0
+],
+"click": [
+"crisp mechanical click of a button",
+0.5
+],
+"tick": [
+"clock ticking, a few ticks",
+1.5
+],
+"wind": [
+"strong wind gust blowing, outdoor",
+2.5
+],
+"air_hiss": [
+"air hissing out of a valve, pressure release",
+1.5
+],
+"breath": [
+"calm human breath in and out",
+2.0
+],
+"water_splash": [
+"small water splash",
+1.0
+],
+"water_drop": [
+"single water droplet falling into water, plop",
+0.6
+],
+"water_pour": [
+"water pouring into a glass",
+2.0
+],
+"bubbles": [
+"underwater bubbles rising, gurgling",
+2.0
+],
+"underwater": [
+"muffled deep underwater ambience",
+3.0
+],
+"waves": [
+"ocean waves washing on a beach",
+3.0
+],
+"rain": [
+"rain falling, steady",
+3.0
+],
+"thunder": [
+"loud thunder crack and rumble",
+2.5
+],
+"electric_zap": [
+"electric spark zap, crackling electricity",
+1.0
+],
+"electric_hum": [
+"electrical buzzing hum of a transformer",
+2.0
+],
+"metal_clank": [
+"heavy metal clank, iron hitting iron",
+1.0
+],
+"metal_creak": [
+"large steel structure creaking under stress",
+2.0
+],
+"metal_ship_horn": [
+"big ship horn blast in a harbor",
+2.5
+],
+"car_engine": [
+"car engine starting and revving",
+2.5
+],
+"car_pass": [
+"car driving past quickly",
+2.0
+],
+"fuel_pump": [
+"gas station fuel nozzle pumping fuel",
+2.0
+],
+"jet_plane": [
+"jet airplane flying overhead roar",
+3.0
+],
+"rocket_launch": [
+"rocket launch roar with rumble",
+3.0
+],
+"fire_crackle": [
+"fire crackling and burning",
+2.5
+],
+"sizzle": [
+"hot sizzling, steam hiss on a hot plate",
+1.5
+],
+"boil": [
+"water boiling and bubbling in a pot",
+2.5
+],
+"rumble": [
+"deep earth rumble, underground tremor",
+2.5
+],
+"rock_slide": [
+"rocks and stones tumbling",
+2.0
+],
+"sand_storm": [
+"sandstorm wind with sand grains hitting",
+3.0
+],
+"glass_clink": [
+"glass clink, two glasses touching",
+0.8
+],
+"paper": [
+"paper sheet rustle and flip",
+1.0
+],
+"heartbeat": [
+"human heartbeat, two beats lub dub",
+2.0
+],
+"cat_meow": [
+"short cat meow",
+1.0
+],
+"bird_flap": [
+"bird wings flapping as it takes off",
+1.5
+],
+"bees": [
+"bees buzzing around a hive",
+2.5
+],
+"crowd_wow": [
+"small crowd saying wow, amazed",
+1.5
+],
+"magic_shimmer": [
+"magical sparkle shimmer chime",
+1.5
+],
+"swell_reveal": [
+"cinematic rising swell then soft impact, reveal",
+2.0
+],
+"impact": [
+"deep cinematic boom impact",
+1.5
+],
+"typing": [
+"fast keyboard typing",
+1.5
+],
+"phone_vibrate": [
+"phone vibrating on a table",
+1.5
+],
+"balloon_inflate": [
+"balloon being inflated with air",
+2.0
+],
+"magnet_snap": [
+"metal objects snapping onto a magnet, clack",
+0.8
+],
+"camera_shutter": [
+"camera shutter click",
+0.5
+],
+"slide": [
+"object sliding smoothly on a table",
+1.0
+],
+"stretch": [
+"rubbery stretching creak",
+1.0
+],
+"gas_burner": [
+"hot air balloon propane burner roaring blast",
+2.0
+],
+"zoom_in": [
+"microscope zoom in, rising sci-fi swoosh",
+1.0
+]
 }

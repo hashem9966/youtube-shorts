@@ -1,0 +1,289 @@
+{
+ "title": "",
+ "voice": "elevenlabs",
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "seed": 7,
+ "rate": "+0%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "منطاد بدون محرك",
+   "tts": "مِنْطاد بدون محرّك،",
+   "at": [
+    0.2,
+    1.5
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "يرفعك للسما!",
+   "tts": "يرفعك للسما!",
+   "at": [
+    1.5,
+    2.9
+   ]
+  },
+  {
+   "caption": "طيب كيف؟",
+   "tts": "طيب، كيف؟",
+   "at": [
+    2.9,
+    4.2
+   ]
+  },
+  {
+   "caption": "السر في الهوا اللي داخله",
+   "tts": "السر في الهَوا اللي داخله.",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "الشعلة تسخّنه لحوالي مية درجة",
+   "tts": "الشعلة تسخّنه لحوالي مية دَرَجة،",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "والهوا الحار يتمدد",
+   "tts": "والهَوا الحار يتمدّد.",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "جزيئاته تتحرك أسرع وتتباعد",
+   "tts": "جزيئاته تتحرك أسرع، وتتباعد،",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فيطلع بعضه من تحت",
+   "tts": "فيطلع بعضه من تحت،",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "ويصير داخل المنطاد هوا أقل",
+   "tts": "ويصير داخل المِنْطاد هوا أقل.",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "يعني المنطاد صار أخف",
+   "tts": "يعني المِنْطاد صار أخف،",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "من الهوا البارد اللي حوله",
+   "tts": "من الهَوا البارد اللي حوله،",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "والهوا البارد يدفعه لفوق!",
+   "tts": "والهَوا البارد يدفعه لفوق!",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "ولما يبي ينزل",
+   "tts": "ولمّا يبي ينزل،",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "يطفي الشعلة ويبرد الهوا",
+   "tts": "يطفي الشعلة، ويبرد الهَوا.",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "منطاد بدون محرك يطير بالحرارة!",
+   "tts": "مِنْطاد بدون محرّك، يطير بالحرارة!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "wind": [
+   [
+    0.3,
+    0.5
+   ],
+   [
+    20.9,
+    0.5
+   ]
+  ],
+  "gas_burner": [
+   [
+    1.6,
+    0.8
+   ],
+   [
+    6.4,
+    0.9
+   ]
+  ],
+  "pop": [
+   [
+    2.95,
+    0.6
+   ],
+   [
+    28.6,
+    0.5
+   ]
+  ],
+  "magic_shimmer": [
+   [
+    4.6,
+    0.5
+   ]
+  ],
+  "sizzle": [
+   [
+    8.5,
+    0.4
+   ]
+  ],
+  "bubbles": [
+   [
+    10.8,
+    0.4
+   ]
+  ],
+  "air_hiss": [
+   [
+    12.7,
+    0.7
+   ]
+  ],
+  "slide": [
+   [
+    14.7,
+    0.5
+   ]
+  ],
+  "rumble": [
+   [
+    17.1,
+    0.4
+   ]
+  ],
+  "swell_reveal": [
+   [
+    20.8,
+    0.7
+   ]
+  ],
+  "breath": [
+   [
+    23.3,
+    0.5
+   ]
+  ],
+  "ding": [
+   [
+    25.2,
+    0.5
+   ]
+  ],
+  "impact": [
+   [
+    27.1,
+    0.4
+   ]
+  ]
+ },
+ "en": {
+  "title": "",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "A balloon with no engine"
+   },
+   {
+    "caption": "lifts you into the sky!"
+   },
+   {
+    "caption": "How?"
+   },
+   {
+    "caption": "The secret is the air inside."
+   },
+   {
+    "caption": "heated to about 100 degrees,"
+   },
+   {
+    "caption": "and hot air expands."
+   },
+   {
+    "caption": "Its molecules speed up and spread apart,"
+   },
+   {
+    "caption": "so some escapes out the bottom,"
+   },
+   {
+    "caption": "leaving less air inside."
+   },
+   {
+    "caption": "So the balloon is now lighter"
+   },
+   {
+    "caption": "than the cold air around it,"
+   },
+   {
+    "caption": "and the cold air pushes it up!"
+   },
+   {
+    "caption": "To come back down,"
+   },
+   {
+    "caption": "the pilot lets the air cool."
+   },
+   {
+    "caption": "No engine. Heat alone lifts it!"
+   }
+  ]
+ }
+}
