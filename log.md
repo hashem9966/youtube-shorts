@@ -69,6 +69,10 @@
 | 2026-12-10 | السفينة الحديد (إنجليزي) | Why Huge Ships Don't Sink: Archimedes' Secret | episodes/2026-12-10-iron-ship/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=6796433203136121818 | مجدول 10/12 15:30 |
 | 2026-12-10 | عيون القطط (عربي) | قطتك ترى بضوء أقل منك 6 مرات! كيف؟ | episodes/2026-12-10-cat-eyes/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=505420616326334226 | مجدول 10/12 18:00 (صوت ElevenLabs باللهجة) |
 | 2026-12-10 | عيون القطط (إنجليزي) | Your Cat Needs 6 Times Less Light Than You | episodes/2026-12-10-cat-eyes/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=7407111324540618964 | مجدول 10/12 21:00 |
+| 2026-12-11 | المنطاد (عربي) | كيف يطير المنطاد بدون محرك؟ هواء بحرارة 100 درجة | episodes/2026-12-11-hot-air-balloon/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=4368082348721128014 | مجدول 11/12 13:00 |
+| 2026-12-11 | المنطاد (إنجليزي) | Air at 100 Degrees Lifts This Balloon. How? | episodes/2026-12-11-hot-air-balloon/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-4448800628379401223 | مجدول 11/12 15:30 |
+| 2026-12-11 | المغناطيس (عربي) | كيف يجذب المغناطيس المسمار؟ السر داخل الحديد | episodes/2026-12-11-magnet/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-4468643143723562206 | مجدول 11/12 18:00 |
+| 2026-12-11 | المغناطيس (إنجليزي) | How Magnets Pull Iron: Domains Explained | episodes/2026-12-11-magnet/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=7015521518315522577 | مجدول 11/12 21:00 |
 
 ## أرقام القناة اليومية
 | التاريخ | المشتركين | مشاهدات ٢٤ ساعة | مشاهدات ٧ أيام | أفضل فيديو | ملاحظة |
@@ -94,6 +98,7 @@
 | 2026-12-07 | 24 (+2) | غير متاح في Metricool | غير متاح | — | منشورات اليوم الأربعة (البرق والألواح الشمسية) مجدولة وحالتها PENDING. |
 | 2026-12-08 | 27 (+3) | غير متاح في Metricool | غير متاح | — | منشورات اليوم الأربعة (القلب والصوت المسجّل) مجدولة وحالتها PENDING. |
 | 2026-12-09 | 27 (+0) | غير متاح في Metricool | غير متاح | — | منشورات اليوم الأربعة (النفط والحرباء) مجدولة PENDING بالصوت الجديد. |
+| 2026-12-10 | 30 (+3) | غير متاح في Metricool | غير متاح | — | أول يوم بالصوت الجديد (النفط والحرباء نُشرا 9/12). منشورات 10/12 (السفينة والقطط) PENDING. |
 
 ## مراجعة الجمعة 2026-12-04
 - **البيانات:** القناة عمرها 12 يومًا، وفيها حوالي 40 فيديو منشور (عربي وإنجليزي). المشتركون ارتفعوا من 7 (27/11) إلى 17. Metricool ما زال لا يعطي مشاهدات ولا مدة مشاهدة لأي فيديو (YTVP فارغة)، فلا يمكن ترتيب المواضيع أو الخطافات بالأرقام.
