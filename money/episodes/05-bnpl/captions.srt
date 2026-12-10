@@ -1,0 +1,403 @@
+1
+00:00:00,600 --> 00:00:03,039
+You see it at almost every online checkout now.
+
+2
+00:00:03,359 --> 00:00:08,281
+Pay in four. Zero percent interest. No fees, if you pay on time.
+
+3
+00:00:08,601 --> 00:00:12,844
+So if you don't pay interest, and most people don't pay fees, who pays?
+
+4
+00:00:13,164 --> 00:00:19,760
+Because someone does. In 2024, Klarna alone reported about two point eight billion dollars of revenue.
+
+5
+00:00:20,080 --> 00:00:22,559
+The answer is hiding on the other side of the checkout.
+
+6
+00:00:22,879 --> 00:00:27,431
+And once you see how it works, you'll never look at that little pay in four button the same way.
+
+7
+00:00:27,751 --> 00:00:28,639
+Let's follow the money.
+
+8
+00:00:29,539 --> 00:00:31,259
+First, how big did this get?
+
+9
+00:00:31,579 --> 00:00:37,005
+The US Consumer Financial Protection Bureau studied five big buy now, pay later companies.
+
+10
+00:00:37,325 --> 00:00:41,870
+In 2019, they made about sixteen point eight million of these loans.
+
+11
+00:00:42,190 --> 00:00:48,022
+By 2021, it was about one hundred and eighty million loans, worth twenty four point two billion dollars.
+
+12
+00:00:48,342 --> 00:00:51,523
+The average loan was about one hundred and thirty five dollars.
+
+13
+00:00:51,843 --> 00:00:56,880
+Small purchases: shoes, headphones, a jacket. Split into four.
+
+14
+00:00:57,200 --> 00:01:02,357
+And by 2025, Klarna was big enough to list its shares on the New York Stock Exchange.
+
+15
+00:01:02,677 --> 00:01:05,999
+In just two years, the number of these loans grew more than tenfold.
+
+16
+00:01:06,899 --> 00:01:08,427
+Paying in pieces is not new.
+
+17
+00:01:08,747 --> 00:01:11,164
+For generations, stores offered layaway.
+
+18
+00:01:11,484 --> 00:01:16,801
+You picked an item, paid a little at a time, and the store kept it on a shelf until you finished paying.
+
+19
+00:01:17,121 --> 00:01:19,099
+Buy now, pay later flips that around.
+
+20
+00:01:19,419 --> 00:01:22,291
+You get the item today, and pay over the following weeks.
+
+21
+00:01:22,611 --> 00:01:28,748
+And instead of filling out a long credit application, you tap one button at checkout and get a decision in seconds.
+
+22
+00:01:29,068 --> 00:01:34,839
+That speed is a big part of why it spread so quickly, especially online and among younger shoppers.
+
+23
+00:01:35,159 --> 00:01:40,943
+For shoppers, it feels less like a loan and more like a payment button. That feeling is part of the design.
+
+24
+00:01:41,843 --> 00:01:42,920
+Here's the basic deal.
+
+25
+00:01:43,240 --> 00:01:45,568
+Say you buy a one hundred and twenty dollar jacket.
+
+26
+00:01:45,888 --> 00:01:47,241
+You pay thirty dollars today.
+
+27
+00:01:47,561 --> 00:01:50,392
+Then thirty dollars every two weeks, three more times.
+
+28
+00:01:50,712 --> 00:01:53,955
+Six weeks later, it's paid off. No interest.
+
+29
+00:01:54,275 --> 00:01:55,495
+But here's the important part.
+
+30
+00:01:55,815 --> 00:01:58,109
+The store doesn't wait six weeks for its money.
+
+31
+00:01:58,429 --> 00:02:03,488
+The buy now, pay later company pays the store right away, and then waits for you to pay it back.
+
+32
+00:02:03,808 --> 00:02:06,942
+So the company is really lending you the money for those six weeks.
+
+33
+00:02:07,262 --> 00:02:09,559
+And it takes the risk that you might not pay it back.
+
+34
+00:02:10,459 --> 00:02:14,081
+So the company is lending money for free. How does that make sense?
+
+35
+00:02:14,401 --> 00:02:15,790
+Because the store pays a fee.
+
+36
+00:02:16,110 --> 00:02:21,491
+Out of your one hundred and twenty dollars, the company keeps a slice before passing the rest to the store.
+
+37
+00:02:21,811 --> 00:02:23,465
+It's called the merchant discount fee.
+
+38
+00:02:23,785 --> 00:02:28,388
+The CFPB found it averaged about two point five percent in 2021.
+
+39
+00:02:28,708 --> 00:02:34,260
+In 2019, it was closer to three point four percent. Competition pushed it down.
+
+40
+00:02:34,580 --> 00:02:38,951
+So on a one hundred and twenty dollar jacket, the store might give up around three dollars.
+
+41
+00:02:39,271 --> 00:02:42,560
+Notice what's going on. You think of it as a payment option.
+
+42
+00:02:42,880 --> 00:02:45,867
+But to the company, the store is the customer paying the bill.
+
+43
+00:02:46,187 --> 00:02:47,870
+That fee is the heart of the business.
+
+44
+00:02:48,770 --> 00:02:51,737
+Why would a store happily give away a slice of every sale?
+
+45
+00:02:52,057 --> 00:02:53,590
+Think about what happens at checkout.
+
+46
+00:02:53,910 --> 00:02:56,672
+A one hundred and twenty dollar price can feel like a lot.
+
+47
+00:02:56,992 --> 00:02:59,114
+Thirty dollars today feels much easier.
+
+48
+00:02:59,434 --> 00:03:06,304
+Buy now, pay later companies pitch exactly this to stores: fewer people abandoning their cart, and bigger baskets.
+
+49
+00:03:06,624 --> 00:03:11,476
+If a few extra people buy, or people add one more item, the fee pays for itself.
+
+50
+00:03:11,796 --> 00:03:15,597
+From the store's point of view, it's a marketing cost, like paying for an ad.
+
+51
+00:03:15,917 --> 00:03:20,346
+It's the same logic as credit card fees, which we covered in our credit card video.
+
+52
+00:03:20,666 --> 00:03:25,074
+Stores accept a cost on every sale, in the hope of making more sales overall.
+
+53
+00:03:25,974 --> 00:03:27,364
+The companies have another trick.
+
+54
+00:03:27,684 --> 00:03:30,572
+Apps like Klarna and Afterpay don't just appear at checkout.
+
+55
+00:03:30,892 --> 00:03:34,738
+They have their own shopping apps, with millions of users browsing deals.
+
+56
+00:03:35,058 --> 00:03:37,894
+That turns them into a place where stores want to be seen.
+
+57
+00:03:38,214 --> 00:03:44,124
+So stores can pay for placement, promotions and ads inside the app, much like an online marketplace.
+
+58
+00:03:44,444 --> 00:03:48,562
+Every user who opens the app to check a payment might also see the next thing to buy.
+
+59
+00:03:48,882 --> 00:03:52,779
+Some apps also earn a commission when you click through and buy from a partner store.
+
+60
+00:03:53,099 --> 00:03:57,102
+So the more time you spend in the app, the more ways it has to earn from the stores.
+
+61
+00:03:58,002 --> 00:04:00,417
+Not every buy now, pay later loan is free.
+
+62
+00:04:00,737 --> 00:04:08,573
+For bigger purchases, like a laptop or a sofa, companies often offer longer plans: six months, twelve months, or more.
+
+63
+00:04:08,893 --> 00:04:10,856
+Many of those plans charge interest.
+
+64
+00:04:11,176 --> 00:04:17,418
+On those longer plans, the interest rate can be similar to a credit card's, depending on the shopper and the store.
+
+65
+00:04:17,738 --> 00:04:20,366
+That's where companies like Affirm earn a lot of their money.
+
+66
+00:04:20,686 --> 00:04:30,709
+Sometimes the store pays to keep the rate at zero for you. Affirm says merchant-funded zero percent loans were about twenty nine percent of its volume in mid 2025.
+
+67
+00:04:31,029 --> 00:04:36,116
+Either way, someone is paying for the money to be borrowed. If it's not you, it's the store.
+
+68
+00:04:37,016 --> 00:04:38,048
+What about late fees?
+
+69
+00:04:38,368 --> 00:04:40,837
+Many people assume that's the secret money machine.
+
+70
+00:04:41,157 --> 00:04:42,603
+But the data says otherwise.
+
+71
+00:04:42,923 --> 00:04:48,932
+The CFPB found that in 2023, about four point one percent of these loans got a late fee.
+
+72
+00:04:49,252 --> 00:04:53,327
+And late fees added up to only about zero point one eight percent of the money lent.
+
+73
+00:04:53,647 --> 00:04:57,490
+Some companies, like Affirm, say they charge no late fees at all.
+
+74
+00:04:57,810 --> 00:05:02,912
+So late fees exist, and they hurt the people who pay them. But they are not what keeps the lights on.
+
+75
+00:05:03,232 --> 00:05:07,671
+The real engine is the store paying for every sale, not the shopper paying for mistakes.
+
+76
+00:05:08,571 --> 00:05:09,587
+There's one more question.
+
+77
+00:05:09,907 --> 00:05:13,210
+If these companies pay stores instantly, where do they get all that cash?
+
+78
+00:05:13,530 --> 00:05:16,519
+They borrow it themselves, from banks and investors.
+
+79
+00:05:16,839 --> 00:05:21,604
+Many also sell bundles of their loans to investors, which frees up cash to lend again.
+
+80
+00:05:21,924 --> 00:05:23,870
+That makes interest rates matter a lot.
+
+81
+00:05:24,190 --> 00:05:28,907
+When rates were close to zero, borrowing was cheap, and this business grew fast.
+
+82
+00:05:29,227 --> 00:05:34,053
+When rates went up, their own cost of money went up too, and making a profit got harder.
+
+83
+00:05:34,373 --> 00:05:37,647
+That's also why these companies are so careful about who they approve.
+
+84
+00:05:37,967 --> 00:05:42,162
+Every loan that is never repaid eats into the thin slice they earn from the store.
+
+85
+00:05:43,062 --> 00:05:45,463
+Now, here's what it means for you as a shopper.
+
+86
+00:05:45,783 --> 00:05:49,506
+Each loan looks tiny. Thirty dollars here, twenty dollars there.
+
+87
+00:05:49,826 --> 00:05:50,677
+But they can pile up.
+
+88
+00:05:50,997 --> 00:05:58,104
+The CFPB found that in 2022, about sixty three percent of borrowers had more than one of these loans at the same time.
+
+89
+00:05:58,424 --> 00:06:00,840
+And about a third borrowed from more than one company.
+
+90
+00:06:01,160 --> 00:06:04,032
+Many separate small payments are easy to lose track of.
+
+91
+00:06:04,352 --> 00:06:08,519
+That's exactly what makes the product feel light, and also what can make it risky.
+
+92
+00:06:08,839 --> 00:06:15,172
+And because some of these loans did not always appear on credit reports, other lenders could not always see them either.
+
+93
+00:06:16,072 --> 00:06:18,286
+So how does buy now, pay later make money?
+
+94
+00:06:18,606 --> 00:06:23,440
+One: stores pay a fee on every sale, because splitting the price helps them sell more.
+
+95
+00:06:23,760 --> 00:06:27,957
+Two: interest on longer plans, paid by the shopper or by the store.
+
+96
+00:06:28,277 --> 00:06:32,389
+Three: ads and shopping apps, plus a small amount from late fees.
+
+97
+00:06:32,709 --> 00:06:37,420
+And behind all of it: cheap enough funding, and careful choices about who gets approved.
+
+98
+00:06:37,740 --> 00:06:41,215
+Zero percent for you usually means somebody else is paying the bill.
+
+99
+00:06:42,115 --> 00:06:46,944
+So next time you click pay in four, remember: the store is paying for that zero.
+
+100
+00:06:47,264 --> 00:06:50,823
+If you like seeing where money really goes, subscribe to How Money Moves.
+
+101
+00:06:51,143 --> 00:06:55,661
+This video explains how the business works. It is not financial advice.
