@@ -13,6 +13,7 @@
 | 2026-12-09 21:00 | short | Banks Don't Lend Your Savings. They Create Money | money/shorts/s04-loan-creates-money/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=-1747816782805643853 | scheduled |
 | 2026-12-12 21:00 | short | US Airlines Made More From Bags Than Profit | money/shorts/s05-bag-fees/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=-6520241250151739933 | scheduled |
 | 2026-12-13 21:00 | short | United Borrowed $5B Against Its Miles | money/shorts/s06-miles-collateral/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=8245800142204193591 | scheduled |
+| 2026-12-11 22:00 | long | How Klarna Makes Money at 0% Interest | money/episodes/05-bnpl/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=-6258946756989531525 | scheduled, 7.0 min, thumbnail sent |
 
 ## Numbers
 | Date | Subscribers | Views (7d) | Watch hours (total) | Notes |
@@ -47,3 +48,5 @@
 - **Path to monetization:** about 1-2 of 1,000 subscribers; watch hours unknown. No honest date estimate until Studio numbers arrive.
 - **ONE change for next week:** start the "How X Makes Money" business series in earnest (search-led topics with steady demand): Buy Now Pay Later on Thursday, then supermarkets. Same title pattern: "How <X> Make(s) Money: <number>".
 - **PLAN.md:** BNPL first, then supermarkets, printing money, Gulf, stock market, tap your card, plus 3 new: casinos, gas stations, ride-hailing. 9 ahead.
+
+- 2026-12-10: the edge-tts service failed at random on many lines (empty audio). `voice_long.py` now retries up to 10 times with a growing pause; voice generation takes longer but completes.
