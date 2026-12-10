@@ -2,7 +2,7 @@
 """Narration + timeline + soft music bed for a long-form (16:9) episode.
 usage: python3 money/engine/voice_long.py money/episodes/<ep>
 Reads script.json {voice, rate, beats:[{visual, chapter, lines:[...]}]} and writes build/{timeline.json,audio.wav}."""
-import json, os, subprocess, sys, wave
+import json, os, subprocess, sys, time, wave
 import numpy as np
 EP=sys.argv[1]; B=os.path.join(EP,'build'); os.makedirs(B,exist_ok=True)
 sc=json.load(open(os.path.join(EP,'script.json'))); sr=44100
@@ -13,7 +13,8 @@ def tts(text,key):
     if not os.path.exists(wav):
         cmd=['edge-tts','--voice',voice,f'--rate={rate}','--text',text,'--write-media',mp3]
         if proxy: cmd[1:1]=['--proxy',proxy]
-        for _ in range(4):
+        for k in range(10):  # the TTS service fails at random; retry with a growing pause
+            if k: time.sleep(2*k)
             subprocess.run(cmd,env=env,stdin=subprocess.DEVNULL,capture_output=True)
             if os.path.exists(mp3) and os.path.getsize(mp3)>1000: break
         else: sys.exit('TTS failed: '+text)
