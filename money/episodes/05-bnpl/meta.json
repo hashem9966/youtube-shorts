@@ -1,0 +1,55 @@
+{
+ "title": "How Klarna Makes Money at 0% Interest",
+ "thumbnail_text": "WHO REALLY PAYS?",
+ "description": "How do Klarna, Afterpay and Affirm make money if you pay 0% interest? Buy now, pay later companies earn mainly from a fee the store pays on every sale, plus interest on longer plans, shopping app ads and a small amount of late fees.\n\nIn this video: how fast BNPL grew (CFPB data), how pay in 4 works, the merchant discount fee, why stores agree to pay it, shopping apps and ads, when BNPL is not 0%, why late fees are smaller than you think, where BNPL companies get their cash, and the risk of stacking loans.\n\nChapters\n0:00 Who pays for 0%?\n0:29 From nowhere to everywhere\n1:06 An old idea, upgraded\n1:41 How pay in four works\n2:10 The store pays\n2:48 Why stores agree\n3:26 Shopping apps and ads\n3:58 When it is not zero percent\n4:37 Late fees: smaller than you think\n5:08 Where the money comes from\n5:43 The catch for shoppers\n6:16 The full picture\n\nSources\n- CFPB, Buy Now, Pay Later: Market trends and consumer impacts (Sept 2022), summarized by Federal Reserve Bank of Atlanta: https://files.consumerfinance.gov/f/documents/cfpb_buy-now-pay-later-market-trends-consumer-impacts_report_2022-09.pdf\n- CFPB, Consumer Use of Buy Now, Pay Later and Other Unsecured Debt (Jan 2025): https://files.consumerfinance.gov/f/documents/cfpb_BNPL_Report_2025_01.pdf\n- CFPB BNPL market report (Dec 2025): https://files.consumerfinance.gov/f/documents/cfpb_bnpl-market-report_2025-12.pdf\n- Klarna F-1 filing coverage (Reuters, March 2025) and IPO coverage: https://www.americanbanker.com/payments/news/klarna-releases-its-ipo-filing\n- Affirm fiscal Q4 2025 results: https://www.nasdaq.com/articles/affirm-reports-record-q4-growth\n\nThis video is for education only and is not financial advice. Narration uses a synthetic voice.\n\n#buynowpaylater #klarna #money",
+ "tags": [
+  "how klarna makes money",
+  "buy now pay later",
+  "how does buy now pay later make money",
+  "bnpl explained",
+  "klarna",
+  "afterpay",
+  "affirm",
+  "pay in 4",
+  "merchant fees",
+  "0% interest",
+  "late fees",
+  "money explained",
+  "business explained",
+  "economics explained"
+ ],
+ "duration_s": 417.66,
+ "title_candidates_scored": {
+  "How Klarna Makes Money at 0% Interest": 100,
+  "Why Stores Pay for Your 0% Interest": 100,
+  "Buy Now, Pay Later: Who Pays for Your 0%?": 98,
+  "How Buy Now, Pay Later Makes Money": 90
+ },
+ "sources": [
+  {
+   "claim": "2021: about 180 million BNPL loans worth $24.2B by five major firms, average about $135; 16.8M loans in 2019; merchant discount fee averaged 3.39% (2019), 2.91% (2020), 2.49% (2021)",
+   "source": "CFPB, Buy Now, Pay Later: Market trends and consumer impacts (Sept 2022), summarized by Federal Reserve Bank of Atlanta",
+   "url": "https://files.consumerfinance.gov/f/documents/cfpb_buy-now-pay-later-market-trends-consumer-impacts_report_2022-09.pdf"
+  },
+  {
+   "claim": "In 2022, about 63% of BNPL borrowers had multiple simultaneous loans; 33% across multiple firms",
+   "source": "CFPB, Consumer Use of Buy Now, Pay Later and Other Unsecured Debt (Jan 2025)",
+   "url": "https://files.consumerfinance.gov/f/documents/cfpb_BNPL_Report_2025_01.pdf"
+  },
+  {
+   "claim": "In 2023, 4.1% of BNPL loans were assessed a late fee; late fee revenue was 0.18% of total originations",
+   "source": "CFPB BNPL market report (Dec 2025)",
+   "url": "https://files.consumerfinance.gov/f/documents/cfpb_bnpl-market-report_2025-12.pdf"
+  },
+  {
+   "claim": "Klarna 2024 revenue about $2.81B; listed on NYSE in September 2025",
+   "source": "Klarna F-1 filing coverage (Reuters, March 2025) and IPO coverage",
+   "url": "https://www.americanbanker.com/payments/news/klarna-releases-its-ipo-filing"
+  },
+  {
+   "claim": "Affirm: merchant-funded 0% APR loans about 29% of GMV in fiscal Q4 2025",
+   "source": "Affirm fiscal Q4 2025 results",
+   "url": "https://www.nasdaq.com/articles/affirm-reports-record-q4-growth"
+  }
+ ]
+}
