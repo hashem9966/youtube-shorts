@@ -73,6 +73,10 @@
 | 2026-12-11 | المنطاد (إنجليزي) | Air at 100 Degrees Lifts This Balloon. How? | episodes/2026-12-11-hot-air-balloon/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-4448800628379401223 | مجدول 11/12 15:30 |
 | 2026-12-11 | المغناطيس (عربي) | كيف يجذب المغناطيس المسمار؟ السر داخل الحديد | episodes/2026-12-11-magnet/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-4468643143723562206 | مجدول 11/12 18:00 |
 | 2026-12-11 | المغناطيس (إنجليزي) | How Magnets Pull Iron: Domains Explained | episodes/2026-12-11-magnet/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=7015521518315522577 | مجدول 11/12 21:00 |
+| 2026-12-12 | صوت الحمام (عربي) | لماذا يبدو صوتك أجمل في الحمام؟ 3 أسرار | episodes/2026-12-12-shower-voice/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-5632606568507683132 | مجدول 12/12 13:00 |
+| 2026-12-12 | صوت الحمام (إنجليزي) | Why You Sound Better in the Shower: 3 Secrets | episodes/2026-12-12-shower-voice/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=7338759490956509766 | مجدول 12/12 15:30 |
+| 2026-12-12 | اللؤلؤة (عربي) | كيف تتكوّن اللؤلؤة؟ آلاف الطبقات من جرح صغير | episodes/2026-12-12-pearl/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-7660864051348617349 | مجدول 12/12 18:00 |
+| 2026-12-12 | اللؤلؤة (إنجليزي) | How Oysters Make Pearls, Layer by Layer | episodes/2026-12-12-pearl/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-5143379729002312713 | مجدول 12/12 21:00 |
 
 ## أرقام القناة اليومية
 | التاريخ | المشتركين | مشاهدات ٢٤ ساعة | مشاهدات ٧ أيام | أفضل فيديو | ملاحظة |
@@ -99,6 +103,7 @@
 | 2026-12-08 | 27 (+3) | غير متاح في Metricool | غير متاح | — | منشورات اليوم الأربعة (القلب والصوت المسجّل) مجدولة وحالتها PENDING. |
 | 2026-12-09 | 27 (+0) | غير متاح في Metricool | غير متاح | — | منشورات اليوم الأربعة (النفط والحرباء) مجدولة PENDING بالصوت الجديد. |
 | 2026-12-10 | 30 (+3) | غير متاح في Metricool | غير متاح | — | أول يوم بالصوت الجديد (النفط والحرباء نُشرا 9/12). منشورات 10/12 (السفينة والقطط) PENDING. |
+| 2026-12-11 | 30 (+0) | غير متاح في Metricool | غير متاح | — | منشورات اليوم (المنطاد والمغناطيس) PENDING. مراجعة الجمعة مكتوبة أدناه. |
 
 ## مراجعة الجمعة 2026-12-04
 - **البيانات:** القناة عمرها 12 يومًا، وفيها حوالي 40 فيديو منشور (عربي وإنجليزي). المشتركون ارتفعوا من 7 (27/11) إلى 17. Metricool ما زال لا يعطي مشاهدات ولا مدة مشاهدة لأي فيديو (YTVP فارغة)، فلا يمكن ترتيب المواضيع أو الخطافات بالأرقام.
