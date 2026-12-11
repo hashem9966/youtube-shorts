@@ -1,0 +1,69 @@
+{
+ "ar": {
+  "title": "لماذا يبدو صوتك أجمل في الحمام؟ 3 أسرار",
+  "cover_text": "استوديو مجاني!",
+  "description": "لماذا يكون صوتك أحلى في الحمام؟ ولماذا نغني أفضل تحت الدش؟ أولًا: البلاط الأملس لا يمتص الصوت بل يعكسه، فيرتد صوتك من كل الجهات. ثانيًا: الموجات المرتدة تتداخل مع صوتك فتغطي النشاز ويصبح أنعم.\nثالثًا: الغرفة صغيرة، فتتضخم بعض النغمات الغليظة ويصير صوتك أفخم. أما غرفة الجلوس ففيها سجاد وكنب يمتصان الصوت.\n\n#علوم #فيزياء #shorts",
+  "tags": [
+   "لماذا الصوت أحلى في الحمام",
+   "الغناء في الحمام",
+   "صدى الصوت",
+   "انعكاس الصوت",
+   "الصوتيات",
+   "موجات الصوت",
+   "البلاط",
+   "فيزياء",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "تغني في الحمام؟ وش آخر أغنية غنيتها؟ 🎤👇"
+ },
+ "en": {
+  "title": "Why You Sound Better in the Shower: 3 Secrets",
+  "cover_text": "Free studio!",
+  "description": "Why do we sound better singing in the shower? One: smooth tiles don't soak up sound, they bounce it, so your voice reflects from every side. Two: those echoes blend with your voice, hiding wrong notes and smoothing it out.\nThree: the room is small, so some deep notes get louder and your voice sounds richer. A living room's carpets and sofas soak sound up instead.\n\n#science #physics #shorts",
+  "tags": [
+   "why do i sound better in the shower",
+   "shower singing",
+   "acoustics",
+   "echo",
+   "reverb",
+   "sound waves",
+   "bathroom acoustics",
+   "physics",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "What's your go-to shower song? 🎤👇"
+ },
+ "hooks": [
+  {
+   "ar": "ليش صوتك في الحمام يطلع أحلى بكثير؟ فيه ثلاث أسرار!",
+   "en": "Why does your voice sound better in the shower? 3 secrets.",
+   "score": 51,
+   "used": true
+  },
+  {
+   "en": "Your shower makes you sound like a pro singer. Here are 3 reasons.",
+   "score": 47
+  }
+ ],
+ "test": "strong pattern + number in hook (weekly change from the 2026-12-11 review); content-plan row 2026-12-12 A",
+ "facts": [
+  {
+   "claim": "Hard, smooth tiles reflect most sound instead of absorbing it",
+   "source": "Acoustical Society of America / standard acoustics (absorption coefficients of tile vs carpet)"
+  },
+  {
+   "claim": "Reflections arriving just after the direct sound (reverberation) blend with it, sustaining notes and masking small pitch errors",
+   "source": "Scientific American, Why do we sing better in the shower"
+  },
+  {
+   "claim": "Small rooms have resonances that boost certain low frequencies, making the voice sound fuller",
+   "source": "Scientific American; room-mode acoustics"
+  },
+  {
+   "claim": "Carpets, sofas and curtains absorb sound",
+   "source": "Standard acoustics absorption tables"
+  }
+ ]
+}

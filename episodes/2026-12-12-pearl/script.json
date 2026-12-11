@@ -1,0 +1,283 @@
+{
+ "title": "",
+ "voice": "elevenlabs",
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "seed": 7,
+ "rate": "+0%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "يقولون اللؤلؤة كانت حبة رمل",
+   "tts": "يقولون اللؤلؤة كانت حبّة رمل،",
+   "at": [
+    0.2,
+    1.5
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "بس هذي خرافة!",
+   "tts": "بس هذي خرافة!",
+   "at": [
+    1.5,
+    2.9
+   ]
+  },
+  {
+   "caption": "طيب من وين تجي؟",
+   "tts": "طيب، من وين تجي؟",
+   "at": [
+    2.9,
+    4.2
+   ]
+  },
+  {
+   "caption": "داخل المحارة طبقة اسمها الوشاح",
+   "tts": "داخل المحارة، طبقة اسمها الوِشاح،",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "هي اللي تبني الصدفة",
+   "tts": "هي اللي تبني الصدفة،",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "بمادة لامعة اسمها عرق اللؤلؤ",
+   "tts": "بمادة لامعة، اسمها عِرق اللؤلؤ.",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "لما يدخل طفيلي صغير",
+   "tts": "لمّا يِدْخُل طُفَيْلي صغير،",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "أو تنجرح المحارة",
+   "tts": "أو تنجرح المحارة،",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "تنتقل خلايا الوشاح لمكان غلط",
+   "tts": "تنتقل خلايا الوِشاح لمكان غلط.",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "فتبني حول الدخيل كيس",
+   "tts": "فتبني حول الدخيل كيس،",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "وتلفه بطبقة لامعة",
+   "tts": "وتلفّه بطبقة لامعة،",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "وبعدها طبقة وطبقة!",
+   "tts": "وبعدها طبقة، وطبقة!",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "طبقات رقيقة بالآلاف",
+   "tts": "طبقات رقيقة، بالآلاف،",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "على مدى سنين",
+   "tts": "على مدى سنين.",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "اللؤلؤة مو رمل هي جرح يلمع!",
+   "tts": "يعني اللؤلؤة، مو رمل. هي جرح، يلمع!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "waves": [
+   [
+    0.2,
+    0.5
+   ]
+  ],
+  "pop": [
+   [
+    1.6,
+    0.7
+   ],
+   [
+    28.6,
+    0.5
+   ]
+  ],
+  "shell_open": [
+   [
+    4.5,
+    0.8
+   ]
+  ],
+  "underwater": [
+   [
+    5.0,
+    0.4
+   ]
+  ],
+  "bubbles": [
+   [
+    6.5,
+    0.5
+   ]
+  ],
+  "magic_shimmer": [
+   [
+    8.5,
+    0.6
+   ],
+   [
+    17.1,
+    0.6
+   ],
+   [
+    20.9,
+    0.6
+   ]
+  ],
+  "stretch": [
+   [
+    10.8,
+    0.5
+   ]
+  ],
+  "impact": [
+   [
+    12.7,
+    0.4
+   ]
+  ],
+  "slide": [
+   [
+    14.7,
+    0.4
+   ]
+  ],
+  "tick": [
+   [
+    23.3,
+    0.4
+   ]
+  ],
+  "swell_reveal": [
+   [
+    27.0,
+    0.6
+   ]
+  ],
+  "ding": [
+   [
+    28.0,
+    0.4
+   ]
+  ]
+ },
+ "en": {
+  "title": "",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "They say a pearl starts as sand,"
+   },
+   {
+    "caption": "but that's a myth!"
+   },
+   {
+    "caption": "So where does it come from?"
+   },
+   {
+    "caption": "Inside the oyster is the mantle,"
+   },
+   {
+    "caption": "the part that builds the shell"
+   },
+   {
+    "caption": "with shiny stuff called nacre."
+   },
+   {
+    "caption": "When a tiny parasite gets in,"
+   },
+   {
+    "caption": "or the oyster gets hurt,"
+   },
+   {
+    "caption": "mantle cells land in the wrong spot."
+   },
+   {
+    "caption": "They build a sac around the intruder,"
+   },
+   {
+    "caption": "and wrap it in a shiny layer,"
+   },
+   {
+    "caption": "then layer after layer!"
+   },
+   {
+    "caption": "Thousands of thin layers"
+   },
+   {
+    "caption": "built up over years."
+   },
+   {
+    "caption": "A pearl: not sand, a shiny wound!"
+   }
+  ]
+ }
+}

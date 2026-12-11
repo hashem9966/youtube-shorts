@@ -1,0 +1,279 @@
+{
+ "title": "",
+ "voice": "elevenlabs",
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "seed": 7,
+ "rate": "+0%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "ليش صوتك في الحمام",
+   "tts": "ليش صوتك في الحمّام،",
+   "at": [
+    0.2,
+    1.5
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "يطلع أحلى بكثير؟",
+   "tts": "يطلع أحلى بكثير؟",
+   "at": [
+    1.5,
+    2.9
+   ]
+  },
+  {
+   "caption": "فيه ثلاث أسرار!",
+   "tts": "فيه ثلاث أسرار!",
+   "at": [
+    2.9,
+    4.2
+   ]
+  },
+  {
+   "caption": "أول سر البلاط الأملس",
+   "tts": "أوّل سر، البلاط الأملس،",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "ما يمتص الصوت يرجّعه",
+   "tts": "ما يمتص الصوت، يرجّعه،",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "فيرتد صوتك من كل الجهات",
+   "tts": "فيرتد صوتك من كل الجهات.",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "ثاني سر الصدى",
+   "tts": "ثاني سر، الصدى.",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "الموجات المرتدة تتداخل مع صوتك",
+   "tts": "الموجات المرتدّة، تتداخل مع صوتك،",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "فتغطي النشاز ويصير أنعم",
+   "tts": "فتغطي النشاز، ويصير أنعم.",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "ثالث سر الغرفة صغيرة",
+   "tts": "ثالث سر، الغرفة صغيرة،",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فبعض النغمات الغليظة تتضخم",
+   "tts": "فبعض النغمات الغليظة تتضخّم،",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "وصوتك يصير أفخم!",
+   "tts": "وصوتك يصير أفخم!",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "أما الغرفة اللي فيها سجاد",
+   "tts": "أمّا الغرفة اللي فيها سجّاد وكنب،",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "تمتص الصوت فيطلع عادي",
+   "tts": "تمتص الصوت، فيطلع عادي.",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "عشان كذا صوتك في الحمام أحلى!",
+   "tts": "عشان كذا، صوتك في الحمّام أحلى!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "shower": [
+   [
+    0.2,
+    0.6
+   ],
+   [
+    27.0,
+    0.5
+   ]
+  ],
+  "pop": [
+   [
+    2.95,
+    0.6
+   ],
+   [
+    28.6,
+    0.5
+   ]
+  ],
+  "glass_clink": [
+   [
+    4.6,
+    0.7
+   ]
+  ],
+  "slide": [
+   [
+    6.5,
+    0.4
+   ]
+  ],
+  "water_drop": [
+   [
+    8.5,
+    0.6
+   ]
+  ],
+  "swell_reveal": [
+   [
+    10.8,
+    0.5
+   ]
+  ],
+  "magic_shimmer": [
+   [
+    12.7,
+    0.6
+   ]
+  ],
+  "ding": [
+   [
+    14.7,
+    0.5
+   ]
+  ],
+  "rumble": [
+   [
+    17.1,
+    0.4
+   ]
+  ],
+  "impact": [
+   [
+    20.9,
+    0.5
+   ]
+  ],
+  "paper": [
+   [
+    23.3,
+    0.5
+   ]
+  ],
+  "click": [
+   [
+    25.1,
+    0.5
+   ]
+  ]
+ },
+ "en": {
+  "title": "",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "Why does your voice in the shower"
+   },
+   {
+    "caption": "sound so much better?"
+   },
+   {
+    "caption": "There are 3 secrets!"
+   },
+   {
+    "caption": "Secret one: smooth tiles"
+   },
+   {
+    "caption": "don't soak up sound, they bounce it,"
+   },
+   {
+    "caption": "so your voice bounces everywhere."
+   },
+   {
+    "caption": "Secret two: the echo."
+   },
+   {
+    "caption": "Bounced waves blend with your voice,"
+   },
+   {
+    "caption": "hiding wrong notes, making it smoother."
+   },
+   {
+    "caption": "Secret three: the room is small,"
+   },
+   {
+    "caption": "so some deep notes get louder,"
+   },
+   {
+    "caption": "and your voice sounds richer!"
+   },
+   {
+    "caption": "But a room with carpets and sofas"
+   },
+   {
+    "caption": "soaks up sound, so you sound plain."
+   },
+   {
+    "caption": "That's why you sound better showering!"
+   }
+  ]
+ }
+}

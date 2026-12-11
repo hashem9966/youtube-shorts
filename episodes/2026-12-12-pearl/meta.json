@@ -1,0 +1,69 @@
+{
+ "ar": {
+  "title": "كيف تتكوّن اللؤلؤة؟ آلاف الطبقات من جرح صغير",
+  "cover_text": "مو رمل!",
+  "description": "كيف تتكون اللؤلؤة؟ يقولون إنها تبدأ بحبة رمل، لكن هذه خرافة. داخل المحارة طبقة اسمها الوشاح تبني الصدفة بمادة لامعة اسمها عرق اللؤلؤ.\nعندما يدخل طفيلي صغير أو تُجرح المحارة، تنتقل خلايا الوشاح إلى مكان غير مكانها، فتبني كيسًا حول الدخيل وتغطيه بطبقة لامعة بعد طبقة، آلاف الطبقات على مدى سنين.\n\n#علوم #طبيعة #shorts",
+  "tags": [
+   "كيف تتكون اللؤلؤة",
+   "اللؤلؤ",
+   "المحار",
+   "عرق اللؤلؤ",
+   "خرافة حبة الرمل",
+   "الصدف",
+   "عالم البحار",
+   "أحياء",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "كنت تصدق قصة حبة الرمل؟ 🦪👇"
+ },
+ "en": {
+  "title": "How Oysters Make Pearls, Layer by Layer",
+  "cover_text": "Not sand!",
+  "description": "How do pearls form? The grain-of-sand story is a myth. Inside an oyster, the mantle builds the shell with a shiny material called nacre.\nWhen a tiny parasite gets in or the oyster is injured, mantle cells end up in the wrong place. They form a sac around the intruder and coat it in nacre, layer after layer, thousands of thin layers over years.\n\n#science #nature #shorts",
+  "tags": [
+   "how are pearls formed",
+   "how do oysters make pearls",
+   "pearl",
+   "nacre",
+   "grain of sand myth",
+   "oyster",
+   "mother of pearl",
+   "biology",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "Did you believe the grain of sand story? 🦪👇"
+ },
+ "hooks": [
+  {
+   "ar": "يقولون اللؤلؤة كانت حبة رمل، بس هذي خرافة!",
+   "en": "Your pearl is not sand. It's thousands of shiny layers. How?",
+   "score": 45,
+   "used": true
+  },
+  {
+   "en": "They say a pearl starts as a grain of sand. That's a myth!",
+   "score": 34
+  }
+ ],
+ "test": "new test: myth-busting hook format + nature/biology (content-plan row 2026-12-12 B)",
+ "facts": [
+  {
+   "claim": "The grain-of-sand origin of pearls is a myth; natural pearls usually start from a parasite or injury",
+   "source": "Wikipedia, Pearl; Britannica, How Do Oysters Make Pearls?; Ripley's"
+  },
+  {
+   "claim": "An injury moves shell-forming mantle cells to an abnormal place, forming a pearl sac",
+   "source": "Wikipedia, Pearl"
+  },
+  {
+   "claim": "Nacre is aragonite (calcium carbonate) held by conchiolin, laid down in thin layers",
+   "source": "LibreTexts Gemology, Pearl; Wikipedia"
+  },
+  {
+   "claim": "A mollusc can lay about 3-4 nacre layers a day; natural pearls take years (thousands of layers)",
+   "source": "Wikipedia, Pearl"
+  }
+ ]
+}
