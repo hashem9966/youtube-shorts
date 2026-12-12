@@ -1,0 +1,281 @@
+{
+ "title": "",
+ "voice": "elevenlabs",
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "seed": 7,
+ "rate": "+0%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "حط كوب على أذنك",
+   "tts": "حطّ كوب على أذنك،",
+   "at": [
+    0.2,
+    1.5
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "بتسمع صوت بحر!",
+   "tts": "بتسمع صوت بحر!",
+   "at": [
+    1.5,
+    2.9
+   ]
+  },
+  {
+   "caption": "طيب من وين يجي؟",
+   "tts": "طيب، من وين يجي؟",
+   "at": [
+    2.9,
+    4.2
+   ]
+  },
+  {
+   "caption": "يقولون من الصدفة نفسها",
+   "tts": "يقولون من الصدفة نفسها،",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "أو صوت دمك في أذنك",
+   "tts": "أو صوت دمّك في أذنك.",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "وكلها غلط!",
+   "tts": "وكلّها، غلط!",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "الصوت جاي من الغرفة حولك",
+   "tts": "الصوت جاي من الغرفة حولك،",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "هوا ومكيف وسيارات بعيدة",
+   "tts": "هوا، ومكيّف، وسيارات بعيدة،",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "أصوات خفيفة ما تنتبه لها",
+   "tts": "أصوات خفيفة، ما تنتبه لها.",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "لما تدخل الصدفة",
+   "tts": "لمّا تدخل الصدفة،",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "ترتد داخلها وتتردد",
+   "tts": "ترتدّ داخلها، وتتردّد،",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "وبعض النغمات تتضخم!",
+   "tts": "وبعض النغمات تتضخّم!",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "وكل صدفة شكلها مختلف",
+   "tts": "وكل صدفة، شكلها مختلف،",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فكل وحدة لها بحرها الخاص",
+   "tts": "فكل وحدة، لها بحرها الخاص.",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "البحر في الصدفة صوت غرفتك!",
+   "tts": "يعني البحر في الصدفة، صوت غرفتك!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "room_hum": [
+   [
+    0.2,
+    0.4
+   ],
+   [
+    17.0,
+    0.5
+   ]
+  ],
+  "shell_ocean": [
+   [
+    1.4,
+    0.8
+   ],
+   [
+    20.8,
+    0.8
+   ],
+   [
+    27.0,
+    0.7
+   ]
+  ],
+  "pop": [
+   [
+    2.95,
+    0.6
+   ],
+   [
+    28.6,
+    0.5
+   ]
+  ],
+  "water_drop": [
+   [
+    4.6,
+    0.4
+   ]
+  ],
+  "heartbeat": [
+   [
+    6.5,
+    0.6
+   ]
+  ],
+  "impact": [
+   [
+    8.5,
+    0.5
+   ]
+  ],
+  "car_pass": [
+   [
+    12.7,
+    0.4
+   ]
+  ],
+  "electric_hum": [
+   [
+    13.4,
+    0.3
+   ]
+  ],
+  "magic_shimmer": [
+   [
+    14.7,
+    0.4
+   ]
+  ],
+  "glass_clink": [
+   [
+    23.3,
+    0.5
+   ]
+  ],
+  "ding": [
+   [
+    25.1,
+    0.5
+   ]
+  ]
+ },
+ "en": {
+  "title": "",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "Put a cup to your ear,"
+   },
+   {
+    "caption": "and you'll hear the ocean!"
+   },
+   {
+    "caption": "So where does it come from?"
+   },
+   {
+    "caption": "Some say it's the shell itself,"
+   },
+   {
+    "caption": "or blood rushing in your ear."
+   },
+   {
+    "caption": "Both are wrong!"
+   },
+   {
+    "caption": "The sound comes from the room:"
+   },
+   {
+    "caption": "air, AC, faraway cars,"
+   },
+   {
+    "caption": "faint sounds you never notice."
+   },
+   {
+    "caption": "When they enter the shell,"
+   },
+   {
+    "caption": "they bounce around inside,"
+   },
+   {
+    "caption": "and some tones get louder!"
+   },
+   {
+    "caption": "Every shell has its own shape,"
+   },
+   {
+    "caption": "so each one has its own sea."
+   },
+   {
+    "caption": "The sea in your shell? Your room!"
+   }
+  ]
+ }
+}

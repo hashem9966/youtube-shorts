@@ -1,0 +1,65 @@
+{
+ "ar": {
+  "title": "صوت الصدفة: خرافتان والتفسير العلمي الصحيح",
+  "cover_text": "مو بحر!",
+  "description": "ماذا نسمع في الصدفة؟ ليس صوت البحر، وليس صوت الدم في أذنك. جرّب كوبًا على أذنك وستسمع الصوت نفسه.\nالصوت هو ضجيج الغرفة الخفيف (هواء، مكيف، سيارات بعيدة)، يدخل الصدفة ويرتد داخلها فتتضخم بعض النغمات. ولأن لكل صدفة شكلًا مختلفًا، فلكل صدفة صوتها الخاص.\n\n#علوم #فيزياء #shorts",
+  "tags": [
+   "صوت الصدفة",
+   "لماذا نسمع البحر في الصدفة",
+   "صوت البحر في الصدفة",
+   "الرنين",
+   "انعكاس الصوت",
+   "الصدف",
+   "خرافات علمية",
+   "فيزياء",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "جرّبت تحط كوب على أذنك؟ سمعت البحر؟ 🐚👇"
+ },
+ "en": {
+  "title": "Why a Seashell Sounds Like the Ocean: 2 Myths",
+  "cover_text": "Not the sea!",
+  "description": "What do you hear in a seashell? Not the ocean, and not your blood rushing. Hold a cup to your ear and you'll hear the same sound.\nIt's the faint noise of the room around you (air, AC, distant traffic) bouncing around inside the shell, which boosts some tones. Every shell has a different shape, so each one has its own 'sea'.\n\n#science #physics #shorts",
+  "tags": [
+   "why can you hear the ocean in a seashell",
+   "seashell sound",
+   "seashell ocean myth",
+   "resonance",
+   "acoustics",
+   "sound waves",
+   "science myths",
+   "physics",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "Try a cup on your ear right now. Hear the 'ocean'? 🐚👇"
+ },
+ "hooks": [
+  {
+   "ar": "حط كوب على أذنك، بتسمع صوت بحر! طيب من وين يجي؟",
+   "en": "Put a cup to your ear and you'll hear the ocean too. Why?",
+   "score": 47,
+   "used": true
+  },
+  {
+   "en": "The sea in your seashell is just your room. How?",
+   "score": 46
+  }
+ ],
+ "test": "myth-busting format again (2 myths) on an everyday object; content-plan row 2026-12-13 A",
+ "facts": [
+  {
+   "claim": "The 'ocean' in a seashell is ambient noise resonating in the shell's cavity, not the sea",
+   "source": "Library of Congress, Everyday Mysteries: Why do you hear the ocean in a seashell?"
+  },
+  {
+   "claim": "It is not your own blood flow (the sound does not get louder after exercise)",
+   "source": "Library of Congress, Everyday Mysteries"
+  },
+  {
+   "claim": "A cup or cupped hand produces a similar sound; shell shape changes which frequencies resonate",
+   "source": "Library of Congress, Everyday Mysteries"
+  }
+ ]
+}

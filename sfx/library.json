@@ -214,5 +214,17 @@
 "shell_open": [
 "clam shell creaking open underwater",
 1.2
+],
+"room_hum": [
+"quiet room ambience, distant traffic hum",
+3.0
+],
+"shell_ocean": [
+"seashell held to ear, soft whooshing ocean-like resonance",
+3.0
+],
+"space_drone": [
+"deep cosmic space ambience drone",
+3.0
 ]
 }

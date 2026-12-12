@@ -1,0 +1,59 @@
+1
+00:00:00,150 --> 00:00:01,376
+The Sun you see right now
+
+2
+00:00:01,376 --> 00:00:02,710
+is the Sun from 8 minutes ago!
+
+3
+00:00:02,710 --> 00:00:03,152
+How?
+
+4
+00:00:03,352 --> 00:00:04,443
+Light is super fast:
+
+5
+00:00:04,443 --> 00:00:06,976
+about 300,000 km every second.
+
+6
+00:00:06,976 --> 00:00:08,467
+But the Sun is really far,
+
+7
+00:00:08,667 --> 00:00:10,838
+about 150 million km away!
+
+8
+00:00:10,838 --> 00:00:12,261
+So light takes about 8 minutes
+
+9
+00:00:12,261 --> 00:00:13,311
+to reach your eyes.
+
+10
+00:00:13,511 --> 00:00:14,628
+So if the Sun vanished,
+
+11
+00:00:14,628 --> 00:00:16,016
+you'd still see it for 8 minutes!
+
+12
+00:00:16,016 --> 00:00:17,248
+Then everything goes dark.
+
+13
+00:00:17,448 --> 00:00:18,671
+And stars are much farther:
+
+14
+00:00:18,671 --> 00:00:20,532
+the nearest one's light takes 4 years!
+
+15
+00:00:20,732 --> 00:00:22,719
+The Sun you see? It's the past!

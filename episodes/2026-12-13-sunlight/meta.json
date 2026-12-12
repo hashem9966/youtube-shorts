@@ -1,0 +1,65 @@
+{
+ "ar": {
+  "title": "الشمس التي تراها الآن عمرها 8 دقائق!",
+  "cover_text": "ضوء قديم!",
+  "description": "لماذا تصل أشعة الشمس متأخرة؟ الضوء سريع جدًا، حوالي 300 ألف كيلومتر في الثانية، لكن الشمس بعيدة حوالي 150 مليون كيلومتر، فيأخذ ضوؤها حوالي 8 دقائق ليصل إلى عينيك.\nيعني لو اختفت الشمس فجأة لظللنا نراها 8 دقائق. وأقرب نجمة يحتاج ضوؤها حوالي 4 سنوات ليصل إلينا.\n\n#علوم #فضاء #shorts",
+  "tags": [
+   "سرعة الضوء",
+   "كم يستغرق ضوء الشمس للوصول للأرض",
+   "الشمس",
+   "8 دقائق",
+   "المسافة بين الأرض والشمس",
+   "أقرب نجمة",
+   "الفضاء",
+   "فلك",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "لو اختفت الشمس، وش أول شي بتسويه في الثمان دقايق؟ ☀️👇"
+ },
+ "en": {
+  "title": "You See the Sun as It Was 8 Minutes Ago",
+  "cover_text": "Old light!",
+  "description": "How long does sunlight take to reach Earth? Light is incredibly fast, about 300,000 km every second, but the Sun is about 150 million km away, so its light takes about 8 minutes to reach your eyes.\nIf the Sun vanished, you'd still see it for 8 minutes. And light from the nearest star takes about 4 years to get here.\n\n#science #space #shorts",
+  "tags": [
+   "how long does sunlight take to reach earth",
+   "speed of light",
+   "8 minutes",
+   "sun",
+   "distance to the sun",
+   "nearest star",
+   "space facts",
+   "astronomy",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "If the Sun vanished, what would you do with your 8 minutes? ☀️👇"
+ },
+ "hooks": [
+  {
+   "ar": "الشمس اللي تشوفها الحين هي الشمس قبل ثمان دقايق! طيب كيف؟",
+   "en": "You see the Sun as it was 8 minutes ago. How?",
+   "score": 55,
+   "used": true
+  },
+  {
+   "en": "If the Sun vanished, you'd see it for 8 more minutes. Why?",
+   "score": 55
+  }
+ ],
+ "test": "space + shocking-number hook (content-plan row 2026-12-13 B)",
+ "facts": [
+  {
+   "claim": "Light travels about 300,000 km per second",
+   "source": "NASA"
+  },
+  {
+   "claim": "The Sun is about 150 million km from Earth; sunlight takes about 8 minutes 20 seconds",
+   "source": "NASA Space Place / NASA Science"
+  },
+  {
+   "claim": "Light from the nearest star (Proxima Centauri) takes about 4.2 years",
+   "source": "NASA"
+  }
+ ]
+}

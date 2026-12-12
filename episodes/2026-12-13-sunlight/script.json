@@ -1,0 +1,279 @@
+{
+ "title": "",
+ "voice": "elevenlabs",
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "seed": 7,
+ "rate": "+0%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "الشمس اللي تشوفها الحين",
+   "tts": "الشمس اللي تشوفها الحين،",
+   "at": [
+    0.2,
+    1.5
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "هي الشمس قبل ثمان دقايق!",
+   "tts": "هي الشمس قبل ثمان دقايق!",
+   "at": [
+    1.5,
+    2.9
+   ]
+  },
+  {
+   "caption": "طيب كيف؟",
+   "tts": "طيب، كيف؟",
+   "at": [
+    2.9,
+    4.2
+   ]
+  },
+  {
+   "caption": "الضوء سريع مرة",
+   "tts": "الضوء سريع مرّة،",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "حوالي ثلاثمية ألف كيلو بالثانية",
+   "tts": "حوالي ثلاثمية ألف كيلو، بالثانية!",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "بس الشمس بعيدة مرة",
+   "tts": "بس الشمس بعيدة مرّة،",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "حوالي مية وخمسين مليون كيلو!",
+   "tts": "حوالي مية وخمسين مليون كيلو!",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فالضوء ياخذ حوالي ثمان دقايق",
+   "tts": "فالضوء ياخذ حوالي ثمان دقايق،",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "لين يوصل لعيونك",
+   "tts": "لين يوصل لعيونك.",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "يعني لو اختفت الشمس فجأة",
+   "tts": "يعني لو اختفت الشمس فجأة،",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "بتظل تشوفها ثمان دقايق!",
+   "tts": "بتظل تشوفها ثمان دقايق!",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "بعدين يصير كل شي ظلام",
+   "tts": "بعدين، يصير كل شي ظلام.",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "والنجوم أبعد بكثير",
+   "tts": "والنجوم، أبعد بكثير،",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "أقرب نجمة ضوءها ياخذ أربع سنين!",
+   "tts": "أقرب نجمة، ضوءها ياخذ أربع سنين!",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "الشمس اللي تشوفها من الماضي!",
+   "tts": "يعني الشمس اللي تشوفها، من الماضي!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "space_drone": [
+   [
+    0.2,
+    0.5
+   ],
+   [
+    23.2,
+    0.6
+   ]
+  ],
+  "magic_shimmer": [
+   [
+    1.6,
+    0.6
+   ],
+   [
+    25.1,
+    0.6
+   ]
+  ],
+  "pop": [
+   [
+    2.95,
+    0.6
+   ],
+   [
+    28.6,
+    0.5
+   ]
+  ],
+  "whoosh_big": [
+   [
+    4.6,
+    0.7
+   ]
+  ],
+  "tick": [
+   [
+    6.5,
+    0.5
+   ],
+   [
+    14.6,
+    0.6
+   ]
+  ],
+  "slide": [
+   [
+    8.5,
+    0.4
+   ]
+  ],
+  "swell_reveal": [
+   [
+    10.8,
+    0.6
+   ],
+   [
+    27.0,
+    0.6
+   ]
+  ],
+  "ding": [
+   [
+    16.0,
+    0.5
+   ]
+  ],
+  "impact": [
+   [
+    17.1,
+    0.5
+   ]
+  ],
+  "rumble": [
+   [
+    20.9,
+    0.5
+   ]
+  ]
+ },
+ "en": {
+  "title": "",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "The Sun you see right now"
+   },
+   {
+    "caption": "is the Sun from 8 minutes ago!"
+   },
+   {
+    "caption": "How?"
+   },
+   {
+    "caption": "Light is super fast:"
+   },
+   {
+    "caption": "about 300,000 km every second."
+   },
+   {
+    "caption": "But the Sun is really far,"
+   },
+   {
+    "caption": "about 150 million km away!"
+   },
+   {
+    "caption": "So light takes about 8 minutes"
+   },
+   {
+    "caption": "to reach your eyes."
+   },
+   {
+    "caption": "So if the Sun vanished,"
+   },
+   {
+    "caption": "you'd still see it for 8 minutes!"
+   },
+   {
+    "caption": "Then everything goes dark."
+   },
+   {
+    "caption": "And stars are much farther:"
+   },
+   {
+    "caption": "the nearest one's light takes 4 years!"
+   },
+   {
+    "caption": "The Sun you see? It's the past!"
+   }
+  ]
+ }
+}
