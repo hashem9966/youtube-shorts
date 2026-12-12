@@ -77,6 +77,10 @@
 | 2026-12-12 | صوت الحمام (إنجليزي) | Why You Sound Better in the Shower: 3 Secrets | episodes/2026-12-12-shower-voice/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=7338759490956509766 | مجدول 12/12 15:30 |
 | 2026-12-12 | اللؤلؤة (عربي) | كيف تتكوّن اللؤلؤة؟ آلاف الطبقات من جرح صغير | episodes/2026-12-12-pearl/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-7660864051348617349 | مجدول 12/12 18:00 |
 | 2026-12-12 | اللؤلؤة (إنجليزي) | How Oysters Make Pearls, Layer by Layer | episodes/2026-12-12-pearl/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-5143379729002312713 | مجدول 12/12 21:00 |
+| 2026-12-13 | صوت الصدفة (عربي) | صوت الصدفة: خرافتان والتفسير العلمي الصحيح | episodes/2026-12-13-seashell/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-7924856706289612942 | مجدول 13/12 13:00 |
+| 2026-12-13 | صوت الصدفة (إنجليزي) | Why a Seashell Sounds Like the Ocean: 2 Myths | episodes/2026-12-13-seashell/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-8755577085807869701 | مجدول 13/12 15:30 |
+| 2026-12-13 | ضوء الشمس (عربي) | الشمس التي تراها الآن عمرها 8 دقائق! | episodes/2026-12-13-sunlight/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=630775887521924240 | مجدول 13/12 18:00 |
+| 2026-12-13 | ضوء الشمس (إنجليزي) | You See the Sun as It Was 8 Minutes Ago | episodes/2026-12-13-sunlight/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-8195861571296214668 | مجدول 13/12 21:00 |
 
 ## أرقام القناة اليومية
 | التاريخ | المشتركين | مشاهدات ٢٤ ساعة | مشاهدات ٧ أيام | أفضل فيديو | ملاحظة |
@@ -104,6 +108,7 @@
 | 2026-12-09 | 27 (+0) | غير متاح في Metricool | غير متاح | — | منشورات اليوم الأربعة (النفط والحرباء) مجدولة PENDING بالصوت الجديد. |
 | 2026-12-10 | 30 (+3) | غير متاح في Metricool | غير متاح | — | أول يوم بالصوت الجديد (النفط والحرباء نُشرا 9/12). منشورات 10/12 (السفينة والقطط) PENDING. |
 | 2026-12-11 | 30 (+0) | غير متاح في Metricool | غير متاح | — | منشورات اليوم (المنطاد والمغناطيس) PENDING. مراجعة الجمعة مكتوبة أدناه. |
+| 2026-12-12 | 32 (+2) | غير متاح في Metricool | غير متاح | — | منشورات اليوم (صوت الحمام واللؤلؤة) PENDING. |
 
 ## مراجعة الجمعة 2026-12-04
 - **البيانات:** القناة عمرها 12 يومًا، وفيها حوالي 40 فيديو منشور (عربي وإنجليزي). المشتركون ارتفعوا من 7 (27/11) إلى 17. Metricool ما زال لا يعطي مشاهدات ولا مدة مشاهدة لأي فيديو (YTVP فارغة)، فلا يمكن ترتيب المواضيع أو الخطافات بالأرقام.
