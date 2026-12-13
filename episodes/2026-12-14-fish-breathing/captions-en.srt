@@ -1,0 +1,59 @@
+1
+00:00:00,150 --> 00:00:01,540
+Your fish never splits water
+
+2
+00:00:01,540 --> 00:00:02,109
+to breathe!
+
+3
+00:00:02,109 --> 00:00:03,223
+So how does it breathe?
+
+4
+00:00:03,423 --> 00:00:04,918
+Water holds dissolved oxygen,
+
+5
+00:00:04,918 --> 00:00:06,148
+tiny bits you can't see,
+
+6
+00:00:06,148 --> 00:00:07,450
+like the gas in a soda.
+
+7
+00:00:07,650 --> 00:00:08,879
+The fish gulps water in,
+
+8
+00:00:08,879 --> 00:00:10,261
+and pushes it over its gills.
+
+9
+00:00:10,261 --> 00:00:11,740
+Gills are thin red combs,
+
+10
+00:00:11,940 --> 00:00:13,483
+packed with tiny blood vessels.
+
+11
+00:00:13,483 --> 00:00:14,929
+Oxygen slips into the blood,
+
+12
+00:00:14,929 --> 00:00:16,677
+and water flows out the sides.
+
+13
+00:00:16,877 --> 00:00:17,939
+Breathing with no lungs,
+
+14
+00:00:17,939 --> 00:00:19,719
+but out of water, it suffocates.
+
+15
+00:00:19,919 --> 00:00:22,105
+It breathes dissolved oxygen, not water!

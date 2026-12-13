@@ -1,0 +1,65 @@
+{
+ "ar": {
+  "title": "كيف يحفظ الترمس حرارة القهوة؟ 3 طرق مسكّرة",
+  "cover_text": "سر الفراغ!",
+  "description": "كيف يحافظ الترمس على حرارة القهوة لساعات؟ الحرارة تهرب بثلاث طرق: باللمس (التوصيل)، وبحركة الهواء (الحمل)، وبالإشعاع.\nالترمس له جداران بينهما فراغ، فلا يوجد هواء ينقل الحرارة باللمس أو الحركة، والجدران اللامعة تعكس الإشعاع وترجعه للداخل، والغطاء يمنع الهواء من الخروج.\n\n#علوم #فيزياء #shorts",
+  "tags": [
+   "كيف يعمل الترمس",
+   "الترمس",
+   "حفظ الحرارة",
+   "الفراغ",
+   "انتقال الحرارة",
+   "التوصيل والحمل والإشعاع",
+   "القهوة",
+   "فيزياء",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "قهوتك في الترمس تظل حارة كم ساعة؟ ☕👇"
+ },
+ "en": {
+  "title": "Why Thermoses Have 2 Walls",
+  "cover_text": "The vacuum trick!",
+  "description": "How does a thermos keep coffee hot for hours? Heat escapes in 3 ways: touch (conduction), moving air (convection) and heat rays (radiation).\nA thermos has two walls with a vacuum between them, so there's no air to carry heat by touch or flow, and its shiny walls bounce heat rays back inside. The lid keeps the air in.\n\n#science #physics #shorts",
+  "tags": [
+   "how does a thermos work",
+   "vacuum flask",
+   "thermos",
+   "heat transfer",
+   "conduction convection radiation",
+   "vacuum insulation",
+   "physics",
+   "science shorts",
+   "science facts",
+   "keep coffee hot"
+  ],
+  "first_comment": "How long does your thermos keep coffee hot? ☕👇"
+ },
+ "hooks": [
+  {
+   "ar": "الحرارة تهرب بثلاث طرق، والترمس يسكرها كلها! طيب كيف؟",
+   "en": "Heat escapes in 3 ways. Your thermos blocks all 3. How?",
+   "score": 58,
+   "used": true
+  },
+  {
+   "en": "A thermos keeps your coffee hot with empty space. How?",
+   "score": 44
+  }
+ ],
+ "test": "strong pattern + number in hook (weekly change); content-plan row 2026-12-14 A",
+ "facts": [
+  {
+   "claim": "Heat moves by conduction, convection and radiation",
+   "source": "Britannica, Heat transfer"
+  },
+  {
+   "claim": "A vacuum flask has two walls separated by a near-vacuum, which blocks conduction and convection",
+   "source": "Britannica, Dewar flask / vacuum bottle"
+  },
+  {
+   "claim": "Silvered or shiny walls reflect radiant heat; the stopper limits heat loss through the opening",
+   "source": "Britannica, Dewar flask"
+  }
+ ]
+}

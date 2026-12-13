@@ -226,5 +226,13 @@
 "space_drone": [
 "deep cosmic space ambience drone",
 3.0
+],
+"lid_twist": [
+"screwing a thermos lid closed, plastic twist click",
+1.0
+],
+"fish_flop": [
+"fish flopping on a wet surface",
+1.2
 ]
 }

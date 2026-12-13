@@ -1,0 +1,281 @@
+{
+ "title": "",
+ "voice": "elevenlabs",
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "seed": 7,
+ "rate": "+5%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "سمكتك ما تفكك الموية",
+   "tts": "سمكتك ما تفكّك المويّة،",
+   "at": [
+    0.2,
+    1.5
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "عشان تتنفس!",
+   "tts": "عشان تتنفّس!",
+   "at": [
+    1.5,
+    2.9
+   ]
+  },
+  {
+   "caption": "طيب كيف تتنفس؟",
+   "tts": "طيب، كيف تتنفّس؟",
+   "at": [
+    2.9,
+    4.2
+   ]
+  },
+  {
+   "caption": "في الموية أكسجين ذايب",
+   "tts": "في المويّة، أكسجين ذايِب،",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "ذرات صغيرة ما تشوفها",
+   "tts": "ذرّات صغيرة، ما تشوفها،",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "مثل الغاز في المشروب الغازي",
+   "tts": "مثل الغاز، في المشروب الغازي.",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "السمكة تاخذ موية من فمها",
+   "tts": "السمكة تاخذ مويّة من فمها،",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "وتمررها على الخياشيم",
+   "tts": "وتمرّرها على الخياشيم.",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "الخياشيم أمشاط حمراء رقيقة",
+   "tts": "الخياشيم، أمشاط حمراء رقيقة،",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "مليانة أوعية دم صغيرة",
+   "tts": "مليانة أوعية دم صغيرة.",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "الأكسجين يعبر للدم",
+   "tts": "الأكسجين، يعبر للدم،",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "والموية تطلع من الجنب",
+   "tts": "والمويّة، تطلع من الجنب.",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "وكذا تتنفس بدون رئة",
+   "tts": "وكذا تتنفّس، بدون رئة،",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "بس برا الموية تختنق",
+   "tts": "بس برّا المويّة، تختنق.",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "سمكتك تتنفس أكسجين ذايب مو موية!",
+   "tts": "يعني سمكتك، تتنفّس أكسجين ذايِب، مو مويّة!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "underwater": [
+   [
+    0.2,
+    0.4
+   ],
+   [
+    17.0,
+    0.4
+   ]
+  ],
+  "bubbles": [
+   [
+    1.6,
+    0.6
+   ],
+   [
+    6.5,
+    0.5
+   ],
+   [
+    18.9,
+    0.5
+   ]
+  ],
+  "pop": [
+   [
+    2.95,
+    0.6
+   ],
+   [
+    28.6,
+    0.5
+   ]
+  ],
+  "magic_shimmer": [
+   [
+    4.6,
+    0.5
+   ]
+  ],
+  "glass_clink": [
+   [
+    8.5,
+    0.4
+   ]
+  ],
+  "water_pour": [
+   [
+    10.8,
+    0.5
+   ]
+  ],
+  "slide": [
+   [
+    12.7,
+    0.4
+   ]
+  ],
+  "heartbeat": [
+   [
+    17.1,
+    0.5
+   ]
+  ],
+  "water_splash": [
+   [
+    20.9,
+    0.6
+   ]
+  ],
+  "fish_flop": [
+   [
+    25.1,
+    0.8
+   ]
+  ],
+  "swell_reveal": [
+   [
+    27.0,
+    0.5
+   ]
+  ]
+ },
+ "en": {
+  "title": "",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "Your fish never splits water"
+   },
+   {
+    "caption": "to breathe!"
+   },
+   {
+    "caption": "So how does it breathe?"
+   },
+   {
+    "caption": "Water holds dissolved oxygen,"
+   },
+   {
+    "caption": "tiny bits you can't see,"
+   },
+   {
+    "caption": "like the gas in a soda."
+   },
+   {
+    "caption": "The fish gulps water in,"
+   },
+   {
+    "caption": "and pushes it over its gills."
+   },
+   {
+    "caption": "Gills are thin red combs,"
+   },
+   {
+    "caption": "packed with tiny blood vessels."
+   },
+   {
+    "caption": "Oxygen slips into the blood,"
+   },
+   {
+    "caption": "and water flows out the sides."
+   },
+   {
+    "caption": "Breathing with no lungs,"
+   },
+   {
+    "caption": "but out of water, it suffocates."
+   },
+   {
+    "caption": "It breathes dissolved oxygen, not water!"
+   }
+  ]
+ }
+}

@@ -1,0 +1,281 @@
+{
+ "title": "",
+ "voice": "elevenlabs",
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "seed": 7,
+ "rate": "+0%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "الحرارة تهرب بثلاث طرق",
+   "tts": "الحرارة تهرب بثلاث طرق،",
+   "at": [
+    0.2,
+    1.5
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "والترمس يسكرها كلها!",
+   "tts": "والترمس، يسكّرها كلها!",
+   "at": [
+    1.5,
+    2.9
+   ]
+  },
+  {
+   "caption": "طيب كيف؟",
+   "tts": "طيب، كيف؟",
+   "at": [
+    2.9,
+    4.2
+   ]
+  },
+  {
+   "caption": "أول طريق اللمس",
+   "tts": "أوّل طريق، اللمس.",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "الحرارة تنتقل من شي لشي",
+   "tts": "الحرارة تنتقل من شي لشي،",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "مثل ملعقة تسخن بالشاي",
+   "tts": "مثل ملعقة، تِسْخَن بالشاي.",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "ثاني طريق الهوا",
+   "tts": "ثاني طريق، الهوا.",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "الهوا الحار يتحرك لفوق",
+   "tts": "الهوا الحار يتحرك لفوق،",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "وياخذ الحرارة معه",
+   "tts": "وياخذ الحرارة معه.",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "والحل جدارين بينهم فراغ!",
+   "tts": "والحل؟ جدارين، بينهم فراغ!",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "بدون هوا لا لمس ولا حركة",
+   "tts": "بدون هوا، لا لمس، ولا حركة،",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "فالحرارة ما تقدر تعبر!",
+   "tts": "فالحرارة، ما تقدر تعبر!",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "والطريق الثالث الإشعاع",
+   "tts": "والطريق الثالث، الإشعاع،",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "تصده الجدران اللامعة وترجعه",
+   "tts": "تصدّه الجدران اللامعة، وترجّعه.",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "ثلاث طرق والترمس سكرها كلها!",
+   "tts": "ثلاث طرق، والترمس سكّرها كلها!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "water_pour": [
+   [
+    0.2,
+    0.6
+   ]
+  ],
+  "lid_twist": [
+   [
+    1.6,
+    0.8
+   ],
+   [
+    27.2,
+    0.7
+   ]
+  ],
+  "pop": [
+   [
+    2.95,
+    0.6
+   ],
+   [
+    28.6,
+    0.5
+   ]
+  ],
+  "glass_clink": [
+   [
+    4.6,
+    0.7
+   ],
+   [
+    8.5,
+    0.5
+   ]
+  ],
+  "sizzle": [
+   [
+    6.5,
+    0.4
+   ]
+  ],
+  "wind": [
+   [
+    10.8,
+    0.4
+   ]
+  ],
+  "air_hiss": [
+   [
+    12.7,
+    0.5
+   ]
+  ],
+  "impact": [
+   [
+    17.1,
+    0.5
+   ]
+  ],
+  "slide": [
+   [
+    18.9,
+    0.4
+   ]
+  ],
+  "ding": [
+   [
+    20.9,
+    0.6
+   ]
+  ],
+  "magic_shimmer": [
+   [
+    23.3,
+    0.6
+   ],
+   [
+    25.1,
+    0.5
+   ]
+  ]
+ },
+ "en": {
+  "title": "",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "Heat escapes in 3 ways,"
+   },
+   {
+    "caption": "and a thermos blocks all 3!"
+   },
+   {
+    "caption": "How?"
+   },
+   {
+    "caption": "Way one: touch."
+   },
+   {
+    "caption": "Heat passes from thing to thing,"
+   },
+   {
+    "caption": "like a spoon warming in tea."
+   },
+   {
+    "caption": "Way two: moving air."
+   },
+   {
+    "caption": "Hot air rises,"
+   },
+   {
+    "caption": "taking the heat with it."
+   },
+   {
+    "caption": "The fix: two walls, empty between!"
+   },
+   {
+    "caption": "No air: no touch, no flow,"
+   },
+   {
+    "caption": "so heat can't get across!"
+   },
+   {
+    "caption": "Way three: heat rays,"
+   },
+   {
+    "caption": "bounced back by shiny walls."
+   },
+   {
+    "caption": "3 ways out, all 3 blocked!"
+   }
+  ]
+ }
+}

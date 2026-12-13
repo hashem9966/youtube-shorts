@@ -1,0 +1,59 @@
+1
+00:00:00,150 --> 00:00:01,426
+Heat escapes in 3 ways,
+
+2
+00:00:01,426 --> 00:00:02,863
+and a thermos blocks all 3!
+
+3
+00:00:02,863 --> 00:00:03,305
+How?
+
+4
+00:00:03,505 --> 00:00:04,678
+Way one: touch.
+
+5
+00:00:04,678 --> 00:00:05,994
+Heat passes from thing to thing,
+
+6
+00:00:05,994 --> 00:00:07,431
+like a spoon warming in tea.
+
+7
+00:00:07,631 --> 00:00:09,080
+Way two: moving air.
+
+8
+00:00:09,080 --> 00:00:09,966
+Hot air rises,
+
+9
+00:00:09,966 --> 00:00:10,948
+taking the heat with it.
+
+10
+00:00:11,148 --> 00:00:13,467
+The fix: two walls, empty between!
+
+11
+00:00:13,467 --> 00:00:15,725
+No air: no touch, no flow,
+
+12
+00:00:15,725 --> 00:00:17,159
+so heat can't get across!
+
+13
+00:00:17,359 --> 00:00:18,917
+Way three: heat rays,
+
+14
+00:00:18,917 --> 00:00:20,504
+bounced back by shiny walls.
+
+15
+00:00:20,704 --> 00:00:22,506
+3 ways out, all 3 blocked!

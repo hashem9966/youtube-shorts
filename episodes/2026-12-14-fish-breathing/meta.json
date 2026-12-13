@@ -1,0 +1,65 @@
+{
+ "ar": {
+  "title": "كيف تتنفس السمكة تحت الماء؟ سر الخياشيم",
+  "cover_text": "بدون رئة!",
+  "description": "كيف تتنفس الأسماك تحت الماء؟ السمكة لا تفكك جزيء الماء، بل تأخذ الأكسجين الذائب فيه. يدخل الماء من فمها ويمر على الخياشيم، وهي أمشاط حمراء رقيقة مليئة بأوعية دم صغيرة.\nيعبر الأكسجين من الماء إلى الدم، ويخرج الماء من فتحات الخياشيم على الجانبين. وخارج الماء تلتصق الخياشيم ببعضها فتختنق السمكة.\n\n#علوم #أحياء #shorts",
+  "tags": [
+   "كيف تتنفس الأسماك",
+   "الخياشيم",
+   "تنفس السمك",
+   "الأكسجين الذائب",
+   "الأسماك",
+   "عالم البحار",
+   "عالم الحيوان",
+   "أحياء",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "كنت تحسب السمك يتنفس الموية نفسها؟ 🐟👇"
+ },
+ "en": {
+  "title": "How Gills Pull Oxygen Out of Water",
+  "cover_text": "No lungs!",
+  "description": "How do fish breathe underwater? They don't split water molecules; they take the oxygen gas dissolved in it. Water flows in through the mouth and over the gills, thin red combs packed with tiny blood vessels.\nOxygen slips into the blood and the water leaves through the gill openings. Out of water, the gills collapse and stick together, so the fish suffocates.\n\n#science #biology #shorts",
+  "tags": [
+   "how do fish breathe",
+   "fish gills",
+   "dissolved oxygen",
+   "how gills work",
+   "fish",
+   "marine life",
+   "animal facts",
+   "biology",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "Did you think fish breathe the water itself? 🐟👇"
+ },
+ "hooks": [
+  {
+   "ar": "سمكتك ما تفكك الموية عشان تتنفس! طيب كيف تتنفس؟",
+   "en": "Your fish never splits water to breathe. So how?",
+   "score": 52,
+   "used": true
+  },
+  {
+   "en": "Your fish breathes underwater, but not from water itself. How?",
+   "score": 46
+  }
+ ],
+ "test": "biology + myth-correction hook (content-plan row 2026-12-14 B)",
+ "facts": [
+  {
+   "claim": "Fish extract oxygen gas dissolved in water, not oxygen from H2O molecules",
+   "source": "Britannica, Gill; NOAA Ocean Service"
+  },
+  {
+   "claim": "Water enters the mouth, passes over gill filaments rich in capillaries and exits through gill openings",
+   "source": "Britannica, Gill"
+  },
+  {
+   "claim": "Out of water, gill filaments collapse and stick together, cutting gas exchange",
+   "source": "Britannica, Gill"
+  }
+ ]
+}
