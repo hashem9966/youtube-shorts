@@ -1,0 +1,69 @@
+{
+ "ar": {
+  "title": "لماذا ينتفخ العجين؟ مليارات الخمائر في ملعقة",
+  "cover_text": "مين نفخه؟",
+  "description": "لماذا ينتفخ العجين؟ وكيف تعمل الخميرة؟ الخميرة كائنات حية صغيرة جدًا، مليارات منها في ملعقة واحدة، تبقى نائمة حتى تضعها في ماء دافئ.\nتأكل السكر الموجود في الطحين وتطلق غاز ثاني أكسيد الكربون، فتحبسه شبكة الغلوتين المطاطية مثل البالونات. وفي الفرن تكبر الفقاعات أكثر وتصبح الفتحات في الخبز.\n\n#علوم #مطبخ #shorts",
+  "tags": [
+   "لماذا ينتفخ العجين",
+   "كيف تعمل الخميرة",
+   "الخميرة",
+   "العجين",
+   "الخبز",
+   "الغلوتين",
+   "ثاني أكسيد الكربون",
+   "كيمياء المطبخ",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "تخبز في البيت؟ كم ساعة تخلي العجين يرتاح؟ 🍞👇"
+ },
+ "en": {
+  "title": "Why Dough Rises: Billions of Yeast Cells",
+  "cover_text": "Who puffed it?",
+  "description": "Why does bread dough rise? Yeast are tiny living things, billions in a single spoon, asleep until warm water wakes them.\nThey eat the sugar in the flour and release carbon dioxide gas. Gluten, a stretchy net in the dough, traps the gas like balloons. In the oven the bubbles grow more and become the holes in your bread.\n\n#science #cooking #shorts",
+  "tags": [
+   "why does dough rise",
+   "how does yeast work",
+   "yeast",
+   "bread dough",
+   "gluten",
+   "carbon dioxide",
+   "baking science",
+   "kitchen science",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "Do you bake bread at home? 🍞👇"
+ },
+ "hooks": [
+  {
+   "ar": "عجينك يكبر الضعف بدون منفاخ! طيب مين ينفخه؟",
+   "en": "Your dough doubles in size with no air pump. How?",
+   "score": 44,
+   "used": true
+  },
+  {
+   "en": "Your bread is puffed up by billions of tiny living things. How?",
+   "score": 44
+  }
+ ],
+ "test": "kitchen science (content-plan row 2026-12-15 A)",
+ "facts": [
+  {
+   "claim": "Yeast are single-celled fungi; a gram of dry yeast holds billions of cells",
+   "source": "Britannica, Yeast"
+  },
+  {
+   "claim": "Yeast ferment sugars (from flour starch) producing carbon dioxide and alcohol",
+   "source": "Britannica, Yeast; Britannica, Bread"
+  },
+  {
+   "claim": "Gluten forms an elastic network that traps the gas so dough rises",
+   "source": "Britannica, Gluten / Bread"
+  },
+  {
+   "claim": "In the oven the gas expands and leaves the holes (crumb) in bread",
+   "source": "Britannica, Bread"
+  }
+ ]
+}

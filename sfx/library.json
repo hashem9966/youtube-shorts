@@ -234,5 +234,17 @@
 "fish_flop": [
 "fish flopping on a wet surface",
 1.2
+],
+"dough_knead": [
+"kneading soft bread dough, squishy",
+1.5
+],
+"oven_door": [
+"kitchen oven door opening, warm hum",
+1.5
+],
+"elephant": [
+"elephant trumpet call",
+1.5
 ]
 }

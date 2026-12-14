@@ -1,0 +1,283 @@
+{
+ "title": "",
+ "voice": "elevenlabs",
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "seed": 7,
+ "rate": "+0%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "غيمة صغيرة وزنها",
+   "tts": "غيمة صغيرة، وزنها",
+   "at": [
+    0.2,
+    1.5
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "حوالي خمسمية طن!",
+   "tts": "حوالي خمسمية طن!",
+   "at": [
+    1.5,
+    2.9
+   ]
+  },
+  {
+   "caption": "يعني مية فيل! كيف ما تطيح؟",
+   "tts": "يعني مية فيل! كيف ما تطيح؟",
+   "at": [
+    2.9,
+    4.2
+   ]
+  },
+  {
+   "caption": "الغيمة مو قطنة",
+   "tts": "الغيمة، مو قطنة،",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "هي قطرات صغيرة كثيرة مرة",
+   "tts": "هي قطرات صغيرة، كثيرة مرّة،",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "كل قطرة أصغر من حبة رمل",
+   "tts": "كل قطرة، أصغر من حبّة رمل.",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "والوزن متوزع على مساحة ضخمة",
+   "tts": "والوزن، متوزّع على مساحة ضخمة،",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "حوالي كيلو مكعب من الهوا",
+   "tts": "حوالي كيلو مكعّب، من الهوا،",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "فكل قطرة خفيفة مرة",
+   "tts": "فكل قطرة، خفيفة مرّة.",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "القطرات الصغيرة تنزل ببطء شديد",
+   "tts": "القطرات الصغيرة، تنزل ببطء شديد،",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "والهوا الدافي يطلع لفوق",
+   "tts": "والهوا الدافي، يطلع لفوق،",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "ويرفعها قبل ما تطيح!",
+   "tts": "ويرفعها، قبل ما تطيح!",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "ولما تكبر القطرات وتتجمع",
+   "tts": "ولمّا تكبر القطرات، وتتجمّع،",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "تصير ثقيلة وتنزل مطر!",
+   "tts": "تصير ثقيلة، وتنزل مطر!",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "خمسمية طن شايلها الهوا!",
+   "tts": "يعني خمسمية طن، شايلها الهوا!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "wind": [
+   [
+    0.2,
+    0.5
+   ],
+   [
+    17.0,
+    0.5
+   ]
+  ],
+  "impact": [
+   [
+    1.6,
+    0.6
+   ]
+  ],
+  "elephant": [
+   [
+    2.95,
+    0.7
+   ]
+  ],
+  "magic_shimmer": [
+   [
+    4.6,
+    0.5
+   ]
+  ],
+  "water_drop": [
+   [
+    6.5,
+    0.5
+   ],
+   [
+    8.5,
+    0.4
+   ]
+  ],
+  "swell_reveal": [
+   [
+    10.8,
+    0.5
+   ]
+  ],
+  "slide": [
+   [
+    12.7,
+    0.4
+   ]
+  ],
+  "air_hiss": [
+   [
+    18.9,
+    0.5
+   ]
+  ],
+  "pop": [
+   [
+    14.7,
+    0.4
+   ],
+   [
+    28.6,
+    0.5
+   ]
+  ],
+  "rain": [
+   [
+    23.2,
+    0.6
+   ]
+  ],
+  "thunder": [
+   [
+    25.0,
+    0.5
+   ]
+  ],
+  "ding": [
+   [
+    27.0,
+    0.4
+   ]
+  ]
+ },
+ "en": {
+  "title": "",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "A small cloud weighs"
+   },
+   {
+    "caption": "about 500 tons!"
+   },
+   {
+    "caption": "That's 100 elephants! Why no fall?"
+   },
+   {
+    "caption": "A cloud isn't cotton,"
+   },
+   {
+    "caption": "it's countless tiny droplets,"
+   },
+   {
+    "caption": "each smaller than a sand grain."
+   },
+   {
+    "caption": "The weight spreads over huge space,"
+   },
+   {
+    "caption": "about a cubic kilometer of air,"
+   },
+   {
+    "caption": "so each drop is super light."
+   },
+   {
+    "caption": "Tiny drops fall very slowly,"
+   },
+   {
+    "caption": "while warm air rises"
+   },
+   {
+    "caption": "and lifts them before they drop!"
+   },
+   {
+    "caption": "But when drops grow and merge,"
+   },
+   {
+    "caption": "they get heavy and fall as rain!"
+   },
+   {
+    "caption": "500 tons, held up by air!"
+   }
+  ]
+ }
+}

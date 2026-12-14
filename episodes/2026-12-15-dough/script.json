@@ -1,0 +1,287 @@
+{
+ "title": "",
+ "voice": "elevenlabs",
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "seed": 7,
+ "rate": "+7%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "عجينك يكبر الضعف",
+   "tts": "عجينك يكبر الضعف،",
+   "at": [
+    0.2,
+    1.5
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "بدون منفاخ!",
+   "tts": "بدون منفاخ!",
+   "at": [
+    1.5,
+    2.9
+   ]
+  },
+  {
+   "caption": "طيب مين ينفخه؟",
+   "tts": "طيب، مين ينفخه؟",
+   "at": [
+    2.9,
+    4.2
+   ]
+  },
+  {
+   "caption": "الخميرة كائنات حية صغيرة مرة",
+   "tts": "الخميرة، كائنات حيّة صغيرة مرّة،",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "مليارات منها في ملعقة وحدة",
+   "tts": "مليارات منها، في ملعقة وحدة!",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "نايمة لين تحطها في موية دافية",
+   "tts": "نايمة، لين تحطها في مويّة دافية.",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "تصحى وتاكل السكر اللي في الطحين",
+   "tts": "تصحى، وتاكل السكر اللي في الطحين،",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "وتطلع غاز ثاني أكسيد الكربون",
+   "tts": "وتطلّع غاز، ثاني أكسيد الكربون،",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "مثل ما إحنا نطلع النفس",
+   "tts": "مثل ما إحنا، نطلّع النفَس.",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "والعجين فيه شبكة مطاطية",
+   "tts": "والعجين، فيه شبكة مطّاطية،",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "اسمها الغلوتين",
+   "tts": "اسمها الغلوتين،",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "تحبس الفقاعات مثل البالونات",
+   "tts": "تحبس الفقاعات، مثل البالونات!",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "وفي الفرن الفقاعات تكبر أكثر",
+   "tts": "وفي الفرن، الفقاعات تكبر أكثر،",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "وتصير الفتحات اللي في خبزك!",
+   "tts": "وتصير الفتحات، اللي في خبزك!",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "عجينك منفوخ بأنفاس الخميرة!",
+   "tts": "يعني عجينك، منفوخ بأنفاس الخميرة!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "dough_knead": [
+   [
+    0.2,
+    0.8
+   ]
+  ],
+  "stretch": [
+   [
+    1.6,
+    0.6
+   ],
+   [
+    18.9,
+    0.6
+   ]
+  ],
+  "pop": [
+   [
+    2.95,
+    0.6
+   ],
+   [
+    20.9,
+    0.5
+   ],
+   [
+    28.6,
+    0.5
+   ]
+  ],
+  "magic_shimmer": [
+   [
+    4.6,
+    0.5
+   ]
+  ],
+  "water_pour": [
+   [
+    8.5,
+    0.6
+   ]
+  ],
+  "bubbles": [
+   [
+    12.7,
+    0.6
+   ],
+   [
+    14.7,
+    0.4
+   ]
+  ],
+  "breath": [
+   [
+    15.4,
+    0.5
+   ]
+  ],
+  "balloon_inflate": [
+   [
+    21.1,
+    0.6
+   ]
+  ],
+  "oven_door": [
+   [
+    23.2,
+    0.8
+   ]
+  ],
+  "fire_crackle": [
+   [
+    24.0,
+    0.4
+   ]
+  ],
+  "ding": [
+   [
+    25.2,
+    0.5
+   ]
+  ],
+  "swell_reveal": [
+   [
+    27.0,
+    0.5
+   ]
+  ]
+ },
+ "en": {
+  "title": "",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "Your dough doubles in size"
+   },
+   {
+    "caption": "with no air pump!"
+   },
+   {
+    "caption": "So who's blowing it up?"
+   },
+   {
+    "caption": "Yeast: tiny living things,"
+   },
+   {
+    "caption": "billions in a single spoon."
+   },
+   {
+    "caption": "asleep until warm water wakes them."
+   },
+   {
+    "caption": "They eat the sugar in the flour,"
+   },
+   {
+    "caption": "and give off carbon dioxide gas,"
+   },
+   {
+    "caption": "just like we breathe out."
+   },
+   {
+    "caption": "Dough has a stretchy net"
+   },
+   {
+    "caption": "called gluten."
+   },
+   {
+    "caption": "It traps bubbles like balloons!"
+   },
+   {
+    "caption": "In the oven, bubbles grow more,"
+   },
+   {
+    "caption": "becoming the holes in your bread!"
+   },
+   {
+    "caption": "Your dough runs on yeast breath!"
+   }
+  ]
+ }
+}

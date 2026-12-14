@@ -1,0 +1,65 @@
+{
+ "ar": {
+  "title": "كم تزن الغيمة؟ حوالي 500 طن ولا تسقط!",
+  "cover_text": "١٠٠ فيل!",
+  "description": "كم تزن الغيمة؟ غيمة صغيرة حجمها حوالي كيلومتر مكعب تحمل حوالي 500 طن من الماء، أي وزن حوالي 100 فيل. فلماذا لا تسقط؟\nلأن الماء موزع في قطرات صغيرة جدًا، كل قطرة أصغر من حبة رمل، تسقط ببطء شديد، والهواء الدافئ الصاعد يرفعها. وعندما تكبر القطرات وتتجمع تصبح ثقيلة وتنزل مطرًا.\n\n#علوم #طقس #shorts",
+  "tags": [
+   "كم تزن الغيمة",
+   "وزن السحابة",
+   "لماذا لا تسقط الغيوم",
+   "الغيوم",
+   "المطر",
+   "قطرات الماء",
+   "الطقس",
+   "فيزياء",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "تخيلت قبل إن الغيمة وزنها مثل 100 فيل؟ ☁️👇"
+ },
+ "en": {
+  "title": "Why a 500-Ton Cloud Doesn't Fall",
+  "cover_text": "100 elephants!",
+  "description": "How much does a cloud weigh? A small cloud about one cubic kilometer in size holds about 500 tons of water, roughly 100 elephants. So why doesn't it fall?\nThe water is spread out in countless tiny droplets, each smaller than a grain of sand. They fall very slowly, and rising warm air lifts them. When droplets merge and grow heavy, they fall as rain.\n\n#science #weather #shorts",
+  "tags": [
+   "how much does a cloud weigh",
+   "cloud weight",
+   "why don't clouds fall",
+   "clouds",
+   "rain",
+   "water droplets",
+   "weather science",
+   "physics",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "Did you think clouds were that heavy? ☁️👇"
+ },
+ "hooks": [
+  {
+   "ar": "غيمة صغيرة وزنها حوالي خمسمية طن! يعني مية فيل! كيف ما تطيح؟",
+   "en": "Your fluffy cloud weighs about 500 tons. How does it float?",
+   "score": 54,
+   "used": true
+  },
+  {
+   "en": "A small cloud weighs as much as 100 elephants. So why doesn't it fall?",
+   "score": 44
+  }
+ ],
+ "test": "shocking-number hook (content-plan row 2026-12-15 B)",
+ "facts": [
+  {
+   "claim": "A small cumulus cloud of about 1 cubic km holds about 500 tonnes (about 1.1 million pounds) of water",
+   "source": "USGS Water Science School, How much does a cloud weigh?"
+  },
+  {
+   "claim": "500 tonnes is roughly 100 elephants (about 5 tonnes each)",
+   "source": "Calculation from USGS figure; African elephant mass ~5-6 t (Britannica)"
+  },
+  {
+   "claim": "Cloud droplets are tiny (micrometres), fall very slowly, and updrafts keep them aloft; they fall as rain when they grow",
+   "source": "USGS Water Science School; NOAA JetStream"
+  }
+ ]
+}
