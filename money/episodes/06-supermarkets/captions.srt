@@ -1,0 +1,399 @@
+1
+00:00:00,600 --> 00:00:03,065
+You walk into the supermarket for milk and bread.
+
+2
+00:00:03,385 --> 00:00:05,764
+Twenty minutes later, your cart is half full.
+
+3
+00:00:06,084 --> 00:00:08,540
+That isn't an accident, and it isn't only your fault.
+
+4
+00:00:08,860 --> 00:00:16,301
+Here's the strange part: for every one hundred dollars you spend, a typical US food retailer keeps less than two dollars in profit.
+
+5
+00:00:16,621 --> 00:00:24,103
+So supermarkets have learned to squeeze money out of everything else: the layout, the shelves, the prices, even the brands.
+
+6
+00:00:24,423 --> 00:00:26,799
+And some of their best money doesn't come from you at all.
+
+7
+00:00:27,119 --> 00:00:28,007
+Let's follow the money.
+
+8
+00:00:28,907 --> 00:00:30,793
+First, how thin is this business?
+
+9
+00:00:31,113 --> 00:00:39,835
+FMI, the US food industry association, says the average net profit for food retailers in 2024 was about one point seven percent.
+
+10
+00:00:40,155 --> 00:00:44,691
+Out of a one hundred dollar shopping trip, that's about one dollar and seventy cents.
+
+11
+00:00:45,011 --> 00:00:50,540
+Rent, staff, electricity, trucks, and food that spoils eat almost everything else.
+
+12
+00:00:50,860 --> 00:00:54,445
+When your profit is that thin, every extra item in a cart matters.
+
+13
+00:00:54,765 --> 00:00:56,458
+So does every inch of shelf space.
+
+14
+00:00:56,778 --> 00:01:00,084
+And so does every idea that makes a shopper stay a little longer.
+
+15
+00:01:00,404 --> 00:01:05,618
+It's a volume business: tiny margins, multiplied by millions of shoppers every single day.
+
+16
+00:01:05,938 --> 00:01:10,440
+Which means the store's real job is to get each of those shoppers to put a little more in the cart.
+
+17
+00:01:11,340 --> 00:01:12,295
+Let's start at the door.
+
+18
+00:01:12,615 --> 00:01:18,877
+In many supermarkets, the first thing you see is fresh produce: bright colors, fruit, flowers.
+
+19
+00:01:19,197 --> 00:01:21,897
+It sets a fresh, healthy mood right from the start.
+
+20
+00:01:22,217 --> 00:01:27,110
+Then think about where the everyday basics often sit, like milk, eggs, and bread.
+
+21
+00:01:27,430 --> 00:01:30,783
+In many stores, they're toward the back or along the far walls.
+
+22
+00:01:31,103 --> 00:01:35,118
+There are practical reasons too, like where the coolers and delivery doors are.
+
+23
+00:01:35,438 --> 00:01:40,418
+But the effect is the same. To grab the basics, you walk past aisles full of other things.
+
+24
+00:01:40,738 --> 00:01:44,458
+Every extra step is another chance to see something you didn't plan to buy.
+
+25
+00:01:44,778 --> 00:01:47,524
+The store is designed as a route, not just a room.
+
+26
+00:01:47,844 --> 00:01:50,715
+And the longer the route, the more the store gets to show you.
+
+27
+00:01:51,615 --> 00:01:52,711
+Now look at the shelves.
+
+28
+00:01:53,031 --> 00:01:56,262
+The best spots are around eye level, where your eyes land first.
+
+29
+00:01:56,582 --> 00:01:59,864
+The bottom shelves and the very top shelves get less attention.
+
+30
+00:02:00,184 --> 00:02:01,811
+Here's what most shoppers don't know.
+
+31
+00:02:02,131 --> 00:02:05,264
+Food companies often pay supermarkets for shelf space.
+
+32
+00:02:05,584 --> 00:02:14,254
+The US Federal Trade Commission calls these slotting allowances: up-front payments from a manufacturer to get a new product carried and placed on the shelf.
+
+33
+00:02:14,574 --> 00:02:18,582
+Retailers say the fees cover the risk and cost of new products that fail.
+
+34
+00:02:18,902 --> 00:02:22,174
+Either way, the shelf itself becomes something the store can sell.
+
+35
+00:02:22,494 --> 00:02:27,278
+So when you pick a product, you are often choosing from a menu that somebody paid to arrange.
+
+36
+00:02:27,598 --> 00:02:32,331
+Products aimed at children are sometimes placed lower, closer to a child's eye level.
+
+37
+00:02:32,651 --> 00:02:37,287
+And the famous brands often fight hardest, and pay the most, for the middle of the shelf.
+
+38
+00:02:38,187 --> 00:02:41,137
+Then there are the endcaps: the displays at the end of each aisle.
+
+39
+00:02:41,457 --> 00:02:45,132
+You pass them again and again, so they get a huge amount of attention.
+
+40
+00:02:45,452 --> 00:02:48,596
+Brands often pay or offer deals to be featured there.
+
+41
+00:02:48,916 --> 00:02:53,919
+And notice that a display at the end of an aisle often looks like a sale, even when the price is normal.
+
+42
+00:02:54,239 --> 00:02:55,567
+Finally, the checkout.
+
+43
+00:02:55,887 --> 00:03:00,711
+While you wait in line, you're surrounded by candy, gum, drinks and magazines.
+
+44
+00:03:01,031 --> 00:03:03,460
+These are small, cheap, easy to grab.
+
+45
+00:03:03,780 --> 00:03:07,754
+The idea is simple: you're already paying, so what's one more thing?
+
+46
+00:03:08,074 --> 00:03:13,100
+Next time you're in line, count how many things are within arm's reach. It's usually a lot.
+
+47
+00:03:14,000 --> 00:03:15,893
+Next, the prices themselves.
+
+48
+00:03:16,213 --> 00:03:18,763
+Look how many prices end in nine or ninety nine.
+
+49
+00:03:19,083 --> 00:03:22,270
+Three ninety nine feels closer to three dollars than to four.
+
+50
+00:03:22,590 --> 00:03:24,101
+There's research behind this.
+
+51
+00:03:24,421 --> 00:03:33,841
+In a famous experiment by economists at the University of Chicago and MIT, a women's dress sold more at thirty nine dollars than at thirty four dollars.
+
+52
+00:03:34,161 --> 00:03:37,903
+The nine at the end seemed to signal a good deal, even though the price was higher.
+
+53
+00:03:38,223 --> 00:03:41,153
+Then there are multi-buy deals, like ten for ten dollars.
+
+54
+00:03:41,473 --> 00:03:45,727
+Often, you could buy just one for a dollar. But the sign nudges you to take ten.
+
+55
+00:03:46,047 --> 00:03:50,122
+And big sale signs make one product look cheap, while its neighbors are not.
+
+56
+00:03:50,442 --> 00:03:54,350
+Even the word save on a sign can make a normal price feel like a bargain.
+
+57
+00:03:54,670 --> 00:03:58,838
+None of these tricks changes what's in the box. They change how the price feels.
+
+58
+00:03:59,738 --> 00:04:01,014
+Now, the loyalty card.
+
+59
+00:04:01,334 --> 00:04:04,521
+You scan it and you get a discount. Seems simple.
+
+60
+00:04:04,841 --> 00:04:08,735
+But you're also handing over something valuable: a record of everything you buy.
+
+61
+00:04:09,055 --> 00:04:14,446
+Over time, that record shows what you like, when you shop, and how sensitive you are to price.
+
+62
+00:04:14,766 --> 00:04:20,266
+The store can send you personal offers to bring you back, and plan which products to stock and promote.
+
+63
+00:04:20,586 --> 00:04:23,982
+And that same data turns out to be worth a lot to someone else.
+
+64
+00:04:24,302 --> 00:04:29,828
+In many stores, the best discounts are only for members, which pushes almost everyone to sign up.
+
+65
+00:04:30,148 --> 00:04:34,479
+Every scan adds another line to that record, trip after trip, year after year.
+
+66
+00:04:35,379 --> 00:04:39,360
+Look at the store brands, the ones with the supermarket's own name or label.
+
+67
+00:04:39,680 --> 00:04:43,475
+They're often placed right next to the famous brand, at a lower price.
+
+68
+00:04:43,795 --> 00:04:45,805
+For shoppers, that's a cheaper option.
+
+69
+00:04:46,125 --> 00:04:51,901
+For the store, it's usually a better deal too, because there's no big national brand taking its own share.
+
+70
+00:04:52,221 --> 00:04:53,498
+And store brands are growing.
+
+71
+00:04:53,818 --> 00:05:02,440
+The Private Label Manufacturers Association says US store brand sales hit a record two hundred and seventy one billion dollars in 2024.
+
+72
+00:05:02,760 --> 00:05:09,455
+That's about twenty one percent of all dollars spent, and about twenty three percent of all units sold, in the stores it tracks.
+
+73
+00:05:09,775 --> 00:05:15,909
+Some store brands are even made by the same companies that make name brands, though stores rarely say which ones.
+
+74
+00:05:16,229 --> 00:05:21,595
+For the supermarket, every shopper who switches to the store brand can mean a bigger slice of the sale.
+
+75
+00:05:22,495 --> 00:05:25,377
+And now, the newest money machine: advertising.
+
+76
+00:05:25,697 --> 00:05:28,603
+Remember that loyalty data? Brands will pay to use it.
+
+77
+00:05:28,923 --> 00:05:38,257
+A cereal company can pay a supermarket to show its ads to people who actually buy cereal, on the store's app, website, or even screens inside the store.
+
+78
+00:05:38,577 --> 00:05:41,621
+And the store can show whether those ads led to real purchases.
+
+79
+00:05:41,941 --> 00:05:44,016
+The industry calls this retail media.
+
+80
+00:05:44,336 --> 00:05:52,270
+Walmart says its global advertising business grew twenty seven percent to four point four billion dollars in its 2025 fiscal year.
+
+81
+00:05:52,590 --> 00:05:58,910
+For a business that keeps less than two cents of each dollar from groceries, ad money like this is extremely valuable.
+
+82
+00:05:59,230 --> 00:06:04,979
+It's money that comes from brands, not shoppers, and it can earn far more than selling another loaf of bread.
+
+83
+00:06:05,299 --> 00:06:10,123
+That's why supermarket chains everywhere are racing to build advertising businesses of their own.
+
+84
+00:06:10,443 --> 00:06:14,975
+Your shopping cart has become one of the most valuable pieces of data in advertising.
+
+85
+00:06:15,875 --> 00:06:17,271
+So what does all this mean for you?
+
+86
+00:06:17,591 --> 00:06:20,370
+None of it is illegal, and much of it is just good retailing.
+
+87
+00:06:20,690 --> 00:06:21,795
+But knowing the map helps.
+
+88
+00:06:22,115 --> 00:06:25,911
+Making a list before you go makes it easier to walk past the extras.
+
+89
+00:06:26,231 --> 00:06:30,251
+Looking at the top and bottom shelves can show you options you'd otherwise miss.
+
+90
+00:06:30,571 --> 00:06:35,234
+Checking the price per unit on the shelf label helps you compare sizes and brands fairly.
+
+91
+00:06:35,554 --> 00:06:39,234
+And a deal sign is just a sign. The number on it is what matters.
+
+92
+00:06:39,554 --> 00:06:44,062
+The store's goal is to help you buy more. Yours is to buy what you actually came for.
+
+93
+00:06:44,962 --> 00:06:48,484
+So how do supermarkets get you to spend more, and make money doing it?
+
+94
+00:06:48,804 --> 00:06:52,700
+One: layout and displays that keep you walking past more products.
+
+95
+00:06:53,020 --> 00:06:55,953
+Two: prices and deals that feel smaller than they are.
+
+96
+00:06:56,273 --> 00:07:01,344
+Three: money from brands, through paid shelf space, store brands and advertising.
+
+97
+00:07:01,664 --> 00:07:06,056
+In a business of pennies, the real profit often comes from everything around the food.
+
+98
+00:07:06,956 --> 00:07:11,723
+So next time you go in for milk and bread, take a look around. Now you can see the map.
+
+99
+00:07:12,043 --> 00:07:15,601
+If you like seeing where money really goes, subscribe to How Money Moves.
+
+100
+00:07:15,921 --> 00:07:20,439
+This video explains how the business works. It is not financial advice.
