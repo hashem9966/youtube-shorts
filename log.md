@@ -85,6 +85,10 @@
 | 2026-12-14 | الترمس (إنجليزي) | Why Thermoses Have 2 Walls | episodes/2026-12-14-thermos/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-3907990496065532305 | مجدول 14/12 15:30 |
 | 2026-12-14 | تنفس السمكة (عربي) | كيف تتنفس السمكة تحت الماء؟ سر الخياشيم | episodes/2026-12-14-fish-breathing/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-6096261725186801616 | مجدول 14/12 18:00 |
 | 2026-12-14 | تنفس السمكة (إنجليزي) | How Gills Pull Oxygen Out of Water | episodes/2026-12-14-fish-breathing/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-8299532411969516916 | مجدول 14/12 21:00 |
+| 2026-12-15 | العجين (عربي) | لماذا ينتفخ العجين؟ مليارات الخمائر في ملعقة | episodes/2026-12-15-dough/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-7961396561323471804 | مجدول 15/12 13:00 |
+| 2026-12-15 | العجين (إنجليزي) | Why Dough Rises: Billions of Yeast Cells | episodes/2026-12-15-dough/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-5276377297368497371 | مجدول 15/12 15:30 |
+| 2026-12-15 | وزن الغيمة (عربي) | كم تزن الغيمة؟ حوالي 500 طن ولا تسقط! | episodes/2026-12-15-cloud-weight/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-7389376549539656829 | مجدول 15/12 18:00 |
+| 2026-12-15 | وزن الغيمة (إنجليزي) | Why a 500-Ton Cloud Doesn't Fall | episodes/2026-12-15-cloud-weight/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-6971334761783606508 | مجدول 15/12 21:00 |
 
 ## أرقام القناة اليومية
 | التاريخ | المشتركين | مشاهدات ٢٤ ساعة | مشاهدات ٧ أيام | أفضل فيديو | ملاحظة |
@@ -114,6 +118,7 @@
 | 2026-12-11 | 30 (+0) | غير متاح في Metricool | غير متاح | — | منشورات اليوم (المنطاد والمغناطيس) PENDING. مراجعة الجمعة مكتوبة أدناه. |
 | 2026-12-12 | 32 (+2) | غير متاح في Metricool | غير متاح | — | منشورات اليوم (صوت الحمام واللؤلؤة) PENDING. |
 | 2026-12-13 | 31 (−1) | غير متاح في Metricool | غير متاح | — | منشورات اليوم (الصدفة والشمس) PENDING. |
+| 2026-12-14 | 32 (+1) | غير متاح في Metricool | غير متاح | — | منشورات اليوم (الترمس والسمكة) PENDING. |
 
 ## مراجعة الجمعة 2026-12-04
 - **البيانات:** القناة عمرها 12 يومًا، وفيها حوالي 40 فيديو منشور (عربي وإنجليزي). المشتركون ارتفعوا من 7 (27/11) إلى 17. Metricool ما زال لا يعطي مشاهدات ولا مدة مشاهدة لأي فيديو (YTVP فارغة)، فلا يمكن ترتيب المواضيع أو الخطافات بالأرقام.
