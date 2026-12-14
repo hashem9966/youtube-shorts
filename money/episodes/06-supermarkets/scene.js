@@ -106,7 +106,7 @@ ads(S){const {lt,L,ap}=S;
 },
 youmean(S){const {lt,L,ap}=S;
   if(ap(0)>0)txt('What it means for you',W/2,170,56,WH,900,'center',ap(0));
-  if(ap(1)>0)label('Not illegal. Just good retailing.',W/2,280,MU,34,ap(1)*(1-ap(3)));
+  if(ap(1)>0)label('Not illegal. Just good retailing.',W/2,280,MU,34,ap(1)*(1-ap(2)));
   const tips=[['List first','walk past the extras',GREEN,3],['Top & bottom shelves','other options',BLUE,4],['Price per unit','compare fairly',GOLD,5],['A deal sign is a sign','check the number',RED,6]];
   tips.forEach(([h,s,c,i],k)=>{const aa=ap(i);if(aa<=0)return;const x=360+k*400;pop(aa,x,540,()=>{rr(-180,-160,360,320,26);X.fillStyle=PANEL;X.fill();X.lineWidth=5;X.strokeStyle=c;X.stroke()});txt(h,x,500,34,WH,900,'center',aa);txt(s,x,570,26,MU,700,'center',aa)});
   if(ap(2)>0&&ap(3)<=0)storeMap(lt,ap(2)*.4,false,0);

@@ -1,110 +1,206 @@
 {
-"title": "How Supermarkets Get You to Spend More",
-"voice": "en-US-AndrewNeural",
-"rate": "-6%",
-"beats": [
-{"visual":"hook","chapter":"","lines":[
-"You walk into the supermarket for milk and bread.",
-"Twenty minutes later, your cart is half full.",
-"That isn't an accident, and it isn't only your fault.",
-"Here's the strange part: for every one hundred dollars you spend, a typical US food retailer keeps less than two dollars in profit.",
-"So supermarkets have learned to squeeze money out of everything else: the layout, the shelves, the prices, even the brands.",
-"And some of their best money doesn't come from you at all.",
-"Let's follow the money."]},
-{"visual":"thin","chapter":"A business of pennies","lines":[
-"First, how thin is this business?",
-"FMI, the US food industry association, says the average net profit for food retailers in 2024 was about one point seven percent.",
-"Out of a one hundred dollar shopping trip, that's about one dollar and seventy cents.",
-"Rent, staff, electricity, trucks, and food that spoils eat almost everything else.",
-"When your profit is that thin, every extra item in a cart matters.",
-"So does every inch of shelf space.",
-"And so does every idea that makes a shopper stay a little longer."]},
-{"visual":"layout","chapter":"The map of the store","lines":[
-"Let's start at the door.",
-"In many supermarkets, the first thing you see is fresh produce: bright colors, fruit, flowers.",
-"It sets a fresh, healthy mood right from the start.",
-"Then think about where the everyday basics often sit, like milk, eggs, and bread.",
-"In many stores, they're toward the back or along the far walls.",
-"There are practical reasons too, like where the coolers and delivery doors are.",
-"But the effect is the same. To grab the basics, you walk past aisles full of other things.",
-"Every extra step is another chance to see something you didn't plan to buy."]},
-{"visual":"eyelevel","chapter":"Paying for the shelf","lines":[
-"Now look at the shelves.",
-"The best spots are around eye level, where your eyes land first.",
-"The bottom shelves and the very top shelves get less attention.",
-"Here's what most shoppers don't know.",
-"Food companies often pay supermarkets for shelf space.",
-"The US Federal Trade Commission calls these slotting allowances: up-front payments from a manufacturer to get a new product carried and placed on the shelf.",
-"Retailers say the fees cover the risk and cost of new products that fail.",
-"Either way, the shelf itself becomes something the store can sell.",
-"So when you pick a product, you are often choosing from a menu that somebody paid to arrange."]},
-{"visual":"endcaps","chapter":"Endcaps and the checkout","lines":[
-"Then there are the endcaps: the displays at the end of each aisle.",
-"You pass them again and again, so they get a huge amount of attention.",
-"Brands often pay or offer deals to be featured there.",
-"And notice that a display at the end of an aisle often looks like a sale, even when the price is normal.",
-"Finally, the checkout.",
-"While you wait in line, you're surrounded by candy, gum, drinks and magazines.",
-"These are small, cheap, easy to grab.",
-"The idea is simple: you're already paying, so what's one more thing?"]},
-{"visual":"prices","chapter":"Prices that feel smaller","lines":[
-"Next, the prices themselves.",
-"Look how many prices end in nine or ninety nine.",
-"Three ninety nine feels closer to three dollars than to four.",
-"There's research behind this.",
-"In a famous experiment by economists at the University of Chicago and MIT, a women's dress sold more at thirty nine dollars than at thirty four dollars.",
-"The nine at the end seemed to signal a good deal, even though the price was higher.",
-"Then there are multi-buy deals, like ten for ten dollars.",
-"Often, you could buy just one for a dollar. But the sign nudges you to take ten.",
-"And big sale signs make one product look cheap, while its neighbors are not."]},
-{"visual":"loyalty","chapter":"The loyalty card","lines":[
-"Now, the loyalty card.",
-"You scan it and you get a discount. Seems simple.",
-"But you're also handing over something valuable: a record of everything you buy.",
-"Over time, that record shows what you like, when you shop, and how sensitive you are to price.",
-"The store can send you personal offers to bring you back, and plan which products to stock and promote.",
-"And that same data turns out to be worth a lot to someone else."]},
-{"visual":"storebrand","chapter":"The store's own brands","lines":[
-"Look at the store brands, the ones with the supermarket's own name or label.",
-"They're often placed right next to the famous brand, at a lower price.",
-"For shoppers, that's a cheaper option.",
-"For the store, it's usually a better deal too, because there's no big national brand taking its own share.",
-"And store brands are growing.",
-"The Private Label Manufacturers Association says US store brand sales hit a record two hundred and seventy one billion dollars in 2024.",
-"That's about twenty one percent of all dollars spent, and about twenty three percent of all units sold, in the stores it tracks."]},
-{"visual":"ads","chapter":"Selling ads, not just food","lines":[
-"And now, the newest money machine: advertising.",
-"Remember that loyalty data? Brands will pay to use it.",
-"A cereal company can pay a supermarket to show its ads to people who actually buy cereal, on the store's app, website, or even screens inside the store.",
-"And the store can show whether those ads led to real purchases.",
-"The industry calls this retail media.",
-"Walmart says its global advertising business grew twenty seven percent to four point four billion dollars in its 2025 fiscal year.",
-"For a business that keeps less than two cents of each dollar from groceries, ad money like this is extremely valuable.",
-"It's money that comes from brands, not shoppers, and it can earn far more than selling another loaf of bread."]},
-{"visual":"youmean","chapter":"What it means for you","lines":[
-"So what does all this mean for you?",
-"None of it is illegal, and much of it is just good retailing.",
-"But knowing the map helps.",
-"Making a list before you go makes it easier to walk past the extras.",
-"Looking at the top and bottom shelves can show you options you'd otherwise miss.",
-"Checking the price per unit on the shelf label helps you compare sizes and brands fairly.",
-"And a deal sign is just a sign. The number on it is what matters."]},
-{"visual":"summary","chapter":"The full picture","lines":[
-"So how do supermarkets get you to spend more, and make money doing it?",
-"One: layout and displays that keep you walking past more products.",
-"Two: prices and deals that feel smaller than they are.",
-"Three: money from brands, through paid shelf space, store brands and advertising.",
-"In a business of pennies, the real profit often comes from everything around the food."]},
-{"visual":"outro","chapter":"","lines":[
-"So next time you go in for milk and bread, take a look around. Now you can see the map.",
-"If you like seeing where money really goes, subscribe to How Money Moves.",
-"This video explains how the business works. It is not financial advice."]}
-],
-"sources": [
-{"claim":"Average net profit for US food retailers in 2024 about 1.7%","source":"FMI, Food Industry Facts / The Food Retailing Industry Speaks 2025","url":"https://fmi.org/our-research/food-industry-facts"},
-{"claim":"Slotting allowances: lump-sum up-front payments from a manufacturer to a retailer to have a new product carried and placed on the shelf; retailers say they offset new-product failure costs","source":"US Federal Trade Commission, slotting allowance reports (2001, 2003)","url":"https://www.ftc.gov/news-events/news/press-releases/2003/11/ftc-releases-grocery-industry-slotting-allowance-report"},
-{"claim":"A dress sold more at $39 than at $34 (and $44)","source":"Anderson and Simester (2003), Effects of $9 Price Endings on Retail Sales, Quantitative Marketing and Economics","url":"https://link.springer.com/content/pdf/10.1023/A:1023581927405.pdf"},
-{"claim":"US store brand sales record $271B in 2024; 20.7% dollar share and 23.1% unit share","source":"PLMA with Circana data, January 2025","url":"https://www.fooddive.com/news/private-label-record-high-2024/737832"},
-{"claim":"Walmart global advertising grew 27% to $4.4B in fiscal 2025","source":"Walmart Q4 FY25 earnings release, February 2025","url":"https://corporate.walmart.com/news/2025/02/20/walmart-releases-q4-fy25-earnings"}
-]
+ "title": "How Supermarkets Get You to Spend More",
+ "voice": "en-US-AndrewNeural",
+ "rate": "-6%",
+ "beats": [
+  {
+   "visual": "hook",
+   "chapter": "",
+   "lines": [
+    "You walk into the supermarket for milk and bread.",
+    "Twenty minutes later, your cart is half full.",
+    "That isn't an accident, and it isn't only your fault.",
+    "Here's the strange part: for every one hundred dollars you spend, a typical US food retailer keeps less than two dollars in profit.",
+    "So supermarkets have learned to squeeze money out of everything else: the layout, the shelves, the prices, even the brands.",
+    "And some of their best money doesn't come from you at all.",
+    "Let's follow the money."
+   ]
+  },
+  {
+   "visual": "thin",
+   "chapter": "A business of pennies",
+   "lines": [
+    "First, how thin is this business?",
+    "FMI, the US food industry association, says the average net profit for food retailers in 2024 was about one point seven percent.",
+    "Out of a one hundred dollar shopping trip, that's about one dollar and seventy cents.",
+    "Rent, staff, electricity, trucks, and food that spoils eat almost everything else.",
+    "When your profit is that thin, every extra item in a cart matters.",
+    "So does every inch of shelf space.",
+    "And so does every idea that makes a shopper stay a little longer.",
+    "It's a volume business: tiny margins, multiplied by millions of shoppers every single day.",
+    "Which means the store's real job is to get each of those shoppers to put a little more in the cart."
+   ]
+  },
+  {
+   "visual": "layout",
+   "chapter": "The map of the store",
+   "lines": [
+    "Let's start at the door.",
+    "In many supermarkets, the first thing you see is fresh produce: bright colors, fruit, flowers.",
+    "It sets a fresh, healthy mood right from the start.",
+    "Then think about where the everyday basics often sit, like milk, eggs, and bread.",
+    "In many stores, they're toward the back or along the far walls.",
+    "There are practical reasons too, like where the coolers and delivery doors are.",
+    "But the effect is the same. To grab the basics, you walk past aisles full of other things.",
+    "Every extra step is another chance to see something you didn't plan to buy.",
+    "The store is designed as a route, not just a room.",
+    "And the longer the route, the more the store gets to show you."
+   ]
+  },
+  {
+   "visual": "eyelevel",
+   "chapter": "Paying for the shelf",
+   "lines": [
+    "Now look at the shelves.",
+    "The best spots are around eye level, where your eyes land first.",
+    "The bottom shelves and the very top shelves get less attention.",
+    "Here's what most shoppers don't know.",
+    "Food companies often pay supermarkets for shelf space.",
+    "The US Federal Trade Commission calls these slotting allowances: up-front payments from a manufacturer to get a new product carried and placed on the shelf.",
+    "Retailers say the fees cover the risk and cost of new products that fail.",
+    "Either way, the shelf itself becomes something the store can sell.",
+    "So when you pick a product, you are often choosing from a menu that somebody paid to arrange.",
+    "Products aimed at children are sometimes placed lower, closer to a child's eye level.",
+    "And the famous brands often fight hardest, and pay the most, for the middle of the shelf."
+   ]
+  },
+  {
+   "visual": "endcaps",
+   "chapter": "Endcaps and the checkout",
+   "lines": [
+    "Then there are the endcaps: the displays at the end of each aisle.",
+    "You pass them again and again, so they get a huge amount of attention.",
+    "Brands often pay or offer deals to be featured there.",
+    "And notice that a display at the end of an aisle often looks like a sale, even when the price is normal.",
+    "Finally, the checkout.",
+    "While you wait in line, you're surrounded by candy, gum, drinks and magazines.",
+    "These are small, cheap, easy to grab.",
+    "The idea is simple: you're already paying, so what's one more thing?",
+    "Next time you're in line, count how many things are within arm's reach. It's usually a lot."
+   ]
+  },
+  {
+   "visual": "prices",
+   "chapter": "Prices that feel smaller",
+   "lines": [
+    "Next, the prices themselves.",
+    "Look how many prices end in nine or ninety nine.",
+    "Three ninety nine feels closer to three dollars than to four.",
+    "There's research behind this.",
+    "In a famous experiment by economists at the University of Chicago and MIT, a women's dress sold more at thirty nine dollars than at thirty four dollars.",
+    "The nine at the end seemed to signal a good deal, even though the price was higher.",
+    "Then there are multi-buy deals, like ten for ten dollars.",
+    "Often, you could buy just one for a dollar. But the sign nudges you to take ten.",
+    "And big sale signs make one product look cheap, while its neighbors are not.",
+    "Even the word save on a sign can make a normal price feel like a bargain.",
+    "None of these tricks changes what's in the box. They change how the price feels."
+   ]
+  },
+  {
+   "visual": "loyalty",
+   "chapter": "The loyalty card",
+   "lines": [
+    "Now, the loyalty card.",
+    "You scan it and you get a discount. Seems simple.",
+    "But you're also handing over something valuable: a record of everything you buy.",
+    "Over time, that record shows what you like, when you shop, and how sensitive you are to price.",
+    "The store can send you personal offers to bring you back, and plan which products to stock and promote.",
+    "And that same data turns out to be worth a lot to someone else.",
+    "In many stores, the best discounts are only for members, which pushes almost everyone to sign up.",
+    "Every scan adds another line to that record, trip after trip, year after year."
+   ]
+  },
+  {
+   "visual": "storebrand",
+   "chapter": "The store's own brands",
+   "lines": [
+    "Look at the store brands, the ones with the supermarket's own name or label.",
+    "They're often placed right next to the famous brand, at a lower price.",
+    "For shoppers, that's a cheaper option.",
+    "For the store, it's usually a better deal too, because there's no big national brand taking its own share.",
+    "And store brands are growing.",
+    "The Private Label Manufacturers Association says US store brand sales hit a record two hundred and seventy one billion dollars in 2024.",
+    "That's about twenty one percent of all dollars spent, and about twenty three percent of all units sold, in the stores it tracks.",
+    "Some store brands are even made by the same companies that make name brands, though stores rarely say which ones.",
+    "For the supermarket, every shopper who switches to the store brand can mean a bigger slice of the sale."
+   ]
+  },
+  {
+   "visual": "ads",
+   "chapter": "Selling ads, not just food",
+   "lines": [
+    "And now, the newest money machine: advertising.",
+    "Remember that loyalty data? Brands will pay to use it.",
+    "A cereal company can pay a supermarket to show its ads to people who actually buy cereal, on the store's app, website, or even screens inside the store.",
+    "And the store can show whether those ads led to real purchases.",
+    "The industry calls this retail media.",
+    "Walmart says its global advertising business grew twenty seven percent to four point four billion dollars in its 2025 fiscal year.",
+    "For a business that keeps less than two cents of each dollar from groceries, ad money like this is extremely valuable.",
+    "It's money that comes from brands, not shoppers, and it can earn far more than selling another loaf of bread.",
+    "That's why supermarket chains everywhere are racing to build advertising businesses of their own.",
+    "Your shopping cart has become one of the most valuable pieces of data in advertising."
+   ]
+  },
+  {
+   "visual": "youmean",
+   "chapter": "What it means for you",
+   "lines": [
+    "So what does all this mean for you?",
+    "None of it is illegal, and much of it is just good retailing.",
+    "But knowing the map helps.",
+    "Making a list before you go makes it easier to walk past the extras.",
+    "Looking at the top and bottom shelves can show you options you'd otherwise miss.",
+    "Checking the price per unit on the shelf label helps you compare sizes and brands fairly.",
+    "And a deal sign is just a sign. The number on it is what matters.",
+    "The store's goal is to help you buy more. Yours is to buy what you actually came for."
+   ]
+  },
+  {
+   "visual": "summary",
+   "chapter": "The full picture",
+   "lines": [
+    "So how do supermarkets get you to spend more, and make money doing it?",
+    "One: layout and displays that keep you walking past more products.",
+    "Two: prices and deals that feel smaller than they are.",
+    "Three: money from brands, through paid shelf space, store brands and advertising.",
+    "In a business of pennies, the real profit often comes from everything around the food."
+   ]
+  },
+  {
+   "visual": "outro",
+   "chapter": "",
+   "lines": [
+    "So next time you go in for milk and bread, take a look around. Now you can see the map.",
+    "If you like seeing where money really goes, subscribe to How Money Moves.",
+    "This video explains how the business works. It is not financial advice."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Average net profit for US food retailers in 2024 about 1.7%",
+   "source": "FMI, Food Industry Facts / The Food Retailing Industry Speaks 2025",
+   "url": "https://fmi.org/our-research/food-industry-facts"
+  },
+  {
+   "claim": "Slotting allowances: lump-sum up-front payments from a manufacturer to a retailer to have a new product carried and placed on the shelf; retailers say they offset new-product failure costs",
+   "source": "US Federal Trade Commission, slotting allowance reports (2001, 2003)",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2003/11/ftc-releases-grocery-industry-slotting-allowance-report"
+  },
+  {
+   "claim": "A dress sold more at $39 than at $34 (and $44)",
+   "source": "Anderson and Simester (2003), Effects of $9 Price Endings on Retail Sales, Quantitative Marketing and Economics",
+   "url": "https://link.springer.com/content/pdf/10.1023/A:1023581927405.pdf"
+  },
+  {
+   "claim": "US store brand sales record $271B in 2024; 20.7% dollar share and 23.1% unit share",
+   "source": "PLMA with Circana data, January 2025",
+   "url": "https://www.fooddive.com/news/private-label-record-high-2024/737832"
+  },
+  {
+   "claim": "Walmart global advertising grew 27% to $4.4B in fiscal 2025",
+   "source": "Walmart Q4 FY25 earnings release, February 2025",
+   "url": "https://corporate.walmart.com/news/2025/02/20/walmart-releases-q4-fy25-earnings"
+  }
+ ]
 }
