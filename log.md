@@ -89,6 +89,10 @@
 | 2026-12-15 | العجين (إنجليزي) | Why Dough Rises: Billions of Yeast Cells | episodes/2026-12-15-dough/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-5276377297368497371 | مجدول 15/12 15:30 |
 | 2026-12-15 | وزن الغيمة (عربي) | كم تزن الغيمة؟ حوالي 500 طن ولا تسقط! | episodes/2026-12-15-cloud-weight/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-7389376549539656829 | مجدول 15/12 18:00 |
 | 2026-12-15 | وزن الغيمة (إنجليزي) | Why a 500-Ton Cloud Doesn't Fall | episodes/2026-12-15-cloud-weight/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-6971334761783606508 | مجدول 15/12 21:00 |
+| 2026-12-16 | تلألؤ النجوم (عربي) | لماذا تتلألأ النجوم والكواكب لا؟ السبب هواؤنا | episodes/2026-12-16-twinkle/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-965606852578882723 | مجدول 16/12 13:00 |
+| 2026-12-16 | تلألؤ النجوم (إنجليزي) | Why Stars Twinkle but Planets Don't | episodes/2026-12-16-twinkle/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=8323468786235493716 | مجدول 16/12 15:30 |
+| 2026-12-16 | رقصة النحل (عربي) | كيف تدل النحلة أخواتها على الزهور؟ اكتشاف فاز بنوبل | episodes/2026-12-16-bee-dance/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=2324542493289890766 | مجدول 16/12 18:00 |
+| 2026-12-16 | رقصة النحل (إنجليزي) | Bees Use the Sun to Give Directions | episodes/2026-12-16-bee-dance/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-3941983538151077532 | مجدول 16/12 21:00 |
 
 ## أرقام القناة اليومية
 | التاريخ | المشتركين | مشاهدات ٢٤ ساعة | مشاهدات ٧ أيام | أفضل فيديو | ملاحظة |
@@ -119,6 +123,7 @@
 | 2026-12-12 | 32 (+2) | غير متاح في Metricool | غير متاح | — | منشورات اليوم (صوت الحمام واللؤلؤة) PENDING. |
 | 2026-12-13 | 31 (−1) | غير متاح في Metricool | غير متاح | — | منشورات اليوم (الصدفة والشمس) PENDING. |
 | 2026-12-14 | 32 (+1) | غير متاح في Metricool | غير متاح | — | منشورات اليوم (الترمس والسمكة) PENDING. |
+| 2026-12-15 | 32 (+0) | غير متاح في Metricool | غير متاح | — | منشورات اليوم (العجين والغيمة) PENDING. آخر يوم في content-plan؛ صوت ElevenLabs. |
 
 ## مراجعة الجمعة 2026-12-04
 - **البيانات:** القناة عمرها 12 يومًا، وفيها حوالي 40 فيديو منشور (عربي وإنجليزي). المشتركون ارتفعوا من 7 (27/11) إلى 17. Metricool ما زال لا يعطي مشاهدات ولا مدة مشاهدة لأي فيديو (YTVP فارغة)، فلا يمكن ترتيب المواضيع أو الخطافات بالأرقام.
