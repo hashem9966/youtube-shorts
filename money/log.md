@@ -14,7 +14,7 @@
 | 2026-12-12 21:00 | short | US Airlines Made More From Bags Than Profit | money/shorts/s05-bag-fees/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=-6520241250151739933 | published: https://www.youtube.com/shorts/8N_OGf5NWpg |
 | 2026-12-13 21:00 | short | United Borrowed $5B Against Its Miles | money/shorts/s06-miles-collateral/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=8245800142204193591 | published: https://www.youtube.com/shorts/L5ZyasQVfV8 |
 | 2026-12-11 22:00 | long | How Klarna Makes Money at 0% Interest | money/episodes/05-bnpl/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=-6258946756989531525 | published: https://www.youtube.com/watch?v=57hbpdIKGqk (custom thumbnail rejected again) |
-| 2026-12-15 22:00 | long | How Grocery Stores Make Money (1.7% Profit) | money/episodes/06-supermarkets/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=3221181044381402506 | scheduled, 7.4 min, thumbnail sent |
+| 2026-12-15 22:00 | long | How Grocery Stores Make Money (1.7% Profit) | money/episodes/06-supermarkets/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=3221181044381402506 | published: https://www.youtube.com/watch?v=4BpHHk0ASfo (custom thumbnail accepted, first time) |
 
 ## Numbers
 | Date | Subscribers | Views (7d) | Watch hours (total) | Notes |
@@ -51,3 +51,5 @@
 - **PLAN.md:** BNPL first, then supermarkets, printing money, Gulf, stock market, tap your card, plus 3 new: casinos, gas stations, ride-hailing. 9 ahead.
 
 - 2026-12-10: the edge-tts service failed at random on many lines (empty audio). `voice_long.py` now retries up to 10 times with a growing pause; voice generation takes longer but completes.
+
+- 2026-12-15: ep 06 published with its custom thumbnail accepted (no warning), after the owner's verification. Thumbnails now work through Metricool.
