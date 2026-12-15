@@ -53,3 +53,5 @@
 - 2026-12-10: the edge-tts service failed at random on many lines (empty audio). `voice_long.py` now retries up to 10 times with a growing pause; voice generation takes longer but completes.
 
 - 2026-12-15: ep 06 published with its custom thumbnail accepted (no warning), after the owner's verification. Thumbnails now work through Metricool.
+
+- 2026-12-15: owner decided to leave the auto-frame thumbnails on ep 03, 04 and 05; do not raise them again. New videos carry custom thumbnails automatically.
