@@ -1,0 +1,279 @@
+{
+ "title": "",
+ "voice": "elevenlabs",
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "seed": 7,
+ "rate": "+5%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "النجمة ترتعش",
+   "tts": "النجمة، ترتعش،",
+   "at": [
+    0.2,
+    1.5
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "والكوكب جنبها ثابت!",
+   "tts": "والكوكب اللي جنبها، ثابت!",
+   "at": [
+    1.5,
+    2.9
+   ]
+  },
+  {
+   "caption": "طيب ليش؟",
+   "tts": "طيب، ليش؟",
+   "at": [
+    2.9,
+    4.2
+   ]
+  },
+  {
+   "caption": "النجمة بعيدة مرة",
+   "tts": "النجمة، بعيدة مرّة،",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فتوصلنا نقطة ضوء صغيرة",
+   "tts": "فتوصلنا، نقطة ضوء صغيرة،",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "خيط رفيع من الضوء",
+   "tts": "خيط رفيع، من الضوء.",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "وقبل ما يوصل عيونك",
+   "tts": "وقبل ما يوصل عيونك،",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "يمر في طبقات هوا تتحرك",
+   "tts": "يمرّ في طبقات هوا، تتحرّك،",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "حارة وباردة مثل الموج",
+   "tts": "حارة، وباردة، مثل الموج.",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "كل طبقة تميل الضوء شوي",
+   "tts": "كل طبقة، تميّل الضوء شوي،",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فالنقطة تهتز وتلمع وتطفي",
+   "tts": "فالنقطة، تهتزّ، وتلمع، وتطفي،",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "وهذا اللي نسميه تلألؤ!",
+   "tts": "وهذا اللي نسمّيه، تلألؤ!",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "أما الكوكب فهو قريب",
+   "tts": "أمّا الكوكب، فهو قريب،",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "يوصلنا قرص مو نقطة فيثبت",
+   "tts": "يوصلنا قرص، مو نقطة، فيثبت.",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "النجمة ترتعش من هوانا مو منها!",
+   "tts": "يعني النجمة ترتعش من هوانا، مو منها!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "space_drone": [
+   [
+    0.2,
+    0.5
+   ],
+   [
+    23.2,
+    0.4
+   ]
+  ],
+  "magic_shimmer": [
+   [
+    0.6,
+    0.6
+   ],
+   [
+    19.0,
+    0.6
+   ],
+   [
+    21.0,
+    0.5
+   ]
+  ],
+  "pop": [
+   [
+    2.95,
+    0.6
+   ],
+   [
+    28.6,
+    0.5
+   ]
+  ],
+  "impact": [
+   [
+    4.6,
+    0.4
+   ]
+  ],
+  "slide": [
+   [
+    6.5,
+    0.4
+   ]
+  ],
+  "tick": [
+   [
+    8.5,
+    0.4
+   ]
+  ],
+  "wind": [
+   [
+    10.8,
+    0.6
+   ],
+   [
+    17.1,
+    0.5
+   ]
+  ],
+  "air_hiss": [
+   [
+    12.7,
+    0.4
+   ]
+  ],
+  "ding": [
+   [
+    25.2,
+    0.5
+   ]
+  ],
+  "swell_reveal": [
+   [
+    27.0,
+    0.5
+   ]
+  ]
+ },
+ "en": {
+  "title": "",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "The star flickers,"
+   },
+   {
+    "caption": "but the planet beside it is still!"
+   },
+   {
+    "caption": "Why?"
+   },
+   {
+    "caption": "A star is incredibly far,"
+   },
+   {
+    "caption": "so it reaches us as a dot,"
+   },
+   {
+    "caption": "a thin thread of light."
+   },
+   {
+    "caption": "Before it reaches your eyes,"
+   },
+   {
+    "caption": "it crosses moving layers of air,"
+   },
+   {
+    "caption": "warm and cold, like waves."
+   },
+   {
+    "caption": "Each layer bends the light a bit,"
+   },
+   {
+    "caption": "so the dot shakes and flickers,"
+   },
+   {
+    "caption": "and that's what we call twinkling!"
+   },
+   {
+    "caption": "But a planet is close:"
+   },
+   {
+    "caption": "a disc, not a dot: steady."
+   },
+   {
+    "caption": "Our air makes stars shake, not them!"
+   }
+  ]
+ }
+}

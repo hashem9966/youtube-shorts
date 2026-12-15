@@ -1,0 +1,61 @@
+{
+ "ar": {
+  "title": "لماذا تتلألأ النجوم والكواكب لا؟ السبب هواؤنا",
+  "cover_text": "ليش ترتعش؟",
+  "description": "لماذا تتلألأ النجوم؟ ولماذا لا تتلألأ الكواكب؟ النجمة بعيدة جدًا فيصلنا ضوؤها نقطة صغيرة، وقبل أن يصل إلى أعيننا يمر في طبقات هواء حارة وباردة تتحرك مثل الموج.\nكل طبقة تحني الضوء قليلًا فتهتز النقطة وتلمع وتخفت، وهذا هو التلألؤ. أما الكوكب فهو قريب ويصلنا قرصًا صغيرًا لا نقطة، فيبقى ثابتًا.\n\n#علوم #فضاء #shorts",
+  "tags": [
+   "لماذا تتلألأ النجوم",
+   "تلألؤ النجوم",
+   "الفرق بين النجم والكوكب",
+   "النجوم",
+   "الكواكب",
+   "الغلاف الجوي",
+   "انكسار الضوء",
+   "فلك",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "الليلة اطلع وشوف: تقدر تفرق النجمة من الكوكب؟ ✨👇"
+ },
+ "en": {
+  "title": "Why Stars Twinkle but Planets Don't",
+  "cover_text": "Why the flicker?",
+  "description": "Why do stars twinkle but planets don't? A star is so far away that its light reaches us as a tiny dot. On the way, it passes through moving layers of warm and cold air.\nEach layer bends the light a little, so the dot shakes and flickers: twinkling. A planet is close enough to appear as a tiny disc, not a dot, so it stays steady.\n\n#science #space #shorts",
+  "tags": [
+   "why do stars twinkle",
+   "twinkling stars",
+   "stars vs planets",
+   "scintillation",
+   "atmosphere",
+   "light refraction",
+   "astronomy",
+   "space facts",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "Tonight, try it: can you spot a planet by its steady light? ✨👇"
+ },
+ "hooks": [
+  {
+   "ar": "النجمة ترتعش، والكوكب اللي جنبها ثابت! طيب ليش؟",
+   "en": "Your star is shaking, your planet is still. Why?",
+   "score": 47,
+   "used": true
+  },
+  {
+   "en": "Stars twinkle, but planets don't. Why?",
+   "score": 37
+  }
+ ],
+ "test": "space + contrast hook (content-plan row 2026-12-16 A)",
+ "facts": [
+  {
+   "claim": "Stars are point sources; turbulent air layers of different temperature refract their light in shifting directions, causing twinkling (scintillation)",
+   "source": "NASA; Britannica, Scintillation"
+  },
+  {
+   "claim": "Planets show a small disc made of many points whose flicker averages out, so they look steadier",
+   "source": "NASA Space Place; Britannica"
+  }
+ ]
+}

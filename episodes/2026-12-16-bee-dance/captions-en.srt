@@ -1,0 +1,59 @@
+1
+00:00:00,150 --> 00:00:01,008
+A bee dances
+
+2
+00:00:01,008 --> 00:00:02,452
+to show her sisters the flowers!
+
+3
+00:00:02,452 --> 00:00:03,602
+So how does she dance?
+
+4
+00:00:03,802 --> 00:00:05,402
+Back at the hive after finding food,
+
+5
+00:00:05,402 --> 00:00:06,619
+she traces a figure eight,
+
+6
+00:00:06,619 --> 00:00:08,086
+wiggling her body in the middle.
+
+7
+00:00:08,286 --> 00:00:09,783
+The wiggle's direction is the key:
+
+8
+00:00:09,783 --> 00:00:11,180
+straight up means toward the sun,
+
+9
+00:00:11,180 --> 00:00:13,053
+tilted means the same angle off it.
+
+10
+00:00:13,253 --> 00:00:14,837
+The wiggle's length is the distance:
+
+11
+00:00:14,837 --> 00:00:16,656
+the longer, the farther the flowers.
+
+12
+00:00:16,656 --> 00:00:18,352
+Her sisters touch her and learn it.
+
+13
+00:00:18,552 --> 00:00:20,541
+Scientist Karl von Frisch decoded it,
+
+14
+00:00:20,541 --> 00:00:21,880
+and won a Nobel Prize for it!
+
+15
+00:00:22,080 --> 00:00:23,484
+The bee's dance is a map!

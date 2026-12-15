@@ -1,0 +1,59 @@
+1
+00:00:00,150 --> 00:00:01,054
+The star flickers,
+
+2
+00:00:01,054 --> 00:00:02,541
+but the planet beside it is still!
+
+3
+00:00:02,541 --> 00:00:03,021
+Why?
+
+4
+00:00:03,221 --> 00:00:04,711
+A star is incredibly far,
+
+5
+00:00:04,711 --> 00:00:06,008
+so it reaches us as a dot,
+
+6
+00:00:06,008 --> 00:00:07,245
+a thin thread of light.
+
+7
+00:00:07,445 --> 00:00:08,683
+Before it reaches your eyes,
+
+8
+00:00:08,683 --> 00:00:10,250
+it crosses moving layers of air,
+
+9
+00:00:10,250 --> 00:00:11,968
+warm and cold, like waves.
+
+10
+00:00:12,168 --> 00:00:13,496
+Each layer bends the light a bit,
+
+11
+00:00:13,496 --> 00:00:14,950
+so the dot shakes and flickers,
+
+12
+00:00:14,950 --> 00:00:16,326
+and that's what we call twinkling!
+
+13
+00:00:16,526 --> 00:00:17,734
+But a planet is close:
+
+14
+00:00:17,734 --> 00:00:19,764
+a disc, not a dot: steady.
+
+15
+00:00:19,964 --> 00:00:21,745
+Our air makes stars shake, not them!

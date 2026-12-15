@@ -1,0 +1,285 @@
+{
+ "title": "",
+ "voice": "elevenlabs",
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "seed": 7,
+ "rate": "+12%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "النحلة ترقص",
+   "tts": "النحلة، ترقص،",
+   "at": [
+    0.2,
+    1.5
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "عشان تدل أخواتها على الزهور!",
+   "tts": "عشان تدلّ أخواتها، على الزهور!",
+   "at": [
+    1.5,
+    2.9
+   ]
+  },
+  {
+   "caption": "طيب كيف ترقص؟",
+   "tts": "طيب، كيف ترقص؟",
+   "at": [
+    2.9,
+    4.2
+   ]
+  },
+  {
+   "caption": "ترجع للخلية بعد ما تلقى أكل",
+   "tts": "ترجع للخليّة، بعد ما تلقى أكل،",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "وترسم بجسمها شكل ثمانية",
+   "tts": "وترسم بجسمها، شكل ثمانية،",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "وفي النص تهز بطنها",
+   "tts": "وفي النصّ، تهزّ بطنها.",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "اتجاه الهزة هو السر",
+   "tts": "اتجاه الهزّة، هو السرّ.",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "لو لفوق الزهور باتجاه الشمس",
+   "tts": "لو لفوق، الزهور باتجاه الشمس،",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "ولو مالت تميل الزهور بنفس الزاوية",
+   "tts": "ولو مالت، تميل الزهور بنفس الزاوية.",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "وطول الهزة هو المسافة",
+   "tts": "وطول الهزّة، هو المسافة،",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "كل ما طالت كانت أبعد",
+   "tts": "كل ما طالت، كانت الزهور أبعد.",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "والأخوات يلمسونها ويحفظون الرقصة",
+   "tts": "والأخوات يلمسونها، ويحفظون الرقصة.",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "هالرقصة فكها عالم اسمه فون فريش",
+   "tts": "هالرقصة، فكّها عالم اسمه فون فريش،",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "وأخذ عليها جائزة نوبل!",
+   "tts": "وأخذ عليها، جائزة نوبل!",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "النحلة ترقص والرقصة خريطة!",
+   "tts": "يعني النحلة ترقص، والرقصة خريطة!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "bees": [
+   [
+    0.2,
+    0.6
+   ],
+   [
+    4.5,
+    0.5
+   ],
+   [
+    17.1,
+    0.4
+   ]
+  ],
+  "magic_shimmer": [
+   [
+    1.6,
+    0.5
+   ],
+   [
+    27.0,
+    0.5
+   ]
+  ],
+  "pop": [
+   [
+    2.95,
+    0.6
+   ],
+   [
+    28.6,
+    0.5
+   ]
+  ],
+  "slide": [
+   [
+    6.5,
+    0.4
+   ]
+  ],
+  "stretch": [
+   [
+    8.5,
+    0.4
+   ]
+  ],
+  "ding": [
+   [
+    10.8,
+    0.5
+   ],
+   [
+    20.9,
+    0.4
+   ]
+  ],
+  "swell_reveal": [
+   [
+    12.7,
+    0.5
+   ]
+  ],
+  "tick": [
+   [
+    18.9,
+    0.4
+   ]
+  ],
+  "paper": [
+   [
+    23.3,
+    0.4
+   ]
+  ],
+  "applause": [
+   [
+    25.1,
+    0.6
+   ]
+  ],
+  "crowd_wow": [
+   [
+    25.6,
+    0.4
+   ]
+  ]
+ },
+ "en": {
+  "title": "",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "A bee dances"
+   },
+   {
+    "caption": "to show her sisters the flowers!"
+   },
+   {
+    "caption": "So how does she dance?"
+   },
+   {
+    "caption": "Back at the hive after finding food,"
+   },
+   {
+    "caption": "she traces a figure eight,"
+   },
+   {
+    "caption": "wiggling her body in the middle."
+   },
+   {
+    "caption": "The wiggle's direction is the key:"
+   },
+   {
+    "caption": "straight up means toward the sun,"
+   },
+   {
+    "caption": "tilted means the same angle off it."
+   },
+   {
+    "caption": "The wiggle's length is the distance:"
+   },
+   {
+    "caption": "the longer, the farther the flowers."
+   },
+   {
+    "caption": "Her sisters touch her and learn it."
+   },
+   {
+    "caption": "Scientist Karl von Frisch decoded it,"
+   },
+   {
+    "caption": "and won a Nobel Prize for it!"
+   },
+   {
+    "caption": "The bee's dance is a map!"
+   }
+  ]
+ }
+}

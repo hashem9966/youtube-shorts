@@ -1,0 +1,65 @@
+{
+ "ar": {
+  "title": "كيف تدل النحلة أخواتها على الزهور؟ اكتشاف فاز بنوبل",
+  "cover_text": "رقصة سرية!",
+  "description": "كيف يجد النحل طريقه إلى الزهور؟ النحلة ترجع إلى الخلية وترسم بجسمها شكل ثمانية، وفي الوسط تهز بطنها. اتجاه الهزة يدل على اتجاه الزهور بالنسبة للشمس، وطول الهزة يدل على المسافة.\nوأخواتها يلمسنها ويحفظن الرقصة. هذه الرقصة فك سرها العالم كارل فون فريش ونال عليها جائزة نوبل عام 1973.\n\n#علوم #أحياء #shorts",
+  "tags": [
+   "رقصة النحل",
+   "كيف يجد النحل الزهور",
+   "النحل",
+   "لغة النحل",
+   "كارل فون فريش",
+   "جائزة نوبل",
+   "عالم الحيوان",
+   "أحياء",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "كنت تعرف إن النحل يتكلم بالرقص؟ 🐝👇"
+ },
+ "en": {
+  "title": "Bees Use the Sun to Give Directions",
+  "cover_text": "Secret dance!",
+  "description": "How do bees find flowers? A forager returns to the hive and traces a figure eight, wiggling her body in the middle. The wiggle's angle shows the direction of the flowers relative to the sun, and its length shows the distance.\nHer sisters touch her and learn the route. Karl von Frisch decoded this and shared the 1973 Nobel Prize.\n\n#science #biology #shorts",
+  "tags": [
+   "bee waggle dance",
+   "how do bees find flowers",
+   "honeybee communication",
+   "karl von frisch",
+   "nobel prize",
+   "bees",
+   "animal behavior",
+   "biology",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "Did you know bees talk by dancing? 🐝👇"
+ },
+ "hooks": [
+  {
+   "ar": "النحلة ترقص عشان تدل أخواتها على الزهور! طيب كيف ترقص؟",
+   "en": "Your bees dance to give directions to flowers. How?",
+   "score": 44,
+   "used": true
+  },
+  {
+   "en": "A scientist won a Nobel Prize for decoding a bee dance. How?",
+   "score": 40
+  }
+ ],
+ "test": "biology + animal behaviour, named-scientist payoff (content-plan row 2026-12-16 B)",
+ "facts": [
+  {
+   "claim": "Forager honeybees perform a waggle dance, a figure-eight with a central waggle run",
+   "source": "Britannica, Waggle dance / Honeybee"
+  },
+  {
+   "claim": "The waggle run's angle from vertical gives the food's direction relative to the sun; its duration encodes distance",
+   "source": "Britannica, Karl von Frisch; Britannica, Waggle dance"
+  },
+  {
+   "claim": "Karl von Frisch shared the 1973 Nobel Prize in Physiology or Medicine",
+   "source": "NobelPrize.org, 1973"
+  }
+ ]
+}
