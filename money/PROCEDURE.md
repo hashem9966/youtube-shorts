@@ -45,7 +45,7 @@ Read `money/PLAN.md` first: niche, quality rules and the video list.
    - type `video`, category EDUCATION, madeForKids false;
    - isAiGeneratedContent false (animation, nothing realistic);
    - a firstCommentText question;
-   - `videoThumbnailUrl` = the raw URL of `thumbnail.jpg` (1280×720 JPG, under 2 MB). The channel was phone-verified on 2026-12-02, so custom thumbnails work. If Metricool rejects it, schedule without it and tell the owner to upload it in Studio.
+   - `videoThumbnailUrl` = the raw URL of `thumbnail.jpg` (1280×720 JPG, under 2 MB). The owner confirmed again on 2026-12-15 that the channel is phone-verified, so custom thumbnails should work (YouTube rejected them on ep 03-05 before that). Always send it on long videos; after publish, check the post status, and if Metricool reports 'Could not upload video thumbnail', send the owner a PushNotification. If Metricool rejects it, schedule without it and tell the owner to upload it in Studio.
 9. **Log:** add a row to `money/log.md`: date, title, file, plannerUrl and status. Commit and push.
 
 ## Weekly review (Wednesday)
