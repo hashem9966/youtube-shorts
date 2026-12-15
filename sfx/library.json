@@ -250,5 +250,21 @@
 "applause": [
 "small audience applause",
 2.0
+],
+"cash_register": [
+"vintage cash register ka-ching with drawer opening",
+1.5
+],
+"coins_drop": [
+"handful of coins dropping onto a wooden table, metallic jingle",
+1.5
+],
+"card_tap": [
+"contactless card tap on payment terminal, short approval beep",
+1.0
+],
+"bills_count": [
+"crisp paper banknotes being counted quickly by hand",
+2.0
 ]
 }

@@ -31,6 +31,19 @@ for bi,b in enumerate(sc['beats']):
         lines.append({'start':round(t,3),'end':round(t+d,3),'text':text,'beat':bi,'k':k}); clips.append((t,c)); t+=d
     beats.append({'visual':b['visual'],'chapter':b.get('chapter',''),'start':round(b0-0.45 if bi else 0,3),'end':round(t+0.45,3),'lines':[{'start':l['start'],'end':l['end']} for l in lines[li0:]]})
 E=round(t+2.0,2); beats[-1]['end']=E
+# realistic sound effects from the shared ElevenLabs library (sfx/<name>.mp3): a soft whoosh at every chapter change,
+# plus per-beat cues: beat "sfx": [["<name>", line_index, volume], ...] (plays at the start of that line)
+SFXD=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','sfx')
+def sfxwav(name):
+    f=os.path.join(SFXD,name+'.mp3')
+    if not os.path.exists(f): print('missing sfx',name); return None
+    r=subprocess.run(['ffmpeg','-nostdin','-loglevel','error','-i',f,'-f','s16le','-ac','1','-ar',str(sr),'-'],capture_output=True,check=True).stdout
+    return np.frombuffer(r,np.int16).astype(float)/32768
+cues=[]
+for bi,b in enumerate(sc['beats']):
+    if bi>0: cues.append(('whoosh',beats[bi]['start']+0.15,0.35))
+    for name,k,vol in b.get('sfx',[]):
+        if k<len(beats[bi]['lines']): cues.append((name,beats[bi]['lines'][k]['start'],vol))
 n=int(E*sr); vo=np.zeros(n)
 for st,c in clips: i=int(st*sr); vo[i:i+len(c)]+=c[:n-i]
 # soft ambient music bed: slow chord pads, very low under the voice
@@ -41,7 +54,12 @@ for k in range(int(E/bar)+1):
     for m in ch:
         f=440*2**((m-69)/12); bed[s0:s1]+=(np.sin(2*np.pi*f*x)+.3*np.sin(4*np.pi*f*x))*envl*.05
 bed*=np.minimum(1,np.minimum(tt/3,(E-tt)/3))
-mix=vo+bed*0.35; mix=mix/np.max(np.abs(mix))*0.9
+fx=np.zeros(n)
+for name,at,vol in cues:
+    c=sfxwav(name)
+    if c is None: continue
+    i=int(at*sr); j=min(n,i+len(c)); fx[i:j]+=c[:j-i]*vol
+mix=vo+bed*0.35+fx*0.5; mix=mix/np.max(np.abs(mix))*0.9
 d=(mix*32767).astype(np.int16); w=wave.open(os.path.join(B,'audio.wav'),'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(sr); w.writeframes(np.stack([d,d],1).tobytes()); w.close()
 json.dump({'E':E,'lines':lines,'beats':beats},open(os.path.join(B,'timeline.json'),'w'))
 print(f'voice ok: {E:.1f}s ({E/60:.1f} min), {len(lines)} lines, {len(beats)} beats')

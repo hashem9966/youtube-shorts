@@ -27,10 +27,11 @@ if voice=='clone':
     CLONE=os.path.join(B,'clone'); lj=os.path.join(B,'clone_lines.json')
     json.dump([[L.get('tts',L['caption']),L['caption']] for L in sc['lines']],open(lj,'w'),ensure_ascii=False)
     subprocess.run([vpy,os.path.join(os.path.dirname(__file__),'clone_tts.py'),lj,CLONE],env=dict(env,HF_HUB_DISABLE_XET='1'),check=True)
-EL_ID=sc.get('voice_id','8SZpXaNXnp05c6v5xLyv')
+EL_ID=(sc.get(LANG,{}).get('voice_id') if LANG!='ar' else None) or sc.get('voice_id','8SZpXaNXnp05c6v5xLyv')
+EL_LANG='ar' if LANG=='ar' else LANG  # English Shorts (How Money Moves) use an English ElevenLabs voice
 def eleven(text,mp3):
     import urllib.request,ssl
-    body=json.dumps({'text':text,'model_id':sc.get('model','eleven_v3'),'language_code':'ar',
+    body=json.dumps({'text':text,'model_id':(sc.get(LANG,{}).get('model') if LANG!='ar' else None) or sc.get('model','eleven_v3'),'language_code':EL_LANG,
         'voice_settings':{'stability':0.5,'similarity_boost':0.85,'style':0.2,'use_speaker_boost':True}}).encode()
     rq=urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{EL_ID}?output_format=mp3_44100_128',data=body,
         headers={'xi-api-key':'proxy-injected','Content-Type':'application/json'})  # real key is injected by the session proxy
@@ -71,7 +72,7 @@ if voice=='elevenlabs':
     for x in texts:
         if full: full+=' '
         spans.append((len(full),len(full)+len(x))); full+=x
-    body=json.dumps({'text':full,'seed':sc.get('seed',7),'model_id':sc.get('model','eleven_v3'),'language_code':'ar',
+    body=json.dumps({'text':full,'seed':sc.get('seed',7),'model_id':(sc.get(LANG,{}).get('model') if LANG!='ar' else None) or sc.get('model','eleven_v3'),'language_code':EL_LANG,
         'voice_settings':{'stability':0.5,'similarity_boost':0.85,'style':0.2,'use_speaker_boost':True}}).encode()
     rq=urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{EL_ID}/with-timestamps?output_format=mp3_44100_128',data=body,
         headers={'xi-api-key':'proxy-injected','Content-Type':'application/json'})
