@@ -93,6 +93,10 @@
 | 2026-12-16 | تلألؤ النجوم (إنجليزي) | Why Stars Twinkle but Planets Don't | episodes/2026-12-16-twinkle/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=8323468786235493716 | مجدول 16/12 15:30 |
 | 2026-12-16 | رقصة النحل (عربي) | كيف تدل النحلة أخواتها على الزهور؟ اكتشاف فاز بنوبل | episodes/2026-12-16-bee-dance/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=2324542493289890766 | مجدول 16/12 18:00 |
 | 2026-12-16 | رقصة النحل (إنجليزي) | Bees Use the Sun to Give Directions | episodes/2026-12-16-bee-dance/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-3941983538151077532 | مجدول 16/12 21:00 |
+| 2026-12-17 | الثلاجة (عربي) | كيف تبرد الثلاجة أكلك؟ السر في 4 درجات | episodes/2026-12-17-fridge/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-6238138008021217424 | مجدول 17/12 13:00 |
+| 2026-12-17 | الثلاجة (إنجليزي) | How a Fridge Keeps Food at 4 Degrees | episodes/2026-12-17-fridge/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=6397028438930376267 | مجدول 17/12 15:30 |
+| 2026-12-17 | أوراق الخريف (عربي) | لماذا تصفر أوراق الشجر؟ 3 ألوان مخبأة | episodes/2026-12-17-autumn-leaves/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=642912297758314279 | مجدول 17/12 18:00 |
+| 2026-12-17 | أوراق الخريف (إنجليزي) | Why Leaves Turn Yellow: 3 Hidden Colours | episodes/2026-12-17-autumn-leaves/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-9136111786065441130 | مجدول 17/12 21:00 |
 
 ## أرقام القناة اليومية
 | التاريخ | المشتركين | مشاهدات ٢٤ ساعة | مشاهدات ٧ أيام | أفضل فيديو | ملاحظة |
@@ -124,6 +128,7 @@
 | 2026-12-13 | 31 (−1) | غير متاح في Metricool | غير متاح | — | منشورات اليوم (الصدفة والشمس) PENDING. |
 | 2026-12-14 | 32 (+1) | غير متاح في Metricool | غير متاح | — | منشورات اليوم (الترمس والسمكة) PENDING. |
 | 2026-12-15 | 32 (+0) | غير متاح في Metricool | غير متاح | — | منشورات اليوم (العجين والغيمة) PENDING. آخر يوم في content-plan؛ صوت ElevenLabs. |
+| 2026-12-16 | 33 (+1) | غير متاح في Metricool | غير متاح | — | منشورات اليوم (النجوم والنحلة) PENDING. أول يوم بعد content-plan: مواضيع من topics.md. |
 
 ## مراجعة الجمعة 2026-12-04
 - **البيانات:** القناة عمرها 12 يومًا، وفيها حوالي 40 فيديو منشور (عربي وإنجليزي). المشتركون ارتفعوا من 7 (27/11) إلى 17. Metricool ما زال لا يعطي مشاهدات ولا مدة مشاهدة لأي فيديو (YTVP فارغة)، فلا يمكن ترتيب المواضيع أو الخطافات بالأرقام.
