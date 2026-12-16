@@ -15,6 +15,9 @@
 | 2026-12-13 21:00 | short | United Borrowed $5B Against Its Miles | money/shorts/s06-miles-collateral/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=8245800142204193591 | published: https://www.youtube.com/shorts/L5ZyasQVfV8 |
 | 2026-12-11 22:00 | long | How Klarna Makes Money at 0% Interest | money/episodes/05-bnpl/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=-6258946756989531525 | published: https://www.youtube.com/watch?v=57hbpdIKGqk (custom thumbnail rejected again) |
 | 2026-12-15 22:00 | long | How Grocery Stores Make Money (1.7% Profit) | money/episodes/06-supermarkets/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=3221181044381402506 | published: https://www.youtube.com/watch?v=4BpHHk0ASfo (custom thumbnail accepted, first time) |
+| 2026-12-16 21:00 | short | Pay in 4 at 0%? The Store Pays 2.5% | money/shorts/s07-bnpl-store-pays/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=7478030363412678959 | scheduled (PENDING), voice: ElevenLabs Brian |
+| 2026-12-19 21:00 | short | Grocery Stores Keep $1.70 of Every $100 | money/shorts/s08-grocery-pennies/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=2284981691695645154 | scheduled (PENDING), voice: ElevenLabs Brian |
+| 2026-12-20 21:00 | short | Why a $39 Dress Outsold the $34 One | money/shorts/s09-charm-39/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=746569300521732894 | scheduled (PENDING), voice: ElevenLabs Brian |
 
 ## Numbers
 | Date | Subscribers | Views (7d) | Watch hours (total) | Notes |
@@ -23,6 +26,7 @@
 | 2026-12-02 | 1 | not available in Metricool | not available | 2 long videos live; first 3 Shorts scheduled. |
 | 2026-12-07 | Metricool shows +1 (still about 1-2) | not available | not available | 3 long + 3 Shorts live. Ep 03 thumbnail rejected by YouTube. |
 | 2026-12-09 | about 1-2 (Metricool shows +1/day blips) | not available | not available | 4 long + 3 Shorts live; 3 more Shorts scheduled. |
+| 2026-12-16 | 1 (Metricool, flat 14 days) | not available | not available | 6 long + 6 Shorts live; Shorts 7-9 scheduled. |
 
 ## Reviews
 
@@ -55,3 +59,10 @@
 - 2026-12-15: ep 06 published with its custom thumbnail accepted (no warning), after the owner's verification. Thumbnails now work through Metricool.
 
 - 2026-12-15: owner decided to leave the auto-frame thumbnails on ep 03, 04 and 05; do not raise them again. New videos carry custom thumbnails automatically.
+
+### Weekly review 2026-12-16 (Wednesday)
+- **Output this week:** 2 long videos (BNPL 7.0 min, supermarkets 7.4 min) and 3 Shorts, all on time. Total live: 6 long, 6 Shorts; 3 more Shorts scheduled.
+- **Data:** Metricool shows 1 subscriber, flat for 14 days, and still no per-video views. Ep 06 was the first video with a custom thumbnail accepted.
+- **Path to monetization:** 1 of 1,000 subscribers; watch hours unknown. Reach is still the bottleneck, not output.
+- **ONE change for next week:** Shorts now use the ElevenLabs voice (Brian) and real sound effects, and long videos get chapter whooshes and money SFX. Keep every Short tied to one long video, and lead Shorts with a surprising number in the first 2 seconds.
+- **PLAN.md:** printing money, Gulf, stock market, tap your card, casinos, gas stations, ride-hailing, plus 2 new: Costco memberships, and why streaming prices keep rising. 9 ahead.

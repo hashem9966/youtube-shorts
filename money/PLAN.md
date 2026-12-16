@@ -41,6 +41,8 @@ The owner's goal is at least $5,000 a month from YouTube ads. Nothing here is gu
 | 11 | How Casinos Make Money (The House Edge) | Small edges times millions of bets; verify edge numbers from gaming regulators. |
 | 12 | How Gas Stations Make Money (It's Not Gas) | Fuel margins are thin; the store inside pays the bills. |
 | 13 | How Uber and Ride-Hailing Make Money | Take rates, surge pricing, and why profits came so late. |
+| 14 | How Costco Makes Money (It's the Membership) | Most profit comes from membership fees; verify from Costco's 10-K. |
+| 15 | Why Netflix and Spotify Keep Raising Prices | Content costs, ad tiers and price power; verify from company filings. |
 
 ## Monetization milestones
 - **YouTube Partner Program:** 1,000 subscribers plus 4,000 public watch hours in 12 months (check YouTube Studio → Earn for the current rules).
