@@ -1,0 +1,51 @@
+1
+00:00:00,150 --> 00:00:02,182
+Same dress. Three prices.
+
+2
+00:00:02,182 --> 00:00:04,957
+$34, $39, and $44.
+
+3
+00:00:04,957 --> 00:00:06,048
+Which one sold the most?
+
+4
+00:00:06,048 --> 00:00:07,285
+The $39 one.
+
+5
+00:00:07,476 --> 00:00:09,601
+Even more than the cheaper $34.
+
+6
+00:00:09,601 --> 00:00:11,627
+This was a real field experiment.
+
+7
+00:00:11,702 --> 00:00:14,082
+By economists at Chicago and MIT.
+
+8
+00:00:14,082 --> 00:00:16,636
+A price ending in 9 says deal.
+
+9
+00:00:16,636 --> 00:00:19,121
+That's why so many prices end in 99.
+
+10
+00:00:19,121 --> 00:00:21,867
+$3.99 feels like three, not four.
+
+11
+00:00:21,942 --> 00:00:23,358
+Your brain rounds down.
+
+12
+00:00:23,358 --> 00:00:24,334
+Stores know it.
+
+13
+00:00:24,334 --> 00:00:25,989
+Full video on the channel.

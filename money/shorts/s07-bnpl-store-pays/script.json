@@ -1,0 +1,178 @@
+{
+ "title": "Pay in 4 at 0%? The Store Pays 2.5%",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "sfx": {
+  "whoosh": [
+   6.92,
+   13.85,
+   18.46,
+   25.38,
+   27.69
+  ],
+  "cash_register": [
+   [
+    4.82,
+    0.6
+   ]
+  ],
+  "ding": [
+   27.69
+  ],
+  "card_tap": [
+   [
+    9.23,
+    0.7
+   ]
+  ]
+ },
+ "lines": [
+  {
+   "caption": "Pay in four. Zero percent interest.",
+   "at": [
+    0.0,
+    2.31
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "So who pays for it?",
+   "at": [
+    2.31,
+    4.62
+   ]
+  },
+  {
+   "caption": "Not you. The store.",
+   "at": [
+    4.62,
+    6.92
+   ]
+  },
+  {
+   "caption": "Say you buy a $120 jacket.",
+   "at": [
+    6.92,
+    9.23
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "The app pays the store right away.",
+   "at": [
+    9.23,
+    11.54
+   ]
+  },
+  {
+   "caption": "But it keeps a slice first.",
+   "at": [
+    11.54,
+    13.85
+   ]
+  },
+  {
+   "caption": "About 2.5% on average, says the CFPB.",
+   "at": [
+    13.85,
+    16.15
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "So the store gets about $117.",
+   "at": [
+    16.15,
+    18.46
+   ]
+  },
+  {
+   "caption": "Why would a store agree?",
+   "at": [
+    18.46,
+    20.77
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "Because 4 small payments feel easier.",
+   "at": [
+    20.77,
+    23.08
+   ]
+  },
+  {
+   "caption": "More people buy. Bigger baskets.",
+   "at": [
+    23.08,
+    25.38
+   ]
+  },
+  {
+   "caption": "Your 0% is the store's cost.",
+   "at": [
+    25.38,
+    27.69
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "Full video on the channel.",
+   "at": [
+    27.69,
+    30.0
+   ],
+   "scene_start": true
+  }
+ ],
+ "en": {
+  "title": "Pay in 4 at 0%? The Store Pays 2.5%",
+  "voice": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_multilingual_v2",
+  "rate": "+0%",
+  "lines": [
+   {
+    "caption": "Pay in four. Zero percent interest."
+   },
+   {
+    "caption": "So who pays for it?"
+   },
+   {
+    "caption": "Not you. The store."
+   },
+   {
+    "caption": "Say you buy a $120 jacket."
+   },
+   {
+    "caption": "The app pays the store right away."
+   },
+   {
+    "caption": "But it keeps a slice first."
+   },
+   {
+    "caption": "About 2.5% on average, says the CFPB."
+   },
+   {
+    "caption": "So the store gets about $117."
+   },
+   {
+    "caption": "Why would a store agree?"
+   },
+   {
+    "caption": "Because 4 small payments feel easier."
+   },
+   {
+    "caption": "More people buy. Bigger baskets."
+   },
+   {
+    "caption": "Your 0% is the store's cost."
+   },
+   {
+    "caption": "Full video on the channel."
+   }
+  ]
+ }
+}

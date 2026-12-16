@@ -1,0 +1,178 @@
+{
+ "title": "Grocery Stores Keep $1.70 of Every $100",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "sfx": {
+  "whoosh": [
+   4.62,
+   11.54,
+   18.46,
+   23.08,
+   27.69
+  ],
+  "cash_register": [
+   [
+    4.82,
+    0.6
+   ]
+  ],
+  "ding": [
+   27.69
+  ],
+  "coins_drop": [
+   [
+    0.3,
+    0.6
+   ]
+  ]
+ },
+ "lines": [
+  {
+   "caption": "You spend $100 at the supermarket.",
+   "at": [
+    0.0,
+    2.31
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "How much does the store keep?",
+   "at": [
+    2.31,
+    4.62
+   ]
+  },
+  {
+   "caption": "About $1.70.",
+   "at": [
+    4.62,
+    6.92
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "That's the 2024 average for US food retailers.",
+   "at": [
+    6.92,
+    9.23
+   ]
+  },
+  {
+   "caption": "Everything else pays for rent, staff and food.",
+   "at": [
+    9.23,
+    11.54
+   ]
+  },
+  {
+   "caption": "So how do they win?",
+   "at": [
+    11.54,
+    13.85
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "Brands pay for shelf space.",
+   "at": [
+    13.85,
+    16.15
+   ]
+  },
+  {
+   "caption": "Store brands earn a bigger slice.",
+   "at": [
+    16.15,
+    18.46
+   ]
+  },
+  {
+   "caption": "And now, ads.",
+   "at": [
+    18.46,
+    20.77
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "Walmart's ad business hit $4.4 billion.",
+   "at": [
+    20.77,
+    23.08
+   ]
+  },
+  {
+   "caption": "The profit isn't the food.",
+   "at": [
+    23.08,
+    25.38
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "It's everything around it.",
+   "at": [
+    25.38,
+    27.69
+   ]
+  },
+  {
+   "caption": "Full video on the channel.",
+   "at": [
+    27.69,
+    30.0
+   ],
+   "scene_start": true
+  }
+ ],
+ "en": {
+  "title": "Grocery Stores Keep $1.70 of Every $100",
+  "voice": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_multilingual_v2",
+  "rate": "+0%",
+  "lines": [
+   {
+    "caption": "You spend $100 at the supermarket."
+   },
+   {
+    "caption": "How much does the store keep?"
+   },
+   {
+    "caption": "About $1.70."
+   },
+   {
+    "caption": "That's the 2024 average for US food retailers."
+   },
+   {
+    "caption": "Everything else pays for rent, staff and food."
+   },
+   {
+    "caption": "So how do they win?"
+   },
+   {
+    "caption": "Brands pay for shelf space."
+   },
+   {
+    "caption": "Store brands earn a bigger slice."
+   },
+   {
+    "caption": "And now, ads."
+   },
+   {
+    "caption": "Walmart's ad business hit $4.4 billion."
+   },
+   {
+    "caption": "The profit isn't the food."
+   },
+   {
+    "caption": "It's everything around it."
+   },
+   {
+    "caption": "Full video on the channel."
+   }
+  ]
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "title": "Why a $39 Dress Outsold the $34 One",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "sfx": {
+  "whoosh": [
+   6.92,
+   11.54,
+   16.15,
+   23.08,
+   27.69
+  ],
+  "cash_register": [
+   [
+    4.82,
+    0.6
+   ]
+  ],
+  "ding": [
+   27.69
+  ],
+  "paper": [
+   [
+    0.2,
+    0.5
+   ]
+  ]
+ },
+ "lines": [
+  {
+   "caption": "Same dress. Three prices.",
+   "at": [
+    0.0,
+    2.31
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "$34, $39, and $44.",
+   "at": [
+    2.31,
+    4.62
+   ]
+  },
+  {
+   "caption": "Which one sold the most?",
+   "at": [
+    4.62,
+    6.92
+   ]
+  },
+  {
+   "caption": "The $39 one.",
+   "at": [
+    6.92,
+    9.23
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "Even more than the cheaper $34.",
+   "at": [
+    9.23,
+    11.54
+   ]
+  },
+  {
+   "caption": "This was a real field experiment.",
+   "at": [
+    11.54,
+    13.85
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "By economists at Chicago and MIT.",
+   "at": [
+    13.85,
+    16.15
+   ]
+  },
+  {
+   "caption": "A price ending in 9 says deal.",
+   "at": [
+    16.15,
+    18.46
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "That's why so many prices end in 99.",
+   "at": [
+    18.46,
+    20.77
+   ]
+  },
+  {
+   "caption": "$3.99 feels like three, not four.",
+   "at": [
+    20.77,
+    23.08
+   ]
+  },
+  {
+   "caption": "Your brain rounds down.",
+   "at": [
+    23.08,
+    25.38
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "Stores know it.",
+   "at": [
+    25.38,
+    27.69
+   ]
+  },
+  {
+   "caption": "Full video on the channel.",
+   "at": [
+    27.69,
+    30.0
+   ],
+   "scene_start": true
+  }
+ ],
+ "en": {
+  "title": "Why a $39 Dress Outsold the $34 One",
+  "voice": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_multilingual_v2",
+  "rate": "+0%",
+  "lines": [
+   {
+    "caption": "Same dress. Three prices."
+   },
+   {
+    "caption": "$34, $39, and $44."
+   },
+   {
+    "caption": "Which one sold the most?"
+   },
+   {
+    "caption": "The $39 one."
+   },
+   {
+    "caption": "Even more than the cheaper $34."
+   },
+   {
+    "caption": "This was a real field experiment."
+   },
+   {
+    "caption": "By economists at Chicago and MIT."
+   },
+   {
+    "caption": "A price ending in 9 says deal."
+   },
+   {
+    "caption": "That's why so many prices end in 99."
+   },
+   {
+    "caption": "$3.99 feels like three, not four."
+   },
+   {
+    "caption": "Your brain rounds down."
+   },
+   {
+    "caption": "Stores know it."
+   },
+   {
+    "caption": "Full video on the channel."
+   }
+  ]
+ }
+}
