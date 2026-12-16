@@ -1,0 +1,77 @@
+{
+ "ar": {
+  "title": "لماذا تصفر أوراق الشجر؟ 3 ألوان مخبأة",
+  "cover_text": "سر الخريف!",
+  "description": "لماذا تتغير ألوان أوراق الشجر في الخريف؟ كل ورقة خضراء فيها أصفر وبرتقالي طوال الصيف، لكن الكلوروفيل الأخضر يغطيهما. حين تطول الليالي تتوقف الشجرة عن صنع الأخضر فيظهر الأصفر.\nأما الأحمر فيتكون جديدًا من السكر في الأيام المشمسة والليالي الباردة.\n\n#علوم #نبات #shorts",
+  "tags": [
+   "لماذا تصفر أوراق الشجر",
+   "ألوان الخريف",
+   "أوراق الشجر",
+   "الكلوروفيل",
+   "الخريف",
+   "لماذا تتغير ألوان الأوراق",
+   "نبات",
+   "أحياء",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "وش أجمل لون شفته في أوراق الشجر؟ 🍂👇"
+ },
+ "en": {
+  "title": "Why Leaves Turn Yellow: 3 Hidden Colours",
+  "cover_text": "Autumn's secret!",
+  "description": "Why do leaves change colour in autumn? Every green leaf already holds yellow and orange pigments all summer, hidden under green chlorophyll. When nights grow longer, the tree stops making chlorophyll, and the yellow shows through.\nReds are made fresh from trapped sugar on sunny days and cool nights.\n\n#science #nature #shorts",
+  "tags": [
+   "why do leaves change color",
+   "fall leaves",
+   "autumn colors",
+   "chlorophyll",
+   "carotenoids",
+   "anthocyanins",
+   "leaf color",
+   "biology",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "What's the most beautiful leaf colour you've seen? 🍂👇"
+ },
+ "hooks": [
+  {
+   "ar": "تشوفها لونها أخضر، بس كل ورقة فيها ثلاث ألوان! طيب وين الباقي؟",
+   "en": "You never see it, but every green leaf hides 3 colours.",
+   "score": 57,
+   "used": true
+  },
+  {
+   "en": "You see green, but every leaf hides 3 colours. Why?",
+   "score": 56
+  },
+  {
+   "en": "Why does your tree hide 3 colours until autumn?",
+   "score": 56
+  },
+  {
+   "en": "Every green leaf hides 3 colours. You only see one.",
+   "score": 42
+  },
+  {
+   "en": "Autumn doesn't paint leaves yellow. It erases the green.",
+   "score": 34
+  }
+ ],
+ "test": "New test: plant biology (a subject area the channel has not tried), 'hidden inside' hook.",
+ "facts": [
+  {
+   "claim": "Chlorophyll (green) makes food from sunlight and masks the yellow/orange carotenoids, which are present all growing season",
+   "source": "USDA Forest Service, Science of Fall Colors; Harvard Forest"
+  },
+  {
+   "claim": "As nights lengthen in autumn, chlorophyll production slows and it breaks down, so yellow and orange show",
+   "source": "USDA Forest Service"
+  },
+  {
+   "claim": "Most reds (anthocyanins) are made in autumn from sugars trapped in the leaf; sunny days and cool nights favour them",
+   "source": "USDA Forest Service"
+  }
+ ]
+}

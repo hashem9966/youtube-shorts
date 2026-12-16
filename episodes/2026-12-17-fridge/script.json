@@ -1,0 +1,279 @@
+{
+ "title": "كيف تبرد الثلاجة أكلك؟ السر في 4 درجات",
+ "voice": "elevenlabs",
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "seed": 7,
+ "rate": "+5%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "داخل ثلاجتك أربع درجات",
+   "tts": "داخِلَ ثلاجتك، أربع درجات،",
+   "at": [
+    0.2,
+    1.5
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "وظهرها دافي!",
+   "tts": "وظهرها، دافي!",
+   "at": [
+    1.5,
+    2.9
+   ]
+  },
+  {
+   "caption": "طيب ليش؟",
+   "tts": "طيب، ليش؟",
+   "at": [
+    2.9,
+    4.2
+   ]
+  },
+  {
+   "caption": "الثلاجة ما تصنع برد",
+   "tts": "الثلاجة، ما تصنع برد،",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "هي تنقل الحرارة لبرا",
+   "tts": "هي تنقل الحرارة، لبرّا،",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "بسائل يلف في أنابيب",
+   "tts": "بسائل، يلفّ في أنابيب.",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "جوا الثلاجة السائل يتبخر",
+   "tts": "جوّا الثلاجة، السائل يتبخّر،",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "والتبخر يسحب حرارة أكلك",
+   "tts": "والتبخّر، يسحب حرارة أكلك،",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "مثل العرق لما ينشف عليك",
+   "tts": "مثل العرق، لمّا ينشف عليك.",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "بعدين الضاغط يكبس البخار",
+   "tts": "بعدين، الضاغط يكبس البخار،",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فيسخن أكثر من هوا المطبخ",
+   "tts": "فيسخن، أكثر من هوا المطبخ.",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "وورا الثلاجة يطلع الحرارة",
+   "tts": "وورا الثلاجة، يطلّع الحرارة،",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "ويرجع سائل ويبرد من جديد",
+   "tts": "ويرجع سائل، ويبرد من جديد،",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "ويعيد اللفة طول اليوم",
+   "tts": "ويعيد اللفّة، طول اليوم.",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "دفا ظهرها هو نفسه حرارة أكلك!",
+   "tts": "يعني دفا ظهرها، هو نفسه حرارة أكلك!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "fridge_door": [
+   [
+    0.2,
+    0.7
+   ]
+  ],
+  "fridge_compressor": [
+   [
+    1.6,
+    0.5
+   ],
+   [
+    17.1,
+    0.7
+   ]
+  ],
+  "pop": [
+   [
+    2.95,
+    0.6
+   ],
+   [
+    28.6,
+    0.5
+   ]
+  ],
+  "slide": [
+   [
+    6.5,
+    0.4
+   ]
+  ],
+  "boil": [
+   [
+    10.8,
+    0.4
+   ]
+  ],
+  "air_hiss": [
+   [
+    12.7,
+    0.5
+   ]
+  ],
+  "water_drop": [
+   [
+    14.7,
+    0.5
+   ]
+  ],
+  "metal_clank": [
+   [
+    17.4,
+    0.4
+   ]
+  ],
+  "sizzle": [
+   [
+    19.0,
+    0.35
+   ]
+  ],
+  "room_hum": [
+   [
+    23.2,
+    0.4
+   ]
+  ],
+  "water_pour": [
+   [
+    25.0,
+    0.35
+   ]
+  ],
+  "ding": [
+   [
+    27.0,
+    0.5
+   ]
+  ]
+ },
+ "en": {
+  "title": "How a Fridge Keeps Food at 4 Degrees",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "Inside your fridge: 4 degrees."
+   },
+   {
+    "caption": "But the back is warm!"
+   },
+   {
+    "caption": "Why?"
+   },
+   {
+    "caption": "A fridge doesn't make cold."
+   },
+   {
+    "caption": "It moves heat outside,"
+   },
+   {
+    "caption": "with a fluid looping through tubes."
+   },
+   {
+    "caption": "Inside, the fluid evaporates,"
+   },
+   {
+    "caption": "pulling the heat out of your food,"
+   },
+   {
+    "caption": "like sweat drying on your skin."
+   },
+   {
+    "caption": "Then the compressor squeezes the vapor,"
+   },
+   {
+    "caption": "until it's hotter than your kitchen."
+   },
+   {
+    "caption": "Coils at the back dump that heat,"
+   },
+   {
+    "caption": "then it turns liquid and cold again,"
+   },
+   {
+    "caption": "looping all day long."
+   },
+   {
+    "caption": "That warm back is your food's heat!"
+   }
+  ]
+ }
+}

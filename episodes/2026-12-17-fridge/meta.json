@@ -1,0 +1,81 @@
+{
+ "ar": {
+  "title": "كيف تبرد الثلاجة أكلك؟ السر في 4 درجات",
+  "cover_text": "ظهرها دافي!",
+  "description": "كيف تبرد الثلاجة الطعام؟ الثلاجة لا تصنع البرد، بل تنقل حرارة أكلك إلى خارجها. سائل يتبخر داخلها فيسحب الحرارة، ثم يكبسه الضاغط فيسخن، وتخرج الحرارة من الأنابيب خلفها.\nلهذا تكون الثلاجة من الداخل حوالي 4 درجات، وظهرها دافئ.\n\n#علوم #فيزياء #shorts",
+  "tags": [
+   "كيف تعمل الثلاجة",
+   "كيف تبرد الثلاجة",
+   "الثلاجة",
+   "التبريد",
+   "التبخر",
+   "الضاغط",
+   "لماذا ظهر الثلاجة ساخن",
+   "فيزياء",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "حط يدك ورا ثلاجتك وقل لنا: دافية ولا لا؟ 🧊👇"
+ },
+ "en": {
+  "title": "How a Fridge Keeps Food at 4 Degrees",
+  "cover_text": "Warm back?!",
+  "description": "How does a fridge keep food cold? It doesn't make cold: it moves heat out. A fluid evaporates inside and pulls heat from your food, the compressor squeezes the vapor until it is hotter than the room, and coils at the back release that heat.\nThat's why the inside sits around 4°C while the back feels warm.\n\n#science #physics #shorts",
+  "tags": [
+   "how does a fridge work",
+   "how refrigerators work",
+   "refrigerator",
+   "refrigeration cycle",
+   "evaporation",
+   "compressor",
+   "why is the back of my fridge warm",
+   "physics",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "Go touch the back of your fridge: warm or not? 🧊👇"
+ },
+ "hooks": [
+  {
+   "ar": "داخل ثلاجتك أربع درجات، وظهرها دافي! طيب ليش؟",
+   "en": "Inside your fridge it's 4 degrees, but the back is warm. Why?",
+   "score": 56,
+   "used": true
+  },
+  {
+   "en": "A fridge never makes cold, so how is it 4 degrees inside?",
+   "score": 46
+  },
+  {
+   "en": "Your fridge is a heat pump hiding in your kitchen.",
+   "score": 42
+  },
+  {
+   "en": "Your fridge doesn't make cold. It moves heat out.",
+   "score": 40
+  },
+  {
+   "en": "Touch the back of your fridge: it's warm. That's the cold leaving.",
+   "score": 40
+  }
+ ],
+ "test": "Strong pattern: everyday object at home (like the thermos and oil videos), number in the hook.",
+ "facts": [
+  {
+   "claim": "A fridge moves heat: refrigerant evaporates in the evaporator inside and absorbs heat from the food",
+   "source": "Danfoss, How a refrigerator works; Penn State EGEE 102, 6.4 Refrigerators"
+  },
+  {
+   "claim": "The compressor squeezes the vapor, raising its pressure and temperature; condenser coils outside the cabinet release the heat to room air; after the expansion device it is cold liquid again",
+   "source": "Danfoss; iFixit, How a Refrigerator Works"
+  },
+  {
+   "claim": "Home fridges should be at or below about 4°C (40°F)",
+   "source": "US FDA consumer guidance"
+  },
+  {
+   "claim": "Evaporating sweat cools the skin (same principle: evaporation absorbs heat)",
+   "source": "Standard physics; Penn State EGEE 102"
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "title": "لماذا تصفر أوراق الشجر؟ 3 ألوان مخبأة",
+ "voice": "elevenlabs",
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "seed": 7,
+ "rate": "+5%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "تشوفها لونها أخضر",
+   "tts": "تشوفها، لونها أخضر،",
+   "at": [
+    0.2,
+    1.5
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "بس كل ورقة فيها ثلاث ألوان!",
+   "tts": "بس كل ورقة، فيها ثلاث ألوان!",
+   "at": [
+    1.5,
+    2.9
+   ]
+  },
+  {
+   "caption": "طيب وين الباقي؟",
+   "tts": "طيب، وين الباقي؟",
+   "at": [
+    2.9,
+    4.2
+   ]
+  },
+  {
+   "caption": "الأخضر صبغة اسمها كلوروفيل",
+   "tts": "الأخضر، صبغة اسمها كلوروفيل،",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "تصنع أكل الشجرة من الشمس",
+   "tts": "تصنع أكل الشجرة، من الشمس،",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "وهي كثيرة مرة فتغطي الكل",
+   "tts": "وهي كثيرة مرّة، فتغطّي الكل.",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "تحتها أصفر وبرتقالي مخبيين",
+   "tts": "تحتها، أصفر وبرتقالي، مخبّيين،",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "موجودين طول الصيف",
+   "tts": "موجودين، طول الصيف.",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "لما تطول الليالي في الخريف",
+   "tts": "لمّا تطول الليالي، في الخريف،",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "الشجرة توقف تصنع الأخضر",
+   "tts": "الشجرة، توقّف تصنع الأخضر،",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "والأخضر يتكسر شوي شوي",
+   "tts": "والأخضر، يتكسّر شوي شوي،",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "فيبان الأصفر اللي كان مخبى!",
+   "tts": "فيبان الأصفر، اللي كان مخبّى!",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "والأحمر؟ يتكون جديد من السكر",
+   "tts": "والأحمر؟ يتكوّن جديد، من السكّر،",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "في أيام شمس وليل بارد",
+   "tts": "في أيام شمس، وليل بارد.",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "الخريف ما يلون الورقة يكشفها!",
+   "tts": "يعني الخريف، ما يلوّن الورقة، يكشفها!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "leaves_rustle": [
+   [
+    0.2,
+    0.6
+   ],
+   [
+    17.1,
+    0.4
+   ],
+   [
+    27.0,
+    0.6
+   ]
+  ],
+  "wind": [
+   [
+    0.4,
+    0.3
+   ],
+   [
+    23.2,
+    0.3
+   ]
+  ],
+  "magic_shimmer": [
+   [
+    1.6,
+    0.6
+   ],
+   [
+    20.9,
+    0.5
+   ]
+  ],
+  "pop": [
+   [
+    2.95,
+    0.6
+   ]
+  ],
+  "swell_reveal": [
+   [
+    4.5,
+    0.4
+   ]
+  ],
+  "slide": [
+   [
+    10.7,
+    0.4
+   ]
+  ],
+  "tick": [
+   [
+    17.1,
+    0.4
+   ]
+  ],
+  "stretch": [
+   [
+    18.9,
+    0.4
+   ]
+  ],
+  "ding": [
+   [
+    20.9,
+    0.4
+   ]
+  ],
+  "bubbles": [
+   [
+    23.3,
+    0.4
+   ]
+  ],
+  "glass_clink": [
+   [
+    23.6,
+    0.3
+   ]
+  ]
+ },
+ "en": {
+  "title": "Why Leaves Turn Yellow: 3 Hidden Colours",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+5%",
+  "lines": [
+   {
+    "caption": "You see it green,"
+   },
+   {
+    "caption": "but every leaf holds 3 colours!"
+   },
+   {
+    "caption": "So where are the others?"
+   },
+   {
+    "caption": "The green is chlorophyll,"
+   },
+   {
+    "caption": "which makes food from sunlight,"
+   },
+   {
+    "caption": "and there's so much it hides everything."
+   },
+   {
+    "caption": "Underneath, yellow and orange hide,"
+   },
+   {
+    "caption": "there all summer long."
+   },
+   {
+    "caption": "When autumn nights grow longer,"
+   },
+   {
+    "caption": "the tree stops making green,"
+   },
+   {
+    "caption": "and the green slowly breaks down."
+   },
+   {
+    "caption": "Out comes the hidden yellow!"
+   },
+   {
+    "caption": "And red? It's made fresh from sugar,"
+   },
+   {
+    "caption": "on sunny days and cold nights."
+   },
+   {
+    "caption": "Autumn doesn't paint leaves, it reveals them!"
+   }
+  ]
+ }
+}

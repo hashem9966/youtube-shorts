@@ -266,5 +266,17 @@
 "bills_count": [
 "crisp paper banknotes being counted quickly by hand",
 2.0
+],
+"fridge_door": [
+"refrigerator door opening with rubber seal suction pop then closing thud, kitchen",
+2.0
+],
+"fridge_compressor": [
+"refrigerator compressor starting up and humming, low mechanical buzz",
+3.0
+],
+"leaves_rustle": [
+"dry autumn leaves rustling and falling in a gentle breeze",
+3.0
 ]
 }
