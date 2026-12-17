@@ -97,6 +97,10 @@
 | 2026-12-17 | الثلاجة (إنجليزي) | How a Fridge Keeps Food at 4 Degrees | episodes/2026-12-17-fridge/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=6397028438930376267 | مجدول 17/12 15:30 |
 | 2026-12-17 | أوراق الخريف (عربي) | لماذا تصفر أوراق الشجر؟ 3 ألوان مخبأة | episodes/2026-12-17-autumn-leaves/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=642912297758314279 | مجدول 17/12 18:00 |
 | 2026-12-17 | أوراق الخريف (إنجليزي) | Why Leaves Turn Yellow: 3 Hidden Colours | episodes/2026-12-17-autumn-leaves/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-9136111786065441130 | مجدول 17/12 21:00 |
+| 2026-12-18 | سماعات إلغاء الضوضاء (عربي) | كيف تلغي السماعة الضوضاء؟ موجة مقلوبة 180 درجة | episodes/2026-12-18-noise-cancel/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-879765594099005121 | مجدول 18/12 13:00 |
+| 2026-12-18 | سماعات إلغاء الضوضاء (إنجليزي) | How Noise-Cancelling Works: a 180° Flipped Wave | episodes/2026-12-18-noise-cancel/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-6447398152807496001 | مجدول 18/12 15:30 |
+| 2026-12-18 | دوران الأعاصير (عربي) | الأعاصير نادرة في 500 كم حول خط الاستواء. لماذا؟ | episodes/2026-12-18-hurricane-spin/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-6926069019803827762 | مجدول 18/12 18:00 |
+| 2026-12-18 | دوران الأعاصير (إنجليزي) | Why Hurricanes Spin Counterclockwise | episodes/2026-12-18-hurricane-spin/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-104235851646680765 | مجدول 18/12 21:00 |
 
 ## أرقام القناة اليومية
 | التاريخ | المشتركين | مشاهدات ٢٤ ساعة | مشاهدات ٧ أيام | أفضل فيديو | ملاحظة |
@@ -129,6 +133,7 @@
 | 2026-12-14 | 32 (+1) | غير متاح في Metricool | غير متاح | — | منشورات اليوم (الترمس والسمكة) PENDING. |
 | 2026-12-15 | 32 (+0) | غير متاح في Metricool | غير متاح | — | منشورات اليوم (العجين والغيمة) PENDING. آخر يوم في content-plan؛ صوت ElevenLabs. |
 | 2026-12-16 | 33 (+1) | غير متاح في Metricool | غير متاح | — | منشورات اليوم (النجوم والنحلة) PENDING. أول يوم بعد content-plan: مواضيع من topics.md. |
+| 2026-12-17 | 33 (+0) | غير متاح في Metricool | غير متاح | — | منشورات اليوم (الثلاجة والأوراق) PENDING. |
 
 ## مراجعة الجمعة 2026-12-04
 - **البيانات:** القناة عمرها 12 يومًا، وفيها حوالي 40 فيديو منشور (عربي وإنجليزي). المشتركون ارتفعوا من 7 (27/11) إلى 17. Metricool ما زال لا يعطي مشاهدات ولا مدة مشاهدة لأي فيديو (YTVP فارغة)، فلا يمكن ترتيب المواضيع أو الخطافات بالأرقام.
