@@ -1,0 +1,324 @@
+{
+ "title": "Why Countries Can't Just Print More Money",
+ "voice": "en-US-AndrewNeural",
+ "rate": "-6%",
+ "beats": [
+  {
+   "visual": "hook",
+   "chapter": "",
+   "sfx": [
+    [
+     "printing_press",
+     1,
+     0.5
+    ],
+    [
+     "impact",
+     4,
+     0.5
+    ]
+   ],
+   "lines": [
+    "If a government is short of money, why doesn't it just print more?",
+    "It owns the printing presses. Paper and ink are cheap.",
+    "Pay every debt, build every road, send every family a check.",
+    "Some countries actually tried it.",
+    "In one of them, prices doubled about every fifteen hours.",
+    "In another, the government printed a single note worth one hundred trillion dollars, and it still couldn't buy much.",
+    "So let's see what really happens when a country prints money, and why even the US is careful about it."
+   ]
+  },
+  {
+   "visual": "idea",
+   "chapter": "The tempting idea",
+   "sfx": [
+    [
+     "bills_count",
+     2,
+     0.5
+    ]
+   ],
+   "lines": [
+    "First, the tempting part.",
+    "A government that prints money can pay its bills without raising taxes and without borrowing.",
+    "Nobody has to vote for a tax increase. Nobody has to find a lender.",
+    "For a politician facing an election or a war, that is a very attractive button.",
+    "And for a short while, it even seems to work.",
+    "The new money arrives, people spend it, and shops get busier.",
+    "The problem shows up a little later, and it shows up in prices.",
+    "Think of it like a hidden tax.",
+    "Nobody sends you a bill, but the money in your wallet quietly buys less than it did last month."
+   ]
+  },
+  {
+   "visual": "auction",
+   "chapter": "More money, same stuff",
+   "sfx": [
+    [
+     "ding",
+     3,
+     0.4
+    ],
+    [
+     "coins_drop",
+     5,
+     0.5
+    ]
+   ],
+   "lines": [
+    "Here is the simplest way to see it.",
+    "Imagine a small island with one hundred loaves of bread and one hundred dollars.",
+    "Roughly speaking, a loaf costs one dollar.",
+    "Now the island's government prints another one hundred dollars, and hands it out.",
+    "There is still only one hundred loaves. Nobody baked anything new.",
+    "But everyone now has twice as much money to bid with.",
+    "So bakers raise prices, and soon a loaf costs about two dollars.",
+    "Nobody is richer. The money simply buys less.",
+    "Economists sum this up as too much money chasing too few goods.",
+    "Printing money doesn't make more bread, cars or houses. It only makes more claims on the same stuff.",
+    "Real economies are messier than an island, of course.",
+    "If an economy is growing and making more things, some new money can be absorbed without pushing prices up.",
+    "The trouble starts when money grows much faster than the things it can buy."
+   ]
+  },
+  {
+   "visual": "germany",
+   "chapter": "Germany, 1923",
+   "sfx": [
+    [
+     "paper",
+     2,
+     0.5
+    ],
+    [
+     "printing_press",
+     4,
+     0.4
+    ]
+   ],
+   "lines": [
+    "Now the real world, starting with Germany after the First World War.",
+    "The government owed huge war debts and reparations, and it leaned on the printing press to pay its way.",
+    "In 1923, prices ran completely out of control.",
+    "By November that year, one US dollar was worth about four point two trillion German marks.",
+    "Workers were paid once, then twice a day, and rushed to spend their wages before prices rose again.",
+    "Savings that families had built over a lifetime became almost worthless.",
+    "The episode only ended when Germany replaced the old mark with a new currency and stopped the presses.",
+    "The middle class was hit hardest, because their wealth sat in savings and bonds.",
+    "People who owned land, factories or foreign currency did much better.",
+    "That's a pattern you'll see in every case: hyperinflation quietly moves wealth from savers to those who own real things."
+   ]
+  },
+  {
+   "visual": "hungary",
+   "chapter": "Hungary: every 15 hours",
+   "sfx": [
+    [
+     "tick",
+     2,
+     0.5
+    ]
+   ],
+   "lines": [
+    "Germany is the famous case. It is not the worst one.",
+    "That record belongs to Hungary, just after the Second World War.",
+    "At the peak, in July 1946, prices doubled about every fifteen hours.",
+    "Think about that. Something that cost one coin at breakfast cost two by the next morning.",
+    "Hungary ended up printing a note for one hundred quintillion pengő. That's a one with twenty zeros.",
+    "Weeks later, the pengő was gone and a brand new currency, the forint, took its place.",
+    "The forint worked because the new money came with strict limits on how much could be created.",
+    "That is the part that actually ends a hyperinflation: not a new name on the notes, but trust that the printing has stopped."
+   ]
+  },
+  {
+   "visual": "zimbabwe",
+   "chapter": "Zimbabwe's 100 trillion note",
+   "sfx": [
+    [
+     "cash_register",
+     3,
+     0.4
+    ]
+   ],
+   "lines": [
+    "In our own century, Zimbabwe went through the same thing.",
+    "By 2008 the central bank was printing money to cover government spending, and prices exploded.",
+    "Economist Steve Hanke estimated that in November 2008, monthly inflation reached about seventy nine point six billion percent.",
+    "That's an estimate, because Zimbabwe had stopped publishing most official data.",
+    "In January 2009 the central bank issued a one hundred trillion dollar note.",
+    "By April 2009, the country had effectively given up on its own currency, and people used US dollars and South African rand instead.",
+    "Shops priced goods in US dollars, and Zimbabwe's own notes ended up as souvenirs sold to tourists.",
+    "When a country's own people refuse its money, that's the clearest sign the printing went too far."
+   ]
+  },
+  {
+   "visual": "venezuela",
+   "chapter": "Venezuela",
+   "sfx": [
+    [
+     "impact",
+     2,
+     0.4
+    ]
+   ],
+   "lines": [
+    "Venezuela is the most recent big case.",
+    "After oil revenue collapsed, the government relied more and more on its central bank to fund spending.",
+    "Venezuela's own central bank later reported inflation of about one hundred thirty thousand percent for 2018.",
+    "The IMF's estimate for that year was far higher, about one point three seven million percent.",
+    "Either way, millions of people saw their salaries become close to worthless in a single year.",
+    "Many families switched to US dollars for everyday shopping, even without any official decision.",
+    "And millions of Venezuelans left the country in the years that followed."
+   ]
+  },
+  {
+   "visual": "spiral",
+   "chapter": "Why it spirals",
+   "sfx": [
+    [
+     "whoosh_big",
+     3,
+     0.3
+    ]
+   ],
+   "lines": [
+    "So why doesn't it stop at a little inflation? Why does it spiral?",
+    "Because people learn.",
+    "Once prices rise fast, everyone spends their cash immediately, before it loses value.",
+    "That rush of spending pushes prices up even faster.",
+    "Workers demand bigger raises, and shops raise prices in advance.",
+    "Foreign lenders stop accepting the currency, so imports get more expensive too.",
+    "Meanwhile the government's bills keep rising with prices, so it prints even more.",
+    "Each round feeds the next. That loop is what turns inflation into hyperinflation.",
+    "And once trust in a currency breaks, it can take years to win back.",
+    "Economists call this a loss of confidence, and confidence is what gives paper money its value in the first place."
+   ]
+  },
+  {
+   "visual": "fed",
+   "chapter": "Didn't the US just print money?",
+   "sfx": [
+    [
+     "printing_press",
+     1,
+     0.3
+    ],
+    [
+     "ding",
+     4,
+     0.4
+    ]
+   ],
+   "lines": [
+    "Now, you may be thinking: didn't the United States print trillions of dollars in 2020?",
+    "In a way, yes. The Federal Reserve didn't run presses, but it created new money electronically to buy bonds.",
+    "Its balance sheet grew from about four point two trillion dollars before the pandemic to about eight point nine trillion by 2022.",
+    "At the same time, the amount of money in the economy jumped. In February 2021, it was growing almost twenty seven percent a year.",
+    "And then prices followed.",
+    "US inflation hit nine point one percent in the year to June 2022, the highest in about forty years.",
+    "So the lesson held, even for the most powerful currency in the world.",
+    "Part of that inflation also came from supply problems, like blocked shipping and the energy shock of 2022.",
+    "But more money chasing fewer goods was a big part of the story."
+   ]
+  },
+  {
+   "visual": "limits",
+   "chapter": "Why it wasn't Zimbabwe",
+   "sfx": [
+    [
+     "click",
+     1,
+     0.4
+    ]
+   ],
+   "lines": [
+    "But nine percent is not a hyperinflation. So what was different?",
+    "First, the US economy kept producing goods and services, so the extra money had real things to chase.",
+    "Second, the Fed is independent. It doesn't take orders from the government on how much money to create.",
+    "When prices rose, it raised interest rates sharply and started shrinking its balance sheet.",
+    "Third, the whole world wants dollars. Trade, loans and savings everywhere are priced in them.",
+    "Most countries don't have that cushion. If they print too much, there's no global demand to soak it up.",
+    "That is a privilege very few currencies have, and it isn't guaranteed to last forever if it's abused."
+   ]
+  },
+  {
+   "visual": "rules",
+   "chapter": "The real rules",
+   "sfx": [
+    [
+     "pop",
+     2,
+     0.4
+    ]
+   ],
+   "lines": [
+    "So here is the real rule.",
+    "A country can create money. Every modern central bank does.",
+    "But it has to grow roughly in step with what the economy actually makes.",
+    "That's why many central banks, including the Fed, aim for about two percent inflation a year, not zero, and not twenty.",
+    "Governments still pay for things the slow way: taxes and borrowing.",
+    "Printing is the shortcut, and history shows where the shortcut leads.",
+    "The money isn't the wealth. The bread, the houses and the work behind them are.",
+    "So the next time someone says a government should just print more money, you'll know the question to ask:",
+    "more money, to buy what, exactly?"
+   ]
+  },
+  {
+   "visual": "outro",
+   "chapter": "",
+   "sfx": [],
+   "lines": [
+    "Now you know why your government can't just print its way out of trouble.",
+    "If this helped, subscribe to How Money Moves for more videos on where money really comes from.",
+    "This video is for education only and is not financial advice."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Hungary 1946: at the July 1946 peak prices doubled about every 15 hours; highest inflation rate on record; 100 quintillion pengő note; forint introduced 1 August 1946",
+   "source": "Guinness World Records; Magyar Nemzeti Bank, 70 years of the forint",
+   "url": "https://www.guinnessworldrecords.com/world-records/762605-highest-inflation-rate-ever"
+  },
+  {
+   "claim": "Zimbabwe November 2008 monthly inflation estimated at 79.6 billion percent (estimate, official data had stopped)",
+   "source": "Steve Hanke, Johns Hopkins / Cato Institute",
+   "url": "https://magazine.jhu.edu/2009/08/27/what-hyperinflation-looks-like"
+  },
+  {
+   "claim": "Z$100 trillion note issued January 2009; Zimbabwe dollar effectively abandoned 12 April 2009, multi-currency system with US dollar and rand",
+   "source": "Wikipedia, Zimbabwean dollar; NPR 2012",
+   "url": "https://www.npr.org/2012/05/25/153425459/how-crumbling-u-s-dollars-bailed-out-zimbabwe"
+  },
+  {
+   "claim": "Germany November 1923: 1 US dollar = about 4.2 trillion marks",
+   "source": "Deutscher Bundestag, Hyperinflation 1923",
+   "url": "https://www.bundestag.de/parlament/geschichte/100-jahre-weimar/hyperinflation-970722"
+  },
+  {
+   "claim": "Venezuela: central bank reported 130,060% inflation for 2018; IMF estimate about 1.37 million percent",
+   "source": "Bloomberg, CNN (May 2019)",
+   "url": "https://www.cnbc.com/2019/05/30/venezuela-reports-sharp-gdp-contraction-in-rare-release-of-data.html"
+  },
+  {
+   "claim": "Fed balance sheet grew from $4.2 trillion before the pandemic to about $8.9 trillion",
+   "source": "Federal Reserve, Monetary Policy Report Feb 2022",
+   "url": "https://www.federalreserve.gov/monetarypolicy/2022-02-mpr-part2.htm"
+  },
+  {
+   "claim": "M2 grew 26.9% year over year in February 2021",
+   "source": "Federal Reserve Bank of St. Louis",
+   "url": "https://www.stlouisfed.org/en/financial-crisis/data/m2-monetary-aggregate"
+  },
+  {
+   "claim": "US CPI up 9.1% in the 12 months to June 2022, largest since November 1981",
+   "source": "BLS, The Economics Daily",
+   "url": "https://www.bls.gov/opub/ted/2022/consumer-prices-up-9-1-percent-over-the-year-ended-june-2022-largest-increase-in-40-years.htm"
+  },
+  {
+   "claim": "The Fed targets 2% inflation over the longer run",
+   "source": "Federal Reserve FAQ",
+   "url": "https://www.federalreserve.gov/faqs/economy_14400.htm"
+  }
+ ]
+}

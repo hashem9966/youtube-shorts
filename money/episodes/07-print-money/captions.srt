@@ -1,0 +1,399 @@
+1
+00:00:00,600 --> 00:00:03,728
+If a government is short of money, why doesn't it just print more?
+
+2
+00:00:04,048 --> 00:00:07,160
+It owns the printing presses. Paper and ink are cheap.
+
+3
+00:00:07,480 --> 00:00:11,351
+Pay every debt, build every road, send every family a check.
+
+4
+00:00:11,671 --> 00:00:13,281
+Some countries actually tried it.
+
+5
+00:00:13,601 --> 00:00:16,858
+In one of them, prices doubled about every fifteen hours.
+
+6
+00:00:17,178 --> 00:00:23,248
+In another, the government printed a single note worth one hundred trillion dollars, and it still couldn't buy much.
+
+7
+00:00:23,568 --> 00:00:28,615
+So let's see what really happens when a country prints money, and why even the US is careful about it.
+
+8
+00:00:29,515 --> 00:00:31,012
+First, the tempting part.
+
+9
+00:00:31,332 --> 00:00:36,037
+A government that prints money can pay its bills without raising taxes and without borrowing.
+
+10
+00:00:36,357 --> 00:00:40,496
+Nobody has to vote for a tax increase. Nobody has to find a lender.
+
+11
+00:00:40,816 --> 00:00:45,522
+For a politician facing an election or a war, that is a very attractive button.
+
+12
+00:00:45,842 --> 00:00:48,225
+And for a short while, it even seems to work.
+
+13
+00:00:48,545 --> 00:00:52,161
+The new money arrives, people spend it, and shops get busier.
+
+14
+00:00:52,481 --> 00:00:55,873
+The problem shows up a little later, and it shows up in prices.
+
+15
+00:00:56,193 --> 00:00:57,522
+Think of it like a hidden tax.
+
+16
+00:00:57,842 --> 00:01:02,817
+Nobody sends you a bill, but the money in your wallet quietly buys less than it did last month.
+
+17
+00:01:03,717 --> 00:01:05,100
+Here is the simplest way to see it.
+
+18
+00:01:05,420 --> 00:01:09,592
+Imagine a small island with one hundred loaves of bread and one hundred dollars.
+
+19
+00:01:09,912 --> 00:01:12,420
+Roughly speaking, a loaf costs one dollar.
+
+20
+00:01:12,740 --> 00:01:16,584
+Now the island's government prints another one hundred dollars, and hands it out.
+
+21
+00:01:16,904 --> 00:01:20,736
+There is still only one hundred loaves. Nobody baked anything new.
+
+22
+00:01:21,056 --> 00:01:23,668
+But everyone now has twice as much money to bid with.
+
+23
+00:01:23,988 --> 00:01:27,947
+So bakers raise prices, and soon a loaf costs about two dollars.
+
+24
+00:01:28,267 --> 00:01:31,370
+Nobody is richer. The money simply buys less.
+
+25
+00:01:31,690 --> 00:01:35,140
+Economists sum this up as too much money chasing too few goods.
+
+26
+00:01:35,460 --> 00:01:41,209
+Printing money doesn't make more bread, cars or houses. It only makes more claims on the same stuff.
+
+27
+00:01:41,529 --> 00:01:44,385
+Real economies are messier than an island, of course.
+
+28
+00:01:44,705 --> 00:01:50,636
+If an economy is growing and making more things, some new money can be absorbed without pushing prices up.
+
+29
+00:01:50,956 --> 00:01:54,666
+The trouble starts when money grows much faster than the things it can buy.
+
+30
+00:01:55,566 --> 00:01:59,264
+Now the real world, starting with Germany after the First World War.
+
+31
+00:01:59,584 --> 00:02:04,824
+The government owed huge war debts and reparations, and it leaned on the printing press to pay its way.
+
+32
+00:02:05,144 --> 00:02:08,794
+In 1923, prices ran completely out of control.
+
+33
+00:02:09,114 --> 00:02:14,310
+By November that year, one US dollar was worth about four point two trillion German marks.
+
+34
+00:02:14,630 --> 00:02:20,246
+Workers were paid once, then twice a day, and rushed to spend their wages before prices rose again.
+
+35
+00:02:20,566 --> 00:02:24,658
+Savings that families had built over a lifetime became almost worthless.
+
+36
+00:02:24,978 --> 00:02:30,556
+The episode only ended when Germany replaced the old mark with a new currency and stopped the presses.
+
+37
+00:02:30,876 --> 00:02:35,112
+The middle class was hit hardest, because their wealth sat in savings and bonds.
+
+38
+00:02:35,432 --> 00:02:39,523
+People who owned land, factories or foreign currency did much better.
+
+39
+00:02:39,843 --> 00:02:46,501
+That's a pattern you'll see in every case: hyperinflation quietly moves wealth from savers to those who own real things.
+
+40
+00:02:47,401 --> 00:02:50,560
+Germany is the famous case. It is not the worst one.
+
+41
+00:02:50,880 --> 00:02:54,435
+That record belongs to Hungary, just after the Second World War.
+
+42
+00:02:54,755 --> 00:02:59,843
+At the peak, in July 1946, prices doubled about every fifteen hours.
+
+43
+00:03:00,163 --> 00:03:04,883
+Think about that. Something that cost one coin at breakfast cost two by the next morning.
+
+44
+00:03:05,203 --> 00:03:10,670
+Hungary ended up printing a note for one hundred quintillion pengő. That's a one with twenty zeros.
+
+45
+00:03:10,990 --> 00:03:16,422
+Weeks later, the pengő was gone and a brand new currency, the forint, took its place.
+
+46
+00:03:16,742 --> 00:03:21,262
+The forint worked because the new money came with strict limits on how much could be created.
+
+47
+00:03:21,582 --> 00:03:28,114
+That is the part that actually ends a hyperinflation: not a new name on the notes, but trust that the printing has stopped.
+
+48
+00:03:29,014 --> 00:03:31,822
+In our own century, Zimbabwe went through the same thing.
+
+49
+00:03:32,142 --> 00:03:37,489
+By 2008 the central bank was printing money to cover government spending, and prices exploded.
+
+50
+00:03:37,809 --> 00:03:45,388
+Economist Steve Hanke estimated that in November 2008, monthly inflation reached about seventy nine point six billion percent.
+
+51
+00:03:45,708 --> 00:03:50,024
+That's an estimate, because Zimbabwe had stopped publishing most official data.
+
+52
+00:03:50,344 --> 00:03:54,906
+In January 2009 the central bank issued a one hundred trillion dollar note.
+
+53
+00:03:55,226 --> 00:04:03,673
+By April 2009, the country had effectively given up on its own currency, and people used US dollars and South African rand instead.
+
+54
+00:04:03,993 --> 00:04:09,665
+Shops priced goods in US dollars, and Zimbabwe's own notes ended up as souvenirs sold to tourists.
+
+55
+00:04:09,985 --> 00:04:14,690
+When a country's own people refuse its money, that's the clearest sign the printing went too far.
+
+56
+00:04:15,590 --> 00:04:17,962
+Venezuela is the most recent big case.
+
+57
+00:04:18,282 --> 00:04:23,601
+After oil revenue collapsed, the government relied more and more on its central bank to fund spending.
+
+58
+00:04:23,921 --> 00:04:30,666
+Venezuela's own central bank later reported inflation of about one hundred thirty thousand percent for 2018.
+
+59
+00:04:30,986 --> 00:04:36,318
+The IMF's estimate for that year was far higher, about one point three seven million percent.
+
+60
+00:04:36,638 --> 00:04:41,507
+Either way, millions of people saw their salaries become close to worthless in a single year.
+
+61
+00:04:41,827 --> 00:04:46,966
+Many families switched to US dollars for everyday shopping, even without any official decision.
+
+62
+00:04:47,286 --> 00:04:50,783
+And millions of Venezuelans left the country in the years that followed.
+
+63
+00:04:51,683 --> 00:04:55,296
+So why doesn't it stop at a little inflation? Why does it spiral?
+
+64
+00:04:55,616 --> 00:04:56,478
+Because people learn.
+
+65
+00:04:56,798 --> 00:05:02,012
+Once prices rise fast, everyone spends their cash immediately, before it loses value.
+
+66
+00:05:02,332 --> 00:05:05,193
+That rush of spending pushes prices up even faster.
+
+67
+00:05:05,513 --> 00:05:09,276
+Workers demand bigger raises, and shops raise prices in advance.
+
+68
+00:05:09,596 --> 00:05:14,225
+Foreign lenders stop accepting the currency, so imports get more expensive too.
+
+69
+00:05:14,545 --> 00:05:18,895
+Meanwhile the government's bills keep rising with prices, so it prints even more.
+
+70
+00:05:19,215 --> 00:05:23,770
+Each round feeds the next. That loop is what turns inflation into hyperinflation.
+
+71
+00:05:24,090 --> 00:05:27,495
+And once trust in a currency breaks, it can take years to win back.
+
+72
+00:05:27,815 --> 00:05:34,191
+Economists call this a loss of confidence, and confidence is what gives paper money its value in the first place.
+
+73
+00:05:35,091 --> 00:05:40,468
+Now, you may be thinking: didn't the United States print trillions of dollars in 2020?
+
+74
+00:05:40,788 --> 00:05:47,883
+In a way, yes. The Federal Reserve didn't run presses, but it created new money electronically to buy bonds.
+
+75
+00:05:48,203 --> 00:05:55,737
+Its balance sheet grew from about four point two trillion dollars before the pandemic to about eight point nine trillion by 2022.
+
+76
+00:05:56,057 --> 00:06:03,898
+At the same time, the amount of money in the economy jumped. In February 2021, it was growing almost twenty seven percent a year.
+
+77
+00:06:04,218 --> 00:06:05,348
+And then prices followed.
+
+78
+00:06:05,668 --> 00:06:11,615
+US inflation hit nine point one percent in the year to June 2022, the highest in about forty years.
+
+79
+00:06:11,935 --> 00:06:15,695
+So the lesson held, even for the most powerful currency in the world.
+
+80
+00:06:16,015 --> 00:06:22,323
+Part of that inflation also came from supply problems, like blocked shipping and the energy shock of 2022.
+
+81
+00:06:22,643 --> 00:06:25,814
+But more money chasing fewer goods was a big part of the story.
+
+82
+00:06:26,714 --> 00:06:30,145
+But nine percent is not a hyperinflation. So what was different?
+
+83
+00:06:30,465 --> 00:06:36,681
+First, the US economy kept producing goods and services, so the extra money had real things to chase.
+
+84
+00:06:37,001 --> 00:06:42,655
+Second, the Fed is independent. It doesn't take orders from the government on how much money to create.
+
+85
+00:06:42,975 --> 00:06:48,027
+When prices rose, it raised interest rates sharply and started shrinking its balance sheet.
+
+86
+00:06:48,347 --> 00:06:54,163
+Third, the whole world wants dollars. Trade, loans and savings everywhere are priced in them.
+
+87
+00:06:54,483 --> 00:06:59,952
+Most countries don't have that cushion. If they print too much, there's no global demand to soak it up.
+
+88
+00:07:00,272 --> 00:07:05,684
+That is a privilege very few currencies have, and it isn't guaranteed to last forever if it's abused.
+
+89
+00:07:06,584 --> 00:07:07,784
+So here is the real rule.
+
+90
+00:07:08,104 --> 00:07:11,702
+A country can create money. Every modern central bank does.
+
+91
+00:07:12,022 --> 00:07:15,634
+But it has to grow roughly in step with what the economy actually makes.
+
+92
+00:07:15,954 --> 00:07:23,427
+That's why many central banks, including the Fed, aim for about two percent inflation a year, not zero, and not twenty.
+
+93
+00:07:23,747 --> 00:07:27,463
+Governments still pay for things the slow way: taxes and borrowing.
+
+94
+00:07:27,783 --> 00:07:31,467
+Printing is the shortcut, and history shows where the shortcut leads.
+
+95
+00:07:31,787 --> 00:07:36,276
+The money isn't the wealth. The bread, the houses and the work behind them are.
+
+96
+00:07:36,596 --> 00:07:41,177
+So the next time someone says a government should just print more money, you'll know the question to ask:
+
+97
+00:07:41,497 --> 00:07:43,819
+more money, to buy what, exactly?
+
+98
+00:07:44,719 --> 00:07:47,782
+Now you know why your government can't just print its way out of trouble.
+
+99
+00:07:48,102 --> 00:07:52,968
+If this helped, subscribe to How Money Moves for more videos on where money really comes from.
+
+100
+00:07:53,288 --> 00:07:57,064
+This video is for education only and is not financial advice.
