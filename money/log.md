@@ -18,6 +18,7 @@
 | 2026-12-16 21:00 | short | Pay in 4 at 0%? The Store Pays 2.5% | money/shorts/s07-bnpl-store-pays/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=7478030363412678959 | scheduled (PENDING), voice: ElevenLabs Brian |
 | 2026-12-19 21:00 | short | Grocery Stores Keep $1.70 of Every $100 | money/shorts/s08-grocery-pennies/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=2284981691695645154 | scheduled (PENDING), voice: ElevenLabs Brian |
 | 2026-12-20 21:00 | short | Why a $39 Dress Outsold the $34 One | money/shorts/s09-charm-39/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=746569300521732894 | scheduled (PENDING), voice: ElevenLabs Brian |
+| 2026-12-18 22:00 | long | Why Countries Can't Print Money: The $100 Trillion Note | money/episodes/07-print-money/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=-207446645619733702 | scheduled (PENDING), 8.0 min, custom thumbnail sent |
 
 ## Numbers
 | Date | Subscribers | Views (7d) | Watch hours (total) | Notes |
