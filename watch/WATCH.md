@@ -10,7 +10,7 @@ Crypto.com connector (load with ToolSearch "crypto.com candlestick"):
 - `get_book` gives order-book depth if needed.
 
 ## Each run (twice a day: 06:26 and 18:26 Asia/Riyadh; owner's choice 2026-12-17)
-1. **Universe.** Call `get_tickers` once and keep the perpetuals with `volume_value` (24h USD) ≥ 250,000. Crypto.com's futures volumes are much smaller than Binance's; only about 6 perpetuals pass 2M. Skip stablecoins.
+1. **Universe.** Call `get_tickers` once and keep the perpetuals with `volume_value` (24h USD) ≥ 250,000. Crypto.com's futures volumes are much smaller than Binance's; only about 6 perpetuals pass 2M. Skip stablecoins. **Crypto only** (owner's request 2026-12-17): drop perpetuals on US stocks, ETFs, indices or commodities (e.g. NVDA, AMD, MRNA, TSLA, AAPL, SPY, gold or oil). Crypto.com lists tokenized-stock perps next to the crypto ones, and they spike every day at the US market open. If unsure, check `get_instrument` for its type, or skip it.
 2. **Pre-filter.** Rank by |24h change| and by `volume_value`. Take the top 12 movers, plus anything whose 24h change is ≥ 8% up or down.
 3. **Detect a liquidity spike.** For each candidate, get its `1h` candles and compute:
    - Runs are 12 hours apart, so look at each of the last **6 closed** 1h candles, not just the latest.
