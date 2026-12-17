@@ -1,7 +1,7 @@
 # Liquidity watcher: crypto futures alerts
 
 The owner asked for this on 2026-12-17: watch where money (trading volume) is flowing in crypto futures. When liquidity suddenly moves into a coin, analyse it right away, give trade scenarios with targets, and alert the owner's phone.
-Write everything to the owner in short Arabic. This is technical analysis, not financial advice; say so in every alert. Never place trades, and never ask for exchange API keys.
+**Every** message, notification and report goes to the owner in short Arabic, including "nothing found" lines and errors (owner's standing order, 2026-12-17). Coin tickers and numbers can stay as they are. This is technical analysis, not financial advice; say so in every alert. Never place trades, and never ask for exchange API keys.
 
 ## Data
 Crypto.com connector (load with ToolSearch "crypto.com candlestick"):
