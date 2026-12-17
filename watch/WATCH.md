@@ -10,7 +10,12 @@ Crypto.com connector (load with ToolSearch "crypto.com candlestick"):
 - `get_book` gives order-book depth if needed.
 
 ## Each run (twice a day: 06:26 and 18:26 Asia/Riyadh; owner's choice 2026-12-17)
-1. **Universe.** Call `get_tickers` once and keep the perpetuals with `volume_value` (24h USD) ≥ 250,000. Crypto.com's futures volumes are much smaller than Binance's; only about 6 perpetuals pass 2M. Skip stablecoins. **Crypto only** (owner's request 2026-12-17): drop perpetuals on US stocks, ETFs, indices or commodities (e.g. NVDA, AMD, MRNA, TSLA, AAPL, SPY, gold or oil). Crypto.com lists tokenized-stock perps next to the crypto ones, and they spike every day at the US market open. If unsure, check `get_instrument` for its type, or skip it.
+1. **Universe.** Call `get_tickers` once and keep the perpetuals with `volume_value` (24h USD) ≥ 250,000. Crypto.com's futures volumes are much smaller than Binance's; only about 6 perpetuals pass 2M. Skip stablecoins.
+   - **Crypto only, and only coins that Binance USDT-M futures lists** (owner's request 2026-12-17). Crypto.com lists tokenized-stock, index and commodity perps next to the crypto ones (NVDA, AMD, MRNA, TSLA, QQQ, gold, oil…), and they spike every day at the US market open; `get_instrument` has no asset-type field, so use the Binance list instead.
+   - At the start of each run, `python3 watch/binance_coins.py` refreshes `watch/binance-coins.txt`. Binance's own API answers HTTP 451 from this cloud region, so the script falls back to CoinGecko's Binance Futures list, keeping only crypto (entries with a `coin_id` and no `rwa_id`). CoinGecko may rate-limit; the script waits and retries for a few minutes. If both fail, use the committed file and mention its date.
+   - Keep a Crypto.com perp only if its base coin (the name without `USDPERP`) is in that file.
+   - If the file is missing or empty, scan nothing and tell the owner (in Arabic) that the Binance list is missing.
+   - If the refresh changed the file, commit and push it.
 2. **Pre-filter.** Rank by |24h change| and by `volume_value`. Take the top 12 movers, plus anything whose 24h change is ≥ 8% up or down.
 3. **Detect a liquidity spike.** For each candidate, get its `1h` candles and compute:
    - Runs are 12 hours apart, so look at each of the last **6 closed** 1h candles, not just the latest.
