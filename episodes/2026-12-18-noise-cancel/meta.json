@@ -1,0 +1,73 @@
+{
+ "ar": {
+  "title": "كيف تلغي السماعة الضوضاء؟ موجة مقلوبة 180 درجة",
+  "cover_text": "ضجة ضد ضجة",
+  "description": "كيف تعمل سماعات إلغاء الضوضاء؟ مايكروفون صغير خارج السماعة يسمع الضجة، وشريحة تصنع موجة صوت مقلوبة 180 درجة، فتلتقي القمة بالقاع ويلغي الصوتان بعضهما.\nتعمل أفضل مع الأصوات الثابتة مثل محرك الطائرة، وأقل مع الكلام لأنه يتغير بسرعة.\n\n#علوم #فيزياء #shorts",
+  "tags": [
+   "سماعات إلغاء الضوضاء",
+   "كيف تعمل سماعات إلغاء الضوضاء",
+   "إلغاء الضوضاء",
+   "ANC",
+   "موجات الصوت",
+   "التداخل الهدام",
+   "السماعات",
+   "فيزياء",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "جربت سماعات إلغاء الضوضاء في الطيارة؟ وش لاحظت؟ 🎧👇"
+ },
+ "en": {
+  "title": "How Noise-Cancelling Works: a 180° Flipped Wave",
+  "cover_text": "Sound vs sound",
+  "description": "How do noise-cancelling headphones work? A tiny mic outside the earcup hears the noise, and a chip builds the same sound wave flipped 180 degrees. Peak meets trough and the two cancel out.\nIt works best on steady hums like a plane engine, and less on voices, which change too fast.\n\n#science #physics #shorts",
+  "tags": [
+   "how noise cancelling works",
+   "noise cancelling headphones",
+   "active noise cancellation",
+   "ANC",
+   "sound waves",
+   "destructive interference",
+   "headphones",
+   "physics",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "Have you tried noise-cancelling on a plane? What did you notice? 🎧👇"
+ },
+ "hooks": [
+  {
+   "ar": "سماعتك تطلع صوت مقلوب ١٨٠ درجة، عشان تسمع هدوء! طيب كيف؟",
+   "en": "You hear silence, but your headphones are playing a 180-degree flipped noise. Why?",
+   "score": 59,
+   "used": true
+  },
+  {
+   "en": "You put on headphones and a 180-degree trick deletes the noise. How?",
+   "score": 54
+  },
+  {
+   "en": "Why do your headphones make noise to stop noise?",
+   "score": 52
+  },
+  {
+   "en": "Your headphones kill noise by making more noise, flipped 180 degrees.",
+   "score": 45
+  },
+  {
+   "en": "Your headphones fight a 200-ton jet engine with a tiny sound wave.",
+   "score": 45
+  }
+ ],
+ "test": "Strong pattern: everyday object explained (fridge, thermos), number in the hook (180°).",
+ "facts": [
+  {
+   "claim": "A microphone on the earcup samples outside noise; circuitry generates an anti-noise wave 180° out of phase; the two cancel by destructive interference",
+   "source": "HowStuffWorks, How Noise-canceling Headphones Work; SoundGuys; BBC Science Focus"
+  },
+  {
+   "claim": "ANC works best on low, steady sounds such as engine hum and less on changing/higher sounds like voices",
+   "source": "SoundGuys; TechRadar; Explain That Stuff"
+  }
+ ]
+}

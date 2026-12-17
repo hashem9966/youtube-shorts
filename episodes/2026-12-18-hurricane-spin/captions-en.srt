@@ -1,0 +1,59 @@
+1
+00:00:00,150 --> 00:00:02,275
+Within 500 km of the equator,
+
+2
+00:00:02,275 --> 00:00:03,690
+hurricanes almost never form!
+
+3
+00:00:03,690 --> 00:00:04,170
+Why?
+
+4
+00:00:04,370 --> 00:00:05,904
+It starts with warm air rising,
+
+5
+00:00:05,904 --> 00:00:07,164
+leaving low pressure below,
+
+6
+00:00:07,164 --> 00:00:09,001
+so air rushes in from every side.
+
+7
+00:00:09,201 --> 00:00:10,484
+But Earth spins underneath,
+
+8
+00:00:10,484 --> 00:00:11,865
+so the air curves off course.
+
+9
+00:00:11,865 --> 00:00:13,437
+In the north, it veers right,
+
+10
+00:00:13,637 --> 00:00:15,165
+misses the center and circles it,
+
+11
+00:00:15,165 --> 00:00:16,068
+counterclockwise!
+
+12
+00:00:16,068 --> 00:00:17,712
+In the south, it's the opposite.
+
+13
+00:00:17,912 --> 00:00:19,570
+At the equator, there's no curve,
+
+14
+00:00:19,570 --> 00:00:21,591
+so no spin and no hurricane.
+
+15
+00:00:21,791 --> 00:00:23,532
+Earth's spin is what spins the storm!

@@ -1,0 +1,77 @@
+{
+ "ar": {
+  "title": "الأعاصير نادرة في 500 كم حول خط الاستواء. لماذا؟",
+  "cover_text": "سر اللفّة",
+  "description": "لماذا تدور الأعاصير؟ يرتفع الهواء الحار فوق المحيط فيتكون ضغط منخفض، ويندفع الهواء نحوه من كل جهة، لكن دوران الأرض يحرفه: لليمين في نصف الأرض الشمالي فيدور عكس عقارب الساعة، وبالعكس في الجنوب.\nوعند خط الاستواء لا يوجد انحراف، لذلك تكاد الأعاصير لا تتكون على بعد حوالي 500 كم منه.\n\n#علوم #طقس #shorts",
+  "tags": [
+   "لماذا تدور الأعاصير",
+   "الإعصار",
+   "الأعاصير",
+   "تأثير كوريوليس",
+   "دوران الأرض",
+   "خط الاستواء",
+   "الضغط المنخفض",
+   "طقس",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "تتوقع الإعصار في أستراليا يلف بنفس الاتجاه؟ 🌀👇"
+ },
+ "en": {
+  "title": "Why Hurricanes Spin Counterclockwise",
+  "cover_text": "Earth's trick",
+  "description": "Why do hurricanes spin? Warm air rises over the ocean, leaving low pressure, and air rushes in from every side. Earth's rotation bends that air: to the right in the north, so storms spin counterclockwise, and the opposite way in the south.\nAt the equator there is no bending, so hurricanes almost never form within about 500 km of it.\n\n#science #weather #shorts",
+  "tags": [
+   "why do hurricanes spin",
+   "hurricane",
+   "coriolis effect",
+   "earth rotation",
+   "equator",
+   "low pressure",
+   "weather",
+   "cyclone",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "Do you think a hurricane in Australia spins the same way? 🌀👇"
+ },
+ "hooks": [
+  {
+   "ar": "أقل من خمسمية كيلو من خط الاستواء، الأعاصير تقريباً ما تتكوّن! طيب ليش؟",
+   "en": "You never see a hurricane within 500 km of the equator. Why?",
+   "score": 67,
+   "used": true
+  },
+  {
+   "en": "Within 500 km of the equator, you'll never see a hurricane. Why?",
+   "score": 58
+  },
+  {
+   "en": "Why does every hurricane in your hemisphere spin left?",
+   "score": 44
+  },
+  {
+   "en": "Winds over 119 km/h, and every one in your half of Earth spins the same way.",
+   "score": 42
+  },
+  {
+   "en": "Every hurricane up north spins the same way. Why yours too?",
+   "score": 38
+  }
+ ],
+ "test": "New test: weather / Earth science (a subject area the channel has not tried), 'never happens here' hook. Script says 'almost never' to stay accurate.",
+ "facts": [
+  {
+   "claim": "Warm moist air rises over warm ocean, forming low pressure at the surface; surrounding air flows in",
+   "source": "NOAA AOML Hurricane FAQ; SciJinks (NOAA/NASA)"
+  },
+  {
+   "claim": "Earth's rotation (Coriolis effect) deflects winds right in the Northern Hemisphere and left in the Southern, so hurricanes spin counterclockwise in the north and clockwise in the south",
+   "source": "NOAA AOML Hurricane FAQ D3; NOAA NESDIS 'What is the Coriolis effect'"
+  },
+  {
+   "claim": "The Coriolis force is zero at the equator; storms generally must be at least ~300 miles (~500 km) from it to spin up, so hurricanes almost never form there",
+   "source": "NOAA AOML Hurricane FAQ"
+  }
+ ]
+}

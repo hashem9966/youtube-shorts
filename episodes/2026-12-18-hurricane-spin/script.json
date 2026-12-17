@@ -1,0 +1,283 @@
+{
+ "title": "",
+ "voice": "elevenlabs",
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "seed": 7,
+ "rate": "+15%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "أقل من ٥٠٠ كيلو من الاستواء",
+   "tts": "أقلّ من خمسمية كيلو، من خط الاستواء،",
+   "at": [
+    0.2,
+    1.5
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "الأعاصير تقريبا ما تتكون!",
+   "tts": "الأعاصير، تقريباً ما تتكوّن!",
+   "at": [
+    1.5,
+    2.9
+   ]
+  },
+  {
+   "caption": "طيب ليش؟",
+   "tts": "طيب، ليش؟",
+   "at": [
+    2.9,
+    4.2
+   ]
+  },
+  {
+   "caption": "الإعصار يبدأ بهوا حار يطلع",
+   "tts": "الإِعْصار، يبدأ بهوا حار يطلع لفوق،",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فيصير تحته ضغط منخفض",
+   "tts": "فيصير تحته، ضغط منخفض،",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "والهوا يندفع له من كل جهة",
+   "tts": "والهوا، يندفع له من كل جهة.",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "بس الأرض تدور تحته",
+   "tts": "بس الأرض، تدور تحته،",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فالهوا ينحرف عن طريقه",
+   "tts": "فالهوا، ينحرف عن طريقه.",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "في الشمال ينحرف لليمين",
+   "tts": "في نصّ الأرض الشمالي، ينحرف لليمين،",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "فما يوصل للمركز ويلف حوله",
+   "tts": "فما يوصل للمركز، ويلفّ حوله،",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "عكس عقارب الساعة!",
+   "tts": "عكس، عقارب الساعة!",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "وفي الجنوب يلف بالعكس",
+   "tts": "وفي الجنوب، يلفّ بالعكس.",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "وعند الاستواء ما فيه انحراف",
+   "tts": "وعند خط الاستواء، ما فيه انحراف،",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فما فيه لفة ولا إعصار",
+   "tts": "فما فيه لفّة، ولا إِعْصار.",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "دوران الأرض هو اللي يلف الإعصار!",
+   "tts": "يعني دوران الأرض، هو اللي يلفّ الإِعْصار!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "wind": [
+   [
+    0.2,
+    0.5
+   ],
+   [
+    17.1,
+    0.6
+   ]
+  ],
+  "thunder": [
+   [
+    1.6,
+    0.4
+   ]
+  ],
+  "pop": [
+   [
+    2.95,
+    0.6
+   ],
+   [
+    28.6,
+    0.5
+   ]
+  ],
+  "waves": [
+   [
+    4.4,
+    0.4
+   ]
+  ],
+  "air_hiss": [
+   [
+    6.5,
+    0.4
+   ],
+   [
+    8.5,
+    0.5
+   ]
+  ],
+  "rumble": [
+   [
+    10.7,
+    0.4
+   ]
+  ],
+  "slide": [
+   [
+    12.7,
+    0.4
+   ]
+  ],
+  "whoosh_big": [
+   [
+    19.0,
+    0.5
+   ]
+  ],
+  "tick": [
+   [
+    21.0,
+    0.4
+   ]
+  ],
+  "rain": [
+   [
+    23.2,
+    0.3
+   ]
+  ],
+  "impact": [
+   [
+    25.1,
+    0.4
+   ]
+  ],
+  "ding": [
+   [
+    27.0,
+    0.5
+   ]
+  ]
+ },
+ "en": {
+  "title": "",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "Within 500 km of the equator,"
+   },
+   {
+    "caption": "hurricanes almost never form!"
+   },
+   {
+    "caption": "Why?"
+   },
+   {
+    "caption": "It starts with warm air rising,"
+   },
+   {
+    "caption": "leaving low pressure below,"
+   },
+   {
+    "caption": "so air rushes in from every side."
+   },
+   {
+    "caption": "But Earth spins underneath,"
+   },
+   {
+    "caption": "so the air curves off course."
+   },
+   {
+    "caption": "In the north, it veers right,"
+   },
+   {
+    "caption": "misses the center and circles it,"
+   },
+   {
+    "caption": "counterclockwise!"
+   },
+   {
+    "caption": "In the south, it's the opposite."
+   },
+   {
+    "caption": "At the equator, there's no curve,"
+   },
+   {
+    "caption": "so no spin and no hurricane."
+   },
+   {
+    "caption": "Earth's spin is what spins the storm!"
+   }
+  ]
+ }
+}
