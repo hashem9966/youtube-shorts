@@ -1,0 +1,277 @@
+{
+ "title": "",
+ "voice": "elevenlabs",
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "seed": 7,
+ "rate": "+10%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "الضوء جوا الألماس يبطئ",
+   "tts": "الضوء، جوّا الألماس، يبطّئ،",
+   "at": [
+    0.2,
+    1.5
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "مرتين ونص تقريبا!",
+   "tts": "مرّتين ونص، تقريباً!",
+   "at": [
+    1.5,
+    2.9
+   ]
+  },
+  {
+   "caption": "وش دخل هذا باللمعة؟",
+   "tts": "طيب، وش دخل هذا، باللمعة؟",
+   "at": [
+    2.9,
+    4.2
+   ]
+  },
+  {
+   "caption": "لما يدخل الضوء ينحني بقوة",
+   "tts": "لمّا يدخل الضوء، ينحني بقوّة،",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "ويضرب الوجوه من جوا",
+   "tts": "ويضرب الوجوه، من جوّا.",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "والألماس له زاوية سحرية",
+   "tts": "والألماس، له زاوية سحريّة،",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "حوالي ٢٤ درجة",
+   "tts": "حوالي، أربعة وعشرين درجة.",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "أي ضوء يضرب أميل منها",
+   "tts": "أي ضوء، يضرب أميَل منها،",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "ما يطلع يرتد لجوا!",
+   "tts": "ما يطلع، يرتدّ لجوّا!",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "فالضوء ينحبس ويلف داخله",
+   "tts": "فالضوء، ينحبس، ويلفّ داخله،",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "لين يطلع من فوق لعينك",
+   "tts": "لين يطلع، من فوق، لعينك.",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "والقص المضبوط يوجهه لفوق",
+   "tts": "والقَصّ المضبوط، يوجّهه لفوق،",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "ويتفرق لألوان قوس قزح!",
+   "tts": "ويتفرّق، لألوان قوس قزح!",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "أما الزجاج فيهرب منه الضوء",
+   "tts": "أمّا الزجاج، زاويته حوالي اثنين وأربعين، فيهرب منه الضوء.",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "الألماس سجن للضوء!",
+   "tts": "يعني الألماس، سجن، للضوء!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "crystal_sparkle": [
+   [
+    0.2,
+    0.6
+   ],
+   [
+    19.0,
+    0.5
+   ],
+   [
+    25.0,
+    0.6
+   ],
+   [
+    27.0,
+    0.6
+   ]
+  ],
+  "pop": [
+   [
+    2.95,
+    0.6
+   ],
+   [
+    28.6,
+    0.5
+   ]
+  ],
+  "slide": [
+   [
+    4.5,
+    0.4
+   ]
+  ],
+  "glass_clink": [
+   [
+    6.5,
+    0.4
+   ],
+   [
+    15.0,
+    0.4
+   ]
+  ],
+  "tick": [
+   [
+    10.7,
+    0.4
+   ]
+  ],
+  "impact": [
+   [
+    14.7,
+    0.4
+   ]
+  ],
+  "magic_shimmer": [
+   [
+    17.1,
+    0.4
+   ],
+   [
+    23.2,
+    0.5
+   ]
+  ],
+  "swell_reveal": [
+   [
+    21.0,
+    0.4
+   ]
+  ],
+  "paper": [
+   [
+    25.2,
+    0.2
+   ]
+  ]
+ },
+ "en": {
+  "title": "",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "Inside a diamond, light slows down"
+   },
+   {
+    "caption": "about 2.4 times!"
+   },
+   {
+    "caption": "So why does that make it sparkle?"
+   },
+   {
+    "caption": "Entering, light bends sharply,"
+   },
+   {
+    "caption": "and hits the faces from inside."
+   },
+   {
+    "caption": "Diamond has a magic angle:"
+   },
+   {
+    "caption": "about 24 degrees."
+   },
+   {
+    "caption": "Light hitting at a steeper slant"
+   },
+   {
+    "caption": "can't escape: it bounces back in!"
+   },
+   {
+    "caption": "So light gets trapped, bouncing around,"
+   },
+   {
+    "caption": "until it exits the top: sparkle!"
+   },
+   {
+    "caption": "A good cut aims it upward,"
+   },
+   {
+    "caption": "and splits it into rainbow colors!"
+   },
+   {
+    "caption": "Glass's angle is 42°, so light escapes."
+   },
+   {
+    "caption": "A diamond is a prison for light!"
+   }
+  ]
+ }
+}

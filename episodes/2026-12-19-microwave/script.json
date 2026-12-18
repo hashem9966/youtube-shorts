@@ -1,0 +1,283 @@
+{
+ "title": "",
+ "voice": "elevenlabs",
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "seed": 7,
+ "rate": "+18%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "ما تشوفه بس الميكروويف",
+   "tts": "ما تشوفه، بس الميكروويف،",
+   "at": [
+    0.2,
+    1.5
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "يهز الماء ٢٫٥ مليار مرة بالثانية!",
+   "tts": "يهزّ الماي، مليارين ونص مرّة، بالثانية!",
+   "at": [
+    1.5,
+    2.9
+   ]
+  },
+  {
+   "caption": "طيب كيف؟",
+   "tts": "طيب، كيف؟",
+   "at": [
+    2.9,
+    4.2
+   ]
+  },
+  {
+   "caption": "جواه قطعة اسمها ماغنترون",
+   "tts": "جوّاه، قطعة اسمها، ماغنِترون،",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "تطلع موجات مثل الراديو",
+   "tts": "تطلّع موجات، مثل الراديو،",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "ومجالها يقلب اتجاهه بسرعة",
+   "tts": "ومجالها، يقلب اتجاهه، بسرعة رهيبة.",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "وجزيء الماء له طرفين",
+   "tts": "وجزيء الماي، له طرفين،",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "طرف موجب وطرف سالب",
+   "tts": "طرف موجب، وطرف سالب،",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "فكل ما انقلب المجال لف",
+   "tts": "فكل ما انقلب المجال، لفّ معه.",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "ومليارات اللفات تحك الجزيئات ببعض",
+   "tts": "ومليارات اللفّات، تحكّ الجزيئات ببعض،",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "والاحتكاك يصير حرارة!",
+   "tts": "والاحتكاك، يصير حرارة!",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "عشان كذا الصحن يبقى أبرد",
+   "tts": "عشان كذا، الصحن غالباً يبقى أبرد،",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "لأنه ما فيه ماء يلف",
+   "tts": "لأنه، ما فيه ماي، يلفّ.",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "والثلج بطيء لأن جزيئاته مقفلة",
+   "tts": "والثلج، يسخن ببطء، لأن جزيئاته مقفّلة،",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "أكلك يسخن من الماء اللي يرقص!",
+   "tts": "يعني أكلك، يسخن، من الماي اللي يرقص!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "microwave_hum": [
+   [
+    0.2,
+    0.6
+   ],
+   [
+    10.8,
+    0.4
+   ]
+  ],
+  "pop": [
+   [
+    2.95,
+    0.6
+   ],
+   [
+    28.6,
+    0.5
+   ]
+  ],
+  "electric_hum": [
+   [
+    4.5,
+    0.4
+   ]
+  ],
+  "electric_zap": [
+   [
+    6.6,
+    0.35
+   ]
+  ],
+  "tick": [
+   [
+    8.5,
+    0.4
+   ]
+  ],
+  "magic_shimmer": [
+   [
+    12.7,
+    0.4
+   ]
+  ],
+  "click": [
+   [
+    14.7,
+    0.4
+   ]
+  ],
+  "sizzle": [
+   [
+    17.1,
+    0.4
+   ],
+   [
+    19.0,
+    0.4
+   ]
+  ],
+  "boil": [
+   [
+    19.2,
+    0.35
+   ]
+  ],
+  "glass_clink": [
+   [
+    21.0,
+    0.4
+   ]
+  ],
+  "water_drop": [
+   [
+    23.2,
+    0.4
+   ]
+  ],
+  "ding": [
+   [
+    27.0,
+    0.6
+   ]
+  ]
+ },
+ "en": {
+  "title": "",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "You can't see it, but your microwave"
+   },
+   {
+    "caption": "twists water 2.5 billion times a second!"
+   },
+   {
+    "caption": "How?"
+   },
+   {
+    "caption": "Inside is a part called a magnetron."
+   },
+   {
+    "caption": "It sends out waves, like radio,"
+   },
+   {
+    "caption": "and their field flips super fast."
+   },
+   {
+    "caption": "A water molecule has two ends:"
+   },
+   {
+    "caption": "one positive, one negative."
+   },
+   {
+    "caption": "Every flip twists it around."
+   },
+   {
+    "caption": "Billions of twists rub molecules together,"
+   },
+   {
+    "caption": "and that friction becomes heat!"
+   },
+   {
+    "caption": "That's why the plate stays cooler:"
+   },
+   {
+    "caption": "it has no water to twist."
+   },
+   {
+    "caption": "Ice is slow: its molecules are locked."
+   },
+   {
+    "caption": "Your food heats from dancing water!"
+   }
+  ]
+ }
+}

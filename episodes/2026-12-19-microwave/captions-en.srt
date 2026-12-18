@@ -1,0 +1,59 @@
+1
+00:00:00,150 --> 00:00:02,145
+You can't see it, but your microwave
+
+2
+00:00:02,145 --> 00:00:04,736
+twists water 2.5 billion times a second!
+
+3
+00:00:04,736 --> 00:00:05,178
+How?
+
+4
+00:00:05,378 --> 00:00:07,270
+Inside is a part called a magnetron.
+
+5
+00:00:07,270 --> 00:00:08,961
+It sends out waves, like radio,
+
+6
+00:00:08,961 --> 00:00:10,763
+and their field flips super fast.
+
+7
+00:00:10,963 --> 00:00:12,602
+A water molecule has two ends:
+
+8
+00:00:12,602 --> 00:00:14,170
+one positive, one negative.
+
+9
+00:00:14,170 --> 00:00:15,590
+Every flip twists it around.
+
+10
+00:00:15,790 --> 00:00:17,892
+Billions of twists rub molecules together,
+
+11
+00:00:17,892 --> 00:00:19,297
+and that friction becomes heat!
+
+12
+00:00:19,297 --> 00:00:20,749
+That's why the plate stays cooler:
+
+13
+00:00:20,949 --> 00:00:22,222
+it has no water to twist.
+
+14
+00:00:22,222 --> 00:00:24,499
+Ice is slow: its molecules are locked.
+
+15
+00:00:24,699 --> 00:00:26,324
+Your food heats from dancing water!

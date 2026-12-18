@@ -290,5 +290,13 @@
 "printing_press": [
 "money printing press machine running, rhythmic mechanical clatter of paper sheets",
 3.0
+],
+"microwave_hum": [
+"microwave oven running, steady electric hum with turntable, then ding",
+3.0
+],
+"crystal_sparkle": [
+"bright crystal glass sparkle chime, shimmering gem",
+2.0
 ]
 }

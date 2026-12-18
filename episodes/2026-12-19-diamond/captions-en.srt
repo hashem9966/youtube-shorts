@@ -1,0 +1,59 @@
+1
+00:00:00,150 --> 00:00:02,015
+Inside a diamond, light slows down
+
+2
+00:00:02,015 --> 00:00:03,441
+about 2.4 times!
+
+3
+00:00:03,441 --> 00:00:04,887
+So why does that make it sparkle?
+
+4
+00:00:05,087 --> 00:00:06,633
+Entering, light bends sharply,
+
+5
+00:00:06,633 --> 00:00:08,161
+and hits the faces from inside.
+
+6
+00:00:08,161 --> 00:00:09,719
+Diamond has a magic angle:
+
+7
+00:00:09,919 --> 00:00:11,223
+about 24 degrees.
+
+8
+00:00:11,223 --> 00:00:12,541
+Light hitting at a steeper slant
+
+9
+00:00:12,541 --> 00:00:14,539
+can't escape: it bounces back in!
+
+10
+00:00:14,739 --> 00:00:16,731
+So light gets trapped, bouncing around,
+
+11
+00:00:16,731 --> 00:00:18,666
+until it exits the top: sparkle!
+
+12
+00:00:18,666 --> 00:00:20,006
+A good cut aims it upward,
+
+13
+00:00:20,206 --> 00:00:21,781
+and splits it into rainbow colors!
+
+14
+00:00:21,781 --> 00:00:24,947
+Glass's angle is 42°, so light escapes.
+
+15
+00:00:25,147 --> 00:00:26,830
+A diamond is a prison for light!

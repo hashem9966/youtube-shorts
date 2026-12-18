@@ -1,0 +1,77 @@
+{
+ "ar": {
+  "title": "كيف يسخن الميكروويف الأكل؟ 2.5 مليار هزة في الثانية",
+  "cover_text": "رقصة الماء",
+  "description": "كيف يسخن الميكروويف الطعام؟ قطعة اسمها الماغنترون تطلق موجات يقلب مجالها اتجاهه حوالي 2.5 مليار مرة في الثانية، وجزيء الماء له طرف موجب وطرف سالب فيلف معه كل مرة.\nهذه اللفات تحك الجزيئات ببعضها فتصير حرارة، ولهذا يبقى الصحن عادة أبرد من الأكل، ويسخن الثلج ببطء.\n\n#علوم #فيزياء #shorts",
+  "tags": [
+   "كيف يعمل الميكروويف",
+   "الميكروويف",
+   "كيف يسخن الميكروويف الطعام",
+   "جزيء الماء",
+   "الماغنترون",
+   "موجات الميكروويف",
+   "فيزياء",
+   "علوم",
+   "حقائق علمية",
+   "تجارب علمية"
+  ],
+  "first_comment": "وش أكثر أكل تسخنه في الميكروويف؟ 🍲👇"
+ },
+ "en": {
+  "title": "How a Microwave Heats Food: 2.5 Billion Flips a Second",
+  "cover_text": "Water dance",
+  "description": "How does a microwave heat food? A magnetron sends out waves whose electric field flips about 2.5 billion times a second. Water molecules have a positive and a negative end, so they twist with every flip.\nAll that twisting rubs molecules together and turns into heat. That's why the plate usually stays cooler and ice heats slowly.\n\n#science #physics #shorts",
+  "tags": [
+   "how does a microwave work",
+   "microwave oven",
+   "how microwaves heat food",
+   "water molecule",
+   "magnetron",
+   "dielectric heating",
+   "physics",
+   "science shorts",
+   "science facts",
+   "kitchen science"
+  ],
+  "first_comment": "What do you heat most in your microwave? 🍲👇"
+ },
+ "hooks": [
+  {
+   "ar": "ما تشوفه، بس الميكروويف يهز الماي مليارين ونص مرة بالثانية! طيب كيف؟",
+   "en": "You never see it, but your microwave twists water 2.5 billion times a second. How?",
+   "score": 72,
+   "used": true
+  },
+  {
+   "en": "You heat food by spinning water 2.5 billion times a second. How?",
+   "score": 54
+  },
+  {
+   "en": "Your microwave never heats the plate. It shakes the water 2.5 billion times a second.",
+   "score": 48
+  },
+  {
+   "en": "Why does your microwave heat soup but not the plate?",
+   "score": 46
+  },
+  {
+   "en": "Your microwave flips water molecules 2.5 billion times a second.",
+   "score": 45
+  }
+ ],
+ "test": "Strong pattern (Friday review 12-18): a home device the viewer uses daily; number in the hook.",
+ "facts": [
+  {
+   "claim": "Microwave ovens use 2.45 GHz; the electric field reverses ~2.45 billion times per second and polar water molecules twist to follow it, producing heat (dielectric heating); not a resonance of water",
+   "source": "Prof. C. Baird, West Texas A&M 'Science Questions'; HyperPhysics (GSU) Microwave Ovens; LSBU Water Structure & Science"
+  },
+  {
+   "claim": "Ice absorbs microwaves poorly because its molecules are held in a lattice",
+   "source": "LSBU Water Structure & Science (dielectric of ice at 2.45 GHz)"
+  },
+  {
+   "claim": "Dry ceramic dishes contain little water, so they mostly warm from the hot food",
+   "source": "HyperPhysics; general dielectric heating"
+  }
+ ]
+}

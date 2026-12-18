@@ -1,0 +1,77 @@
+{
+ "ar": {
+  "title": "لماذا يلمع الألماس أكثر من الزجاج؟ سر زاوية 24 درجة",
+  "cover_text": "ضوء محبوس",
+  "description": "لماذا يلمع الألماس؟ الضوء يبطئ داخله حوالي 2.4 مرة فينحني بقوة، وزاويته الحرجة حوالي 24 درجة فقط، فأغلب الضوء الذي يضرب وجوهه من الداخل يرتد ولا يخرج.\nيبقى الضوء محبوسًا يرتد حتى يخرج من الأعلى إلى عينك، ويتفرق لألوان قوس قزح. أما الزجاج فزاويته حوالي 42 درجة فيهرب منه الضوء.\n\n#علوم #فيزياء #shorts",
+  "tags": [
+   "لماذا يلمع الألماس",
+   "الألماس",
+   "لمعان الألماس",
+   "الانعكاس الكلي",
+   "الزاوية الحرجة",
+   "معامل الانكسار",
+   "الضوء",
+   "فيزياء",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "لو حطيت ألماسة وقطعة زجاج جنب بعض، تقدر تفرق بينهم؟ 💎👇"
+ },
+ "en": {
+  "title": "Why Diamonds Sparkle: the 24° Light Trap",
+  "cover_text": "No way out!",
+  "description": "Why do diamonds sparkle? Light slows down about 2.4 times inside a diamond and bends sharply. Its critical angle is only about 24°, so most light hitting an inner face bounces back instead of escaping.\nThe light stays trapped until it exits the top into your eye, split into rainbow colours. Glass's angle is about 42°, so light leaks out.\n\n#science #physics #shorts",
+  "tags": [
+   "why do diamonds sparkle",
+   "diamond",
+   "total internal reflection",
+   "critical angle",
+   "refractive index",
+   "light",
+   "optics",
+   "physics",
+   "science shorts",
+   "science facts"
+  ],
+  "first_comment": "Could you tell a diamond from glass side by side? 💎👇"
+ },
+ "hooks": [
+  {
+   "ar": "الضوء جوا الألماس يبطّئ مرتين ونص تقريباً! طيب وش دخل هذا باللمعة؟",
+   "en": "Your diamond traps light 2.4 times slower than air. Why does it sparkle?",
+   "score": 54,
+   "used": true
+  },
+  {
+   "en": "Light slows down 2.4 times inside your diamond. Why does that make it sparkle?",
+   "score": 51
+  },
+  {
+   "en": "Why does your diamond sparkle more than glass? 24 degrees.",
+   "score": 51
+  },
+  {
+   "en": "You see glass and diamond side by side, but only one sparkles. Why?",
+   "score": 46
+  },
+  {
+   "en": "Inside a diamond, light gets trapped. That's the sparkle you see.",
+   "score": 37
+  }
+ ],
+ "test": "New test: materials and light (gemstones), a subject area the channel has not tried.",
+ "facts": [
+  {
+   "claim": "Diamond's refractive index is about 2.42, so light travels about 2.4 times slower inside it",
+   "source": "GIA, Modeling the appearance of the round brilliant cut diamond; UCF Physics, Geometric Optics"
+  },
+  {
+   "claim": "Diamond's critical angle is about 24° (arcsin 1/2.42); light hitting an inner face at a larger angle is totally internally reflected; glass (n≈1.5) is about 42°",
+   "source": "UCF Physics, Geometric Optics; UT Austin refraction/critical angle handout"
+  },
+  {
+   "claim": "A well-proportioned cut returns light out of the top, and dispersion splits it into spectral colours ('fire')",
+   "source": "GIA Gems & Gemology 2001"
+  }
+ ]
+}
