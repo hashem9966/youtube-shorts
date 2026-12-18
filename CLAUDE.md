@@ -18,7 +18,7 @@ The goal the owner set: steady growth toward YouTube monetization. Optimise for 
 - `tts`: the same sentence **fully vowelled with tashkeel** (e.g. «جَرَّةُ الفَخّارِ تُبَرِّدُ الماء!»), numbers written as words, «،» instead of «…». Diacritics are what make the voice pronounce correctly; never skip them.
 - Voice `ar-SA-HamedNeural` at rate `+5%` (the owner listened to samples and picked this). No dialect words in narration or on-screen labels.
 - The 2026-11-24 episodes are the reference for wording, tashkeel and labels.
-Report to the owner in Arabic. **Anything the owner may copy (links, titles, keys names, text to paste) goes in its own code block** (```), so the app shows a copy button next to it (owner's request 2026-12-08).
+Report to the owner in Arabic. **Links are clickable** (markdown `[text](url)`), never only inside a code block, so the owner opens them with one tap (owner's request 2026-12-18). **Text the owner may copy (titles, key names, text to paste) goes in its own code block** (```), so the app shows a copy button next to it (owner's request 2026-12-08).
 The skills mention `~/.claude/youtube/voice.md` and asking for the creator's videos: this channel has no voice file and nobody to ask during the run. The voice is the reference episode's style. Skip that step and do not wait for input. The skills' "ship it, or change it?" gate is replaced by the owner's standing approval above.
 
 ## Fixed facts
