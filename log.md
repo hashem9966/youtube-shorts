@@ -101,6 +101,10 @@
 | 2026-12-18 | سماعات إلغاء الضوضاء (إنجليزي) | How Noise-Cancelling Works: a 180° Flipped Wave | episodes/2026-12-18-noise-cancel/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-6447398152807496001 | مجدول 18/12 15:30 |
 | 2026-12-18 | دوران الأعاصير (عربي) | الأعاصير نادرة في 500 كم حول خط الاستواء. لماذا؟ | episodes/2026-12-18-hurricane-spin/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-6926069019803827762 | مجدول 18/12 18:00 |
 | 2026-12-18 | دوران الأعاصير (إنجليزي) | Why Hurricanes Spin Counterclockwise | episodes/2026-12-18-hurricane-spin/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-104235851646680765 | مجدول 18/12 21:00 |
+| 2026-12-19 | الميكروويف (عربي) | كيف يسخن الميكروويف الأكل؟ 2.5 مليار هزة في الثانية | episodes/2026-12-19-microwave/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=6995786906775670197 | مجدول 19/12 13:00 |
+| 2026-12-19 | الميكروويف (إنجليزي) | How a Microwave Heats Food: 2.5 Billion Flips a Second | episodes/2026-12-19-microwave/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=7538447583558389744 | مجدول 19/12 15:30 |
+| 2026-12-19 | لمعة الألماس (عربي) | لماذا يلمع الألماس أكثر من الزجاج؟ سر زاوية 24 درجة | episodes/2026-12-19-diamond/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-6077608721400705900 | مجدول 19/12 18:00 |
+| 2026-12-19 | لمعة الألماس (إنجليزي) | Why Diamonds Sparkle: the 24° Light Trap | episodes/2026-12-19-diamond/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=8951408876264178330 | مجدول 19/12 21:00 |
 
 ## أرقام القناة اليومية
 | التاريخ | المشتركين | مشاهدات ٢٤ ساعة | مشاهدات ٧ أيام | أفضل فيديو | ملاحظة |
@@ -134,6 +138,7 @@
 | 2026-12-15 | 32 (+0) | غير متاح في Metricool | غير متاح | — | منشورات اليوم (العجين والغيمة) PENDING. آخر يوم في content-plan؛ صوت ElevenLabs. |
 | 2026-12-16 | 33 (+1) | غير متاح في Metricool | غير متاح | — | منشورات اليوم (النجوم والنحلة) PENDING. أول يوم بعد content-plan: مواضيع من topics.md. |
 | 2026-12-17 | 33 (+0) | غير متاح في Metricool | غير متاح | — | منشورات اليوم (الثلاجة والأوراق) PENDING. |
+| 2026-12-18 | 35 (+2) | غير متاح في Metricool | غير متاح | — | منشورات اليوم (السماعات والأعاصير) PENDING. مراجعة الجمعة مكتوبة أسفل. |
 
 ## مراجعة الجمعة 2026-12-04
 - **البيانات:** القناة عمرها 12 يومًا، وفيها حوالي 40 فيديو منشور (عربي وإنجليزي). المشتركون ارتفعوا من 7 (27/11) إلى 17. Metricool ما زال لا يعطي مشاهدات ولا مدة مشاهدة لأي فيديو (YTVP فارغة)، فلا يمكن ترتيب المواضيع أو الخطافات بالأرقام.
