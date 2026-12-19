@@ -1,0 +1,291 @@
+{
+ "title": "",
+ "voice": "elevenlabs",
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "seed": 7,
+ "rate": "+20%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "ما تشوفها بس جوالك يلقط",
+   "tts": "ما تشوفها، بس جوالك يلقط،",
+   "at": [
+    0.2,
+    1.5
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "موجة تهتز ٢٫٤ مليار مرة بالثانية!",
+   "tts": "موجة، تهتزّ، اثنين فاصلة أربعة مليار مرّة بالثانية!",
+   "at": [
+    1.5,
+    2.9
+   ]
+  },
+  {
+   "caption": "هذا هو الواي فاي!",
+   "tts": "هذا، هو الواي فاي!",
+   "at": [
+    2.9,
+    4.2
+   ]
+  },
+  {
+   "caption": "الراوتر محطة راديو صغيرة",
+   "tts": "الراوتر، محطّة راديو صغيرة،",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "يحول الصور لأصفار وآحاد",
+   "tts": "يحوّل الصور، لأصفار وآحاد،",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "ويغير شكل الموجة لكل رقم",
+   "tts": "ويغيّر شكل الموجة، لكل رقم.",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "الموجة تطير بسرعة الضوء",
+   "tts": "الموجة، تطير بسرعة الضوء،",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "تخترق الجدران وتوصل جوالك",
+   "tts": "تخترق الجدران، وتوصل جوالك،",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "والهوائي يرجعها صورة",
+   "tts": "والهوائي، يرجّعها صورة.",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "بس الجدران تضعفها شوي شوي",
+   "tts": "بس الجدران، تضعّفها شوي شوي،",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "والميكروويف موجته قريبة منها",
+   "tts": "والميكروويف، موجته قريبة منها،",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "فلما يشتغل ممكن يبطئ النت!",
+   "tts": "فلمّا يشتغل، ممكن يبطّئ النت!",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "والحل؟ شبكة الخمسة جيجا",
+   "tts": "والحلّ؟ شبكة الخمسة جيجا،",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "أسرع بس ما توصل بعيد",
+   "tts": "أسرع، بس ما توصل بعيد.",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "الواي فاي راديو للأرقام!",
+   "tts": "يعني الواي فاي، راديو، للأرقام!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "radio_static": [
+   [
+    0.3,
+    0.5
+   ],
+   [
+    4.6,
+    0.4
+   ]
+  ],
+  "phone_vibrate": [
+   [
+    1.6,
+    0.5
+   ]
+  ],
+  "pop": [
+   [
+    2.95,
+    0.6
+   ],
+   [
+    28.6,
+    0.5
+   ]
+  ],
+  "typing": [
+   [
+    6.5,
+    0.35
+   ]
+  ],
+  "electric_hum": [
+   [
+    8.5,
+    0.35
+   ]
+  ],
+  "whoosh_big": [
+   [
+    10.8,
+    0.4
+   ]
+  ],
+  "glass_clink": [
+   [
+    12.7,
+    0.3
+   ]
+  ],
+  "camera_shutter": [
+   [
+    14.7,
+    0.5
+   ]
+  ],
+  "impact": [
+   [
+    17.1,
+    0.35
+   ]
+  ],
+  "microwave_hum": [
+   [
+    19.0,
+    0.5
+   ]
+  ],
+  "electric_zap": [
+   [
+    21.0,
+    0.4
+   ]
+  ],
+  "click": [
+   [
+    23.2,
+    0.4
+   ]
+  ],
+  "tick": [
+   [
+    25.1,
+    0.4
+   ]
+  ],
+  "ding": [
+   [
+    27.0,
+    0.6
+   ]
+  ]
+ },
+ "en": {
+  "title": "",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "You never see it, but your phone catches"
+   },
+   {
+    "caption": "2.4 billion vibrations every second!"
+   },
+   {
+    "caption": "That's Wi-Fi!"
+   },
+   {
+    "caption": "Your router is a tiny radio station."
+   },
+   {
+    "caption": "It turns photos into ones and zeros,"
+   },
+   {
+    "caption": "and reshapes the wave for each digit."
+   },
+   {
+    "caption": "The wave flies at light speed,"
+   },
+   {
+    "caption": "through walls, to your phone."
+   },
+   {
+    "caption": "Its antenna rebuilds the photo."
+   },
+   {
+    "caption": "But walls weaken it bit by bit,"
+   },
+   {
+    "caption": "and microwaves use a nearby frequency,"
+   },
+   {
+    "caption": "so it can slow your Wi-Fi!"
+   },
+   {
+    "caption": "The fix? The 5 GHz network:"
+   },
+   {
+    "caption": "faster, but shorter range."
+   },
+   {
+    "caption": "Wi-Fi is radio for data!"
+   }
+  ]
+ }
+}

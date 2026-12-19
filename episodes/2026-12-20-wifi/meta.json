@@ -1,0 +1,81 @@
+{
+ "ar": {
+  "title": "كيف يعمل الواي فاي؟ موجة تهتز 2.4 مليار مرة بالثانية",
+  "cover_text": "راديو خفي",
+  "description": "كيف يعمل الواي فاي؟ الراوتر محطة راديو صغيرة: يحول الصور والرسائل إلى أصفار وآحاد، ويغير شكل موجة راديو تهتز حوالي 2.4 مليار مرة في الثانية. الموجة تطير بسرعة الضوء وتخترق الجدران حتى يقرأها هوائي جوالك.\nالجدران تضعف الإشارة، والميكروويف يعمل على موجة قريبة فقد يبطئ النت. شبكة 5 جيجا أسرع لكن مداها أقصر.\n\n#علوم #تقنية #shorts",
+  "tags": [
+   "كيف يعمل الواي فاي",
+   "الواي فاي",
+   "الراوتر",
+   "موجات الراديو",
+   "2.4 جيجا",
+   "5 جيجا",
+   "لماذا يبطئ النت",
+   "الميكروويف والواي فاي",
+   "تقنية",
+   "علوم"
+  ],
+  "first_comment": "الراوتر عندكم في أي غرفة؟ والنت يوصل لكل البيت؟ 📶👇"
+ },
+ "en": {
+  "title": "How Wi-Fi Works: 2.4 Billion Waves a Second",
+  "cover_text": "Hidden radio",
+  "description": "How does Wi-Fi work? Your router is a tiny radio station: it turns photos and messages into ones and zeros and reshapes a radio wave that vibrates about 2.4 billion times a second. The wave travels at light speed, through walls, to your phone's antenna.\nWalls weaken it, and microwave ovens run on a nearby frequency, so they can slow your Wi-Fi. 5 GHz is faster but has shorter range.\n\n#science #tech #shorts",
+  "tags": [
+   "how wifi works",
+   "wifi",
+   "router",
+   "radio waves",
+   "2.4 GHz",
+   "5 GHz",
+   "why is my wifi slow",
+   "microwave wifi interference",
+   "technology",
+   "science shorts"
+  ],
+  "first_comment": "Which room is your router in, and does Wi-Fi reach everywhere? 📶👇"
+ },
+ "hooks": [
+  {
+   "en": "You never see it, but your phone catches 2.4 billion waves a second.",
+   "score": 59,
+   "ar": "ما تشوفها، بس جوالك يلقط موجة تهتز اثنين فاصلة أربعة مليار مرة بالثانية!",
+   "used": true
+  },
+  {
+   "en": "Your phone is listening to radio right now, 2.4 billion vibrations every second.",
+   "score": 45
+  },
+  {
+   "en": "Your router is a radio station. Why?",
+   "score": 42
+  },
+  {
+   "en": "Why does your microwave slow your Wi-Fi?",
+   "score": 46
+  },
+  {
+   "en": "Your photos fly through walls at light speed. How?",
+   "score": 44
+  }
+ ],
+ "test": "Strong pattern (Friday review 12-18): a home device the viewer uses daily; ties to yesterday's microwave video (same 2.4 GHz band).",
+ "facts": [
+  {
+   "claim": "Wi-Fi uses radio waves in the 2.4 GHz and 5 GHz bands (about 2.4 billion oscillations per second for 2.4 GHz)",
+   "source": "ScienceABC; MetaGeek Wi-Fi lessons"
+  },
+  {
+   "claim": "Microwave ovens leak energy near 2.45 GHz and can interfere with 2.4 GHz Wi-Fi; 5 GHz is not affected",
+   "source": "Gizmodo; SlashGear; TinkerTry"
+  },
+  {
+   "claim": "5 GHz is faster but has shorter range and passes walls less well",
+   "source": "SlashGear; MetaGeek"
+  },
+  {
+   "claim": "Data is sent by changing (modulating) the radio wave; the phone antenna decodes it",
+   "source": "Standard radio/Wi-Fi physics (MetaGeek)"
+  }
+ ]
+}

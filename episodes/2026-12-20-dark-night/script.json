@@ -1,0 +1,287 @@
+{
+ "title": "",
+ "voice": "elevenlabs",
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "seed": 7,
+ "rate": "+12%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "lines": [
+  {
+   "caption": "فوقنا مليارات النجوم",
+   "tts": "فوقنا، مليارات النجوم،",
+   "at": [
+    0.2,
+    1.5
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "طيب ليش الليل أسود؟",
+   "tts": "طيب، ليش الليل، أسود؟",
+   "at": [
+    1.5,
+    2.9
+   ]
+  },
+  {
+   "caption": "هالسؤال حير العلماء مئات السنين!",
+   "tts": "هالسؤال، حيّر العلماء، مئات السنين!",
+   "at": [
+    2.9,
+    4.2
+   ]
+  },
+  {
+   "caption": "لو الكون ما له نهاية",
+   "tts": "لو الكون، ما له نهاية،",
+   "at": [
+    4.4,
+    6.4
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "أي مكان تطالعه فيه نجمة",
+   "tts": "أي مكان تطالعه، فيه نجمة،",
+   "at": [
+    6.4,
+    8.4
+   ]
+  },
+  {
+   "caption": "والسما كلها تولع مثل الشمس!",
+   "tts": "والسما كلها، تولّع، مثل الشمس!",
+   "at": [
+    8.4,
+    10.4
+   ]
+  },
+  {
+   "caption": "بس الكون عنده عمر",
+   "tts": "بس الكون، عنده عمر،",
+   "at": [
+    10.6,
+    12.6
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "حوالي ١٣٫٨ مليار سنة",
+   "tts": "حوالي، ثلاثطعش مليار، وثمنمية مليون سنة.",
+   "at": [
+    12.6,
+    14.6
+   ]
+  },
+  {
+   "caption": "والضوء يحتاج وقت يوصلنا",
+   "tts": "والضوء، يحتاج وقت، يوصلنا.",
+   "at": [
+    14.6,
+    16.8
+   ]
+  },
+  {
+   "caption": "فضوء النجوم البعيدة مرة",
+   "tts": "فضوء النجوم، البعيدة مرّة،",
+   "at": [
+    17.0,
+    18.8
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "للحين ما وصل!",
+   "tts": "للحين، ما وصل!",
+   "at": [
+    18.8,
+    20.8
+   ]
+  },
+  {
+   "caption": "والكون يتمدد ويمط الضوء",
+   "tts": "والكون، يتمدّد، ويمطّ الضوء،",
+   "at": [
+    20.8,
+    23.0
+   ]
+  },
+  {
+   "caption": "لين يصير ضوء ما نشوفه",
+   "tts": "لين يصير، ضوء ما نشوفه.",
+   "at": [
+    23.2,
+    25.0
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "فالظلام دليل إن للكون بداية!",
+   "tts": "فالظلام، دليل، إن للكون بداية!",
+   "at": [
+    25.0,
+    26.8
+   ]
+  },
+  {
+   "caption": "الليل الأسود يحكي عمر الكون!",
+   "tts": "يعني الليل الأسود، يحكي عمر الكون!",
+   "at": [
+    27.0,
+    29.9
+   ],
+   "scene_start": true
+  }
+ ],
+ "sfx": {
+  "whoosh": [
+   4.2,
+   10.4,
+   16.8,
+   23.0,
+   26.8
+  ],
+  "space_drone": [
+   [
+    0.2,
+    0.5
+   ],
+   [
+    17.1,
+    0.4
+   ]
+  ],
+  "magic_shimmer": [
+   [
+    0.6,
+    0.4
+   ],
+   [
+    8.5,
+    0.5
+   ]
+  ],
+  "pop": [
+   [
+    2.95,
+    0.6
+   ],
+   [
+    28.6,
+    0.5
+   ]
+  ],
+  "crowd_wow": [
+   [
+    3.2,
+    0.3
+   ]
+  ],
+  "slide": [
+   [
+    6.5,
+    0.4
+   ]
+  ],
+  "swell_reveal": [
+   [
+    8.6,
+    0.5
+   ]
+  ],
+  "tick": [
+   [
+    10.8,
+    0.4
+   ],
+   [
+    12.7,
+    0.4
+   ]
+  ],
+  "whoosh_big": [
+   [
+    14.7,
+    0.4
+   ]
+  ],
+  "rumble": [
+   [
+    19.0,
+    0.4
+   ]
+  ],
+  "stretch": [
+   [
+    23.2,
+    0.5
+   ]
+  ],
+  "impact": [
+   [
+    25.0,
+    0.4
+   ]
+  ],
+  "ding": [
+   [
+    27.0,
+    0.5
+   ]
+  ]
+ },
+ "en": {
+  "title": "",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "lines": [
+   {
+    "caption": "Billions of stars are above us,"
+   },
+   {
+    "caption": "so why is the night black?"
+   },
+   {
+    "caption": "This stumped scientists for centuries!"
+   },
+   {
+    "caption": "If space went on forever,"
+   },
+   {
+    "caption": "every direction would hit a star,"
+   },
+   {
+    "caption": "and the sky would blaze like day!"
+   },
+   {
+    "caption": "But the universe has an age:"
+   },
+   {
+    "caption": "about 13.8 billion years."
+   },
+   {
+    "caption": "And light needs time to reach us."
+   },
+   {
+    "caption": "So light from the farthest stars"
+   },
+   {
+    "caption": "still hasn't arrived!"
+   },
+   {
+    "caption": "And stretching space stretches the light,"
+   },
+   {
+    "caption": "until our eyes can't see it."
+   },
+   {
+    "caption": "So the dark proves the universe began!"
+   },
+   {
+    "caption": "Black night tells the universe's age!"
+   }
+  ]
+ }
+}

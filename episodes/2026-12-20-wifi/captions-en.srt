@@ -1,0 +1,59 @@
+1
+00:00:00,150 --> 00:00:02,204
+You never see it, but your phone catches
+
+2
+00:00:02,204 --> 00:00:04,536
+2.4 billion vibrations every second!
+
+3
+00:00:04,536 --> 00:00:05,400
+That's Wi-Fi!
+
+4
+00:00:05,600 --> 00:00:07,481
+Your router is a tiny radio station.
+
+5
+00:00:07,481 --> 00:00:09,393
+It turns photos into ones and zeros,
+
+6
+00:00:09,393 --> 00:00:11,171
+and reshapes the wave for each digit.
+
+7
+00:00:11,371 --> 00:00:12,755
+The wave flies at light speed,
+
+8
+00:00:12,755 --> 00:00:14,043
+through walls, to your phone.
+
+9
+00:00:14,043 --> 00:00:15,759
+Its antenna rebuilds the photo.
+
+10
+00:00:15,959 --> 00:00:17,327
+But walls weaken it bit by bit,
+
+11
+00:00:17,327 --> 00:00:19,239
+and microwaves use a nearby frequency,
+
+12
+00:00:19,239 --> 00:00:20,625
+so it can slow your Wi-Fi!
+
+13
+00:00:20,825 --> 00:00:23,236
+The fix? The 5 GHz network:
+
+14
+00:00:23,236 --> 00:00:24,972
+faster, but shorter range.
+
+15
+00:00:25,172 --> 00:00:26,797
+Wi-Fi is radio for data!
