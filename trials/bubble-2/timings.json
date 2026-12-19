@@ -1,0 +1,121 @@
+{
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "rate": "+8%",
+ "method": "one continuous read (seed 7) split at the gaps between lines using ElevenLabs character timestamps",
+ "total_duration": 27.245,
+ "lines": [
+  {
+   "line": 1,
+   "file": "line01.mp3",
+   "duration": 2.299,
+   "speech_start": 0.0,
+   "speech_end": 2.222,
+   "text": "طيب، من وين تجي، ألوان الفقاعة؟"
+  },
+  {
+   "line": 2,
+   "file": "line02.mp3",
+   "duration": 1.985,
+   "speech_start": 0.028,
+   "speech_end": 1.898,
+   "text": "الفقاعة، ما فيها صبغ أبد!"
+  },
+  {
+   "line": 3,
+   "file": "line03.mp3",
+   "duration": 1.933,
+   "speech_start": 0.046,
+   "speech_end": 1.806,
+   "text": "الألوان، من الضوء نفسه."
+  },
+  {
+   "line": 4,
+   "file": "line04.mp3",
+   "duration": 1.959,
+   "speech_start": 0.099,
+   "speech_end": 1.901,
+   "text": "الضوء، يضرب الغشاء،"
+  },
+  {
+   "line": 5,
+   "file": "line05.mp3",
+   "duration": 1.541,
+   "speech_start": 0.019,
+   "speech_end": 1.463,
+   "text": "ويرتد، من الوجه اللي برا،"
+  },
+  {
+   "line": 6,
+   "file": "line06.mp3",
+   "duration": 1.437,
+   "speech_start": 0.046,
+   "speech_end": 1.361,
+   "text": "ومن الوجه، اللي جوا بعد."
+  },
+  {
+   "line": 7,
+   "file": "line07.mp3",
+   "duration": 1.829,
+   "speech_start": 0.046,
+   "speech_end": 1.731,
+   "text": "والانعكاسين، يتداخلون،"
+  },
+  {
+   "line": 8,
+   "file": "line08.mp3",
+   "duration": 2.194,
+   "speech_start": 0.05,
+   "speech_end": 2.099,
+   "text": "ألوان تقوى، وألوان تختفي!"
+  },
+  {
+   "line": 9,
+   "file": "line09.mp3",
+   "duration": 2.168,
+   "speech_start": 0.056,
+   "speech_end": 2.093,
+   "text": "والغشاء، يرق شوي شوي،"
+  },
+  {
+   "line": 10,
+   "file": "line10.mp3",
+   "duration": 1.829,
+   "speech_start": 0.037,
+   "speech_end": 1.741,
+   "text": "عشان الموية، تنزل لتحت،"
+  },
+  {
+   "line": 11,
+   "file": "line11.mp3",
+   "duration": 2.325,
+   "speech_start": 0.037,
+   "speech_end": 2.259,
+   "text": "فالألوان، تتحرك وتتغير!"
+  },
+  {
+   "line": 12,
+   "file": "line12.mp3",
+   "duration": 1.567,
+   "speech_start": 0.019,
+   "speech_end": 1.463,
+   "text": "ولو شفت فوقها، بقعة سودا،"
+  },
+  {
+   "line": 13,
+   "file": "line13.mp3",
+   "duration": 1.541,
+   "speech_start": 0.065,
+   "speech_end": 1.417,
+   "text": "استعد، بتنفجر!"
+  },
+  {
+   "line": 14,
+   "file": "line14.mp3",
+   "duration": 2.638,
+   "speech_start": 0.093,
+   "speech_end": 2.574,
+   "text": "تابعني، عندي قصة جديدة، بكرة!"
+  }
+ ]
+}
