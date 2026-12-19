@@ -2,7 +2,7 @@
 
 This repo is an autopilot for an Arabic science-explainer YouTube Shorts channel. A scheduled session runs once a day and makes **two** Shorts (owner's choice since 2026-11-24). Run steps 2–3 once, then steps 4–10 for video A, then again for video B, then 11–12.
 The goal the owner set: steady growth toward YouTube monetization. Optimise for retention (average view duration), returning viewers and consistency, not raw volume.
-**Every video also gets an English version** (owner's request, 2026-11-24): same animation, English captions, English voice, English title. Build and publish it too (see "English version" below).
+**Arabic only (owner's decision 2026-12-19):** English versions are STOPPED. Do not write English lines, build `video-en.mp4`, or schedule English posts (the 15:30 and 21:00 slots are no longer used). Each run makes and schedules only the two Arabic videos; build with `engine/make.sh episodes/<ep> ar` and leave the `"en"` block out of script.json. The "English version" section below is kept for reference only; ignore it unless the owner turns English back on.
 **The owner chose fully automatic publishing.** Publish only if every check below passes. If anything fails, publish nothing and report the failure.
 
 **Arabic voice and language (owner's decision 2026-12-08, replaces the fusha rules below):** narrate with the owner-approved **cloned voice on ElevenLabs** in **white Saudi dialect (لهجة سعودية بيضاء)**. In script.json set `"voice":"elevenlabs"`, `"voice_id":"8SZpXaNXnp05c6v5xLyv"`, `"model":"eleven_v3"`, `"rate":"+0%"` (the owner compared samples and chose v3). The API key is injected by the session proxy for api.elevenlabs.io; never put a key in files. The owner has the voice owner's permission.
@@ -41,7 +41,7 @@ Why: about 70,000 views since 2026-11-23 (2,500–4,000 a day) but only 35 subsc
   `https://raw.githubusercontent.com/hashem9966/youtube-shorts/main/<path>`. Metricool downloads the video from that URL.
 - Voice: edge-tts `ar-SA-HamedNeural`, rate `+5%` (host `speech.platform.bing.com` is allowed in this environment; `engine/voice.py` passes the session proxy).
 
-## English version
+## English version (STOPPED 2026-12-19, reference only)
 - `script.json` gets an `"en"` block: `{"title", "voice":"en-US-AndrewNeural", "rate":"+10%", "lines":[{"caption","tts"?}...]}` with exactly one entry per Arabic line (timing is shared). Write natural, punchy English for a global audience, not a word-for-word translation; keep each line ≤ 7 words.
 - In `scene.js`, write every on-screen word as `T('عربي','English')`, lay out multi-word headlines left-to-right when `LANG==='en'`, and use western digits in English (`T(AR(n), String(n))`). Set `window.HIGHLIGHT` with Arabic and English keywords. See the reference episode.
 - Hooks: the English hook is scored directly with `hookscore.py`; titles with `title.py`. Store the English title, description and tags under `"en"` in `meta.json`.
@@ -94,8 +94,8 @@ Why: about 70,000 views since 2026-11-23 (2,500–4,000 a day) but only 35 subsc
     Then Metricool `createScheduledPost` with:
     - providers `[{"network":"youtube"}]`, media `[raw video URL]`, text = description, autoPublish true;
     - youtubeData `{"title":…, "type":"short", "privacy":"public", "tags":[…], "category":"EDUCATION", "madeForKids":false, "isAiGeneratedContent":false}`;
-    - publicationDate `{"dateTime":"<tomorrow>T13:00:00"|"<tomorrow>T18:00:00","timezone":"Asia/Riyadh"}` for video A and B (English: `<tomorrow>T15:30:00` and `<tomorrow>T21:00:00`);
-    - firstCommentText: one short question to the viewers about the topic (fusha for Arabic, English for English), to start comments.
+    - publicationDate `{"dateTime":"<tomorrow>T13:00:00"|"<tomorrow>T18:00:00","timezone":"Asia/Riyadh"}` for video A and B;
+    - firstCommentText: one short question to the viewers about the topic (white dialect allowed), to start comments.
     Confirm the response shows the youtube provider PENDING or PUBLISHED.
 11. **Log.** Append a row to `log.md` with the date, topic, title, video path, Metricool plannerUrl and status. Commit and push.
 12. **Report**, in Arabic and short. The owner asked to be told when the day's content is ready, so first send a push notification with the PushNotification tool (load it with ToolSearch "select:PushNotification"). Make it one Arabic line, e.g. «فيديوهات اليوم جاهزة: <A> و<B>، أول نشر 1:00 الظهر». Then write the final message:
