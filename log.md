@@ -105,10 +105,10 @@
 | 2026-12-19 | الميكروويف (إنجليزي) | How a Microwave Heats Food: 2.5 Billion Flips a Second | episodes/2026-12-19-microwave/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=7538447583558389744 | مجدول 19/12 15:30 |
 | 2026-12-19 | لمعة الألماس (عربي) | لماذا يلمع الألماس أكثر من الزجاج؟ سر زاوية 24 درجة | episodes/2026-12-19-diamond/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-6077608721400705900 | مجدول 19/12 18:00 |
 | 2026-12-19 | لمعة الألماس (إنجليزي) | Why Diamonds Sparkle: the 24° Light Trap | episodes/2026-12-19-diamond/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=8951408876264178330 | مجدول 19/12 21:00 |
-| 2026-12-20 | الواي فاي (عربي) | كيف يعمل الواي فاي؟ موجة تهتز 2.4 مليار مرة بالثانية | episodes/2026-12-20-wifi/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-6447399838831393256 | مجدول 20/12 13:00 |
-| 2026-12-20 | الواي فاي (إنجليزي) | How Wi-Fi Works: 2.4 Billion Waves a Second | episodes/2026-12-20-wifi/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-2469546238154551607 | مجدول 20/12 15:30 |
-| 2026-12-20 | ظلام الليل (عربي) | ظلام الليل يكشف عمر الكون: 13.8 مليار سنة | episodes/2026-12-20-dark-night/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=6286424197133845673 | مجدول 20/12 18:00 |
-| 2026-12-20 | ظلام الليل (إنجليزي) | Why Is the Night Sky Dark? The 13.8-Billion-Year Clue | episodes/2026-12-20-dark-night/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=68714494906550938 | مجدول 20/12 21:00 |
+| 2026-12-20 | الواي فاي ج1 (عربي) | كيف يعمل الواي فاي؟ 2.4 مليار موجة بالثانية | الجزء 1 | episodes/2026-12-20-wifi/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-6447399838831393256 | مجدول 20/12 13:00 |
+| 2026-12-20 | الواي فاي (إنجليزي) | How Wi-Fi Works: 2.4 Billion Waves a Second | episodes/2026-12-20-wifi/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-2469546238154551607 | مسودة: أُوقف الإنجليزي 19/12 |
+| 2026-12-20 | ظلام الليل ج1 (عربي) | ظلام الليل يكشف عمر الكون: 13.8 مليار سنة | الجزء 1 | episodes/2026-12-20-dark-night/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=6286424197133845673 | مجدول 20/12 18:00 |
+| 2026-12-20 | ظلام الليل (إنجليزي) | Why Is the Night Sky Dark? The 13.8-Billion-Year Clue | episodes/2026-12-20-dark-night/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=68714494906550938 | مسودة: أُوقف الإنجليزي 19/12 |
 
 ## أرقام القناة اليومية
 | التاريخ | المشتركين | مشاهدات ٢٤ ساعة | مشاهدات ٧ أيام | أفضل فيديو | ملاحظة |
@@ -165,3 +165,7 @@
 - **هذا الأسبوع:** خلصت خطة content-plan.md يوم 16/12، وبعدها جرّبنا 3 مجالات جديدة: النبات (الأوراق)، والطقس (الأعاصير)، والمواد والضوء (الألماس). وكل خطاف صار فيه رقم صحيح (4 درجات، 180°، 500 كم، 2.5 مليار، 2.4 مرة).
 - **التغيير الوحيد للأسبوع القادم:** فيديو A دائمًا جهاز أو شيء في البيت يقدر المشاهد يجرّبه أو يلمسه (واي فاي، طباخ حثّي، باركود، فشار، شاحن لاسلكي)، وفيديو B للتجارب. ونبدأ الفيديو بالجهاز نفسه في أول ثانية، مو برسم عام.
 - **topics.md:** أعدت ترتيبه (مواضيع البيت أولًا)، وأضفت 8 مواضيع جديدة؛ صار فيه 20 موضوعًا.
+
+## قرارات المالك 2026-12-19
+- القناة جابت حوالي 70 ألف مشاهدة منذ 23/11 (2,500 إلى 4,000 يوميًا) مقابل 35 مشترك. فصار كل موضوع سلسلة من جزأين، وفي آخر كل فيديو دعوة للاشتراك، ورقم الجزء على الغلاف وفي العنوان. أُعيد بناء فيديوهات 20/12 كجزء أول.
+- أُوقفت النسخ الإنجليزية، والقناة صارت عربي فقط. منشورا 20/12 الإنجليزيان تحولا إلى مسودة.
