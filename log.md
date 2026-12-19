@@ -105,6 +105,10 @@
 | 2026-12-19 | الميكروويف (إنجليزي) | How a Microwave Heats Food: 2.5 Billion Flips a Second | episodes/2026-12-19-microwave/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=7538447583558389744 | مجدول 19/12 15:30 |
 | 2026-12-19 | لمعة الألماس (عربي) | لماذا يلمع الألماس أكثر من الزجاج؟ سر زاوية 24 درجة | episodes/2026-12-19-diamond/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-6077608721400705900 | مجدول 19/12 18:00 |
 | 2026-12-19 | لمعة الألماس (إنجليزي) | Why Diamonds Sparkle: the 24° Light Trap | episodes/2026-12-19-diamond/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=8951408876264178330 | مجدول 19/12 21:00 |
+| 2026-12-20 | الواي فاي (عربي) | كيف يعمل الواي فاي؟ موجة تهتز 2.4 مليار مرة بالثانية | episodes/2026-12-20-wifi/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-6447399838831393256 | مجدول 20/12 13:00 |
+| 2026-12-20 | الواي فاي (إنجليزي) | How Wi-Fi Works: 2.4 Billion Waves a Second | episodes/2026-12-20-wifi/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=-2469546238154551607 | مجدول 20/12 15:30 |
+| 2026-12-20 | ظلام الليل (عربي) | ظلام الليل يكشف عمر الكون: 13.8 مليار سنة | episodes/2026-12-20-dark-night/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=6286424197133845673 | مجدول 20/12 18:00 |
+| 2026-12-20 | ظلام الليل (إنجليزي) | Why Is the Night Sky Dark? The 13.8-Billion-Year Clue | episodes/2026-12-20-dark-night/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8317657&openWithPostUuid=68714494906550938 | مجدول 20/12 21:00 |
 
 ## أرقام القناة اليومية
 | التاريخ | المشتركين | مشاهدات ٢٤ ساعة | مشاهدات ٧ أيام | أفضل فيديو | ملاحظة |
@@ -139,6 +143,7 @@
 | 2026-12-16 | 33 (+1) | غير متاح في Metricool | غير متاح | — | منشورات اليوم (النجوم والنحلة) PENDING. أول يوم بعد content-plan: مواضيع من topics.md. |
 | 2026-12-17 | 33 (+0) | غير متاح في Metricool | غير متاح | — | منشورات اليوم (الثلاجة والأوراق) PENDING. |
 | 2026-12-18 | 35 (+2) | غير متاح في Metricool | غير متاح | — | منشورات اليوم (السماعات والأعاصير) PENDING. مراجعة الجمعة مكتوبة أسفل. |
+| 2026-12-19 | 35 (+0) | غير متاح في Metricool | غير متاح | — | منشورات اليوم (الميكروويف والألماس) PENDING. |
 
 ## مراجعة الجمعة 2026-12-04
 - **البيانات:** القناة عمرها 12 يومًا، وفيها حوالي 40 فيديو منشور (عربي وإنجليزي). المشتركون ارتفعوا من 7 (27/11) إلى 17. Metricool ما زال لا يعطي مشاهدات ولا مدة مشاهدة لأي فيديو (YTVP فارغة)، فلا يمكن ترتيب المواضيع أو الخطافات بالأرقام.
