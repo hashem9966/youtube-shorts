@@ -19,41 +19,41 @@ Your router is a tiny radio station.
 It turns photos into ones and zeros,
 
 6
-00:00:09,393 --> 00:00:11,171
+00:00:09,393 --> 00:00:11,170
 and reshapes the wave for each digit.
 
 7
-00:00:11,371 --> 00:00:12,755
+00:00:11,370 --> 00:00:12,754
 The wave flies at light speed,
 
 8
-00:00:12,755 --> 00:00:14,043
+00:00:12,754 --> 00:00:14,042
 through walls, to your phone.
 
 9
-00:00:14,043 --> 00:00:15,759
+00:00:14,042 --> 00:00:15,758
 Its antenna rebuilds the photo.
 
 10
-00:00:15,959 --> 00:00:17,327
+00:00:15,958 --> 00:00:17,325
 But walls weaken it bit by bit,
 
 11
-00:00:17,327 --> 00:00:19,239
-and microwaves use a nearby frequency,
+00:00:17,325 --> 00:00:18,628
+But there's a device in your kitchen
 
 12
-00:00:19,239 --> 00:00:20,625
-so it can slow your Wi-Fi!
+00:00:18,628 --> 00:00:19,938
+running on a nearby wave,
 
 13
-00:00:20,825 --> 00:00:23,236
-The fix? The 5 GHz network:
+00:00:20,138 --> 00:00:21,346
+and it can slow your Wi-Fi!
 
 14
-00:00:23,236 --> 00:00:24,972
-faster, but shorter range.
+00:00:21,346 --> 00:00:23,013
+What is it, and what's the fix?
 
 15
-00:00:25,172 --> 00:00:26,797
-Wi-Fi is radio for data!
+00:00:23,213 --> 00:00:25,839
+Part 2 tomorrow: subscribe, don't miss it!

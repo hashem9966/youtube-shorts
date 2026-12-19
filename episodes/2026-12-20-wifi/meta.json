@@ -1,8 +1,8 @@
 {
  "ar": {
-  "title": "كيف يعمل الواي فاي؟ موجة تهتز 2.4 مليار مرة بالثانية",
+  "title": "كيف يعمل الواي فاي؟ 2.4 مليار موجة بالثانية | الجزء 1",
   "cover_text": "راديو خفي",
-  "description": "كيف يعمل الواي فاي؟ الراوتر محطة راديو صغيرة: يحول الصور والرسائل إلى أصفار وآحاد، ويغير شكل موجة راديو تهتز حوالي 2.4 مليار مرة في الثانية. الموجة تطير بسرعة الضوء وتخترق الجدران حتى يقرأها هوائي جوالك.\nالجدران تضعف الإشارة، والميكروويف يعمل على موجة قريبة فقد يبطئ النت. شبكة 5 جيجا أسرع لكن مداها أقصر.\n\n#علوم #تقنية #shorts",
+  "description": "كيف يعمل الواي فاي؟ الراوتر محطة راديو صغيرة: يحول الصور والرسائل إلى أصفار وآحاد، ويغير شكل موجة راديو تهتز حوالي 2.4 مليار مرة في الثانية، تطير بسرعة الضوء وتخترق الجدران حتى يقرأها هوائي جوالك.\nلكن في مطبخك جهاز يعمل على موجة قريبة ويقدر يبطئ النت. ما هو؟ الجزء الثاني بكرة، اشترك عشان ما يفوتك.\n\n#علوم #تقنية #shorts",
   "tags": [
    "كيف يعمل الواي فاي",
    "الواي فاي",
@@ -15,12 +15,12 @@
    "تقنية",
    "علوم"
   ],
-  "first_comment": "الراوتر عندكم في أي غرفة؟ والنت يوصل لكل البيت؟ 📶👇"
+  "first_comment": "توقّع: وش الجهاز اللي في مطبخك ويبطئ النت؟ 📶👇"
  },
  "en": {
-  "title": "How Wi-Fi Works: 2.4 Billion Waves a Second",
+  "title": "How Wi-Fi Works, Part 1: 2.4 Billion Waves a Second",
   "cover_text": "Hidden radio",
-  "description": "How does Wi-Fi work? Your router is a tiny radio station: it turns photos and messages into ones and zeros and reshapes a radio wave that vibrates about 2.4 billion times a second. The wave travels at light speed, through walls, to your phone's antenna.\nWalls weaken it, and microwave ovens run on a nearby frequency, so they can slow your Wi-Fi. 5 GHz is faster but has shorter range.\n\n#science #tech #shorts",
+  "description": "How does Wi-Fi work? Your router is a tiny radio station: it turns photos and messages into ones and zeros and reshapes a radio wave that vibrates about 2.4 billion times a second, flying at light speed through walls to your phone's antenna.\nBut a device in your kitchen runs on a nearby wave and can slow your Wi-Fi. Which one? Part 2 tomorrow. Subscribe so you don't miss it.\n\n#science #tech #shorts",
   "tags": [
    "how wifi works",
    "wifi",
@@ -33,7 +33,7 @@
    "technology",
    "science shorts"
   ],
-  "first_comment": "Which room is your router in, and does Wi-Fi reach everywhere? 📶👇"
+  "first_comment": "Guess: which kitchen device can slow your Wi-Fi? 📶👇"
  },
  "hooks": [
   {
@@ -77,5 +77,11 @@
    "claim": "Data is sent by changing (modulating) the radio wave; the phone antenna decodes it",
    "source": "Standard radio/Wi-Fi physics (MetaGeek)"
   }
- ]
+ ],
+ "series": {
+  "name": "الواي فاي",
+  "part": 1,
+  "of": 2,
+  "next": "Part 2 (2026-12-21 13:00): the kitchen device is the microwave (2.45 GHz) + fix: 5 GHz, router placement"
+ }
 }

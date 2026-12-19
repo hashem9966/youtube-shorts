@@ -1,8 +1,8 @@
 {
  "ar": {
-  "title": "ظلام الليل يكشف عمر الكون: 13.8 مليار سنة",
+  "title": "ظلام الليل يكشف عمر الكون: 13.8 مليار سنة | الجزء 1",
   "cover_text": "ليش أسود؟",
-  "description": "لماذا السماء مظلمة في الليل رغم مليارات النجوم؟ لو كان الكون بلا نهاية وبلا بداية، لكان في كل اتجاه نجمة ولصارت السماء مضيئة مثل الشمس. هذا لغز أولبرز.\nالحل: عمر الكون حوالي 13.8 مليار سنة، فضوء النجوم البعيدة جدًا لم يصل بعد، وتمدد الكون يمط الضوء حتى لا نراه.\n\n#علوم #فضاء #shorts",
+  "description": "لماذا السماء مظلمة في الليل رغم مليارات النجوم؟ لو كان الكون بلا نهاية وبلا بداية لصارت السماء مضيئة مثل الشمس. هذا لغز أولبرز.\nأول جزء من الحل: عمر الكون حوالي 13.8 مليار سنة، فضوء النجوم البعيدة جدًا لم يصل بعد. وفيه سر أغرب: الكون نفسه يمط الضوء. الجزء الثاني بكرة، اشترك عشان ما يفوتك.\n\n#علوم #فضاء #shorts",
   "tags": [
    "لماذا السماء مظلمة في الليل",
    "لغز أولبرز",
@@ -15,12 +15,12 @@
    "علوم",
    "حقائق علمية"
   ],
-  "first_comment": "متى آخر مرة شفت سما مليانة نجوم بعيد عن أنوار المدينة؟ ✨👇"
+  "first_comment": "وين تتوقع يروح الضوء لما ينمط؟ اكتب توقعك ✨👇"
  },
  "en": {
-  "title": "Why Is the Night Sky Dark? The 13.8-Billion-Year Clue",
+  "title": "Why Is the Night Sky Dark? Part 1: 13.8 Billion Years",
   "cover_text": "Black sky?",
-  "description": "Why is the night sky dark if there are billions of stars? If space were endless and eternal, every direction would end on a star and the whole sky would blaze. This is Olbers' paradox.\nThe answer: the universe is about 13.8 billion years old, so light from the farthest stars hasn't reached us yet, and expanding space stretches light until we can't see it.\n\n#science #space #shorts",
+  "description": "Why is the night sky dark if there are billions of stars? If space were endless and eternal, the whole sky would blaze. This is Olbers' paradox.\nPart one of the answer: the universe is about 13.8 billion years old, so light from the farthest stars hasn't reached us yet. And there's a stranger secret: space itself stretches light. Part 2 tomorrow. Subscribe so you don't miss it.\n\n#science #space #shorts",
   "tags": [
    "why is the night sky dark",
    "olbers paradox",
@@ -33,7 +33,7 @@
    "science shorts",
    "science facts"
   ],
-  "first_comment": "When did you last see a sky full of stars, far from city lights? ✨👇"
+  "first_comment": "Where do you think stretched light goes? Guess below ✨👇"
  },
  "hooks": [
   {
@@ -74,5 +74,11 @@
    "source": "Penn State ASTRO 801; MIT notes"
   }
  ],
- "hook_note": "Kept the 37-point hook: the 52-point option states the answer in the first line and kills the curiosity gap."
+ "hook_note": "Kept the 37-point hook: the 52-point option states the answer in the first line and kills the curiosity gap.",
+ "series": {
+  "name": "ظلام الليل",
+  "part": 1,
+  "of": 2,
+  "next": "Part 2 (2026-12-21 18:00): expansion stretches light (redshift) beyond what eyes see; the Big Bang's afterglow is now microwaves (CMB)"
+ }
 }

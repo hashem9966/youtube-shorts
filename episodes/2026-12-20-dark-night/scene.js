@@ -47,7 +47,7 @@ function S4(t){ // far starlight hasn't arrived yet 16.8–23.0
   for(let i=0;i<10;i++){const an=i*.628+.3,rr2=(i%2?190:250);starDot(cx+Math.cos(an)*rr2,cy+Math.sin(an)*rr2,8,STAR,R)}
   const f=seg(t,19.0,21.0);for(let i=0;i<8;i++){const an=i*.785+.1,d=470;const sx=cx+Math.cos(an)*d,sy=cy+Math.sin(an)*d*.8;if(sy<380||sy>1290)continue;starDot(sx,sy,9,'#C9B37A',f*.6);
     const p=((t*.3+i/8)%1)*.35;X.save();X.globalAlpha*=f*.8;X.beginPath();X.arc(lerp(sx,cx,p),lerp(sy,cy,p),6,0,7);X.fillStyle=LITE;X.fill();X.restore()}
-  if(seg(t,21.0,21.4)>0)stroked(T('في الطريق!','On the way!'),cx,1260,56,RED,'center',seg(t,21.0,21.4),9);
+  if(seg(t,21.0,21.4)>0)stroked(T('وفيه سر أغرب…','A stranger secret…'),cx,1260,56,SP,'center',seg(t,21.0,21.4),9);
   X.restore()}
 function S5(t){ // expansion stretches light until it's invisible 23.0–26.8
   const a=sceneAlpha(t,23.0,26.8);if(a<=0)return;X.save();X.globalAlpha=a;
@@ -56,15 +56,18 @@ function S5(t){ // expansion stretches light until it's invisible 23.0–26.8
   const col=s<.5?(s<.25?'#5EC8FF':'#FFE45C'):(s<.8?RD2:IR);
   X.save();X.strokeStyle=col;X.lineWidth=10;X.shadowColor=col;X.shadowBlur=16;X.globalAlpha*=1-seg(t,25.4,26.4)*.8;X.beginPath();for(let x=120;x<=960;x+=4){const yy=820-Math.sin((x-120)/len*6.283-t*3)*90;x==120?X.moveTo(x,yy):X.lineTo(x,yy)}X.stroke();X.restore();
   arrow(380,560,180,560,RD2,8,seg(t,23.4,23.8));arrow(700,560,900,560,RD2,8,seg(t,23.4,23.8));
-  if(seg(t,25.0,25.4)>0){eye(540,1120,.8,1);stroked('✗',640,1080,60,RED,'center',seg(t,25.4,25.8),8);txt(T('ما نشوفه','Invisible'),540,1250,46,RED,900,'center',seg(t,25.4,25.8))}
+  const q=back(seg(t,25.0,25.4));if(q>0){X.save();X.translate(540,1150);X.scale(q,q);stroked(T('وين يروح؟','Where does it go?'),0,0,T(76,64),SP,'center',1,12);X.restore()}
   X.restore()}
-function S6(t){ // payoff 26.8–30
-  const a=sceneAlpha(t,26.8,31);if(a<=0)return;X.save();X.globalAlpha=a;
-  sky(t,1,180);ground(t,1);
-  stroked(T('الظلام = عمر الكون','Dark = the universe\'s age'),540,620,T(68,60),SP,'center',seg(t,27.1,27.5),12);
-  const f=back(seg(t,28.4,28.8));if(f>0){const lab=T('تابع للمزيد','Follow for more');X.save();X.translate(540,1270);X.scale(f,f);X.font='900 44px Cairo';const w=X.measureText(lab).width+90;
-    rr(-w/2,-38,w,76,38);X.fillStyle=RED;X.fill();X.restore();txt(lab,540,1272,44,WH,900,'center',f)}
-  X.restore()}
+function S6(t){ // part 2 tomorrow + subscribe 26.8–30
+  const a=sceneAlpha(t,26.8,31);if(a<=0)return;X.save();X.globalAlpha=a;sky(t,1,120);ground(t,1);endCard(t,27.0,SP);X.restore()}
+function endCard(t,t0,col){ // series end card: part 2 tomorrow + subscribe
+  const p=back(seg(t,t0,t0+.4));if(p>0){X.save();X.translate(540,560);X.scale(p,p);stroked(T('الجزء ٢ بكرة','Part 2 tomorrow'),0,0,T(92,80),col,'center',1,12);X.restore()}
+  const s=back(seg(t,t0+.6,t0+1.0));if(s>0){X.save();X.translate(540,820);X.scale(s,s);const lab=T('اشترك','Subscribe');X.font='900 72px Cairo';const w=X.measureText(lab).width+200;
+    rr(-w/2,-70,w,140,70);X.fillStyle='#FF0033';X.fill();X.restore();txt(lab,540+T(-40,40)*s,826,72,WH,900,'center',s);
+    // bell
+    const bx=540+T(1,-1)*(-(X.measureText?0:0))+T(150,-170),by=820,sw=Math.sin(t*14)*.25*seg(t,t0+1.0,t0+1.3);X.save();X.globalAlpha*=s;X.translate(bx,by);X.rotate(sw);X.beginPath();X.moveTo(-26,18);X.quadraticCurveTo(-26,-30,0,-32);X.quadraticCurveTo(26,-30,26,18);X.closePath();X.fillStyle=WH;X.fill();X.beginPath();X.arc(0,24,8,0,7);X.fill();X.restore()}
+  const h=seg(t,t0+1.3,t0+1.7);if(h>0)txt(T('عشان ما يفوتك','So you don\'t miss it'),540,1010,48,WH,800,'center',h);
+}
 function drawScenes(t){S1(t);S2(t);S3(t);S4(t);S5(t);S6(t)}
-function drawCover(){bg(3);sky(1,1,220);ground(1,1);stroked('?',540,820,220,SP,'center',1,16);stroked(T('ليش أسود؟','Black sky?'),540,330,T(110,96),SP,'center',1,16)}
+function drawCover(){bg(3);sky(1,1,220);ground(1,1);stroked('?',540,820,220,SP,'center',1,16);stroked(T('ليش أسود؟','Black sky?'),540,330,T(110,96),SP,'center',1,16);rr(390,1160,300,90,45);X.fillStyle=RED;X.fill();txt(T('الجزء ١','Part 1'),540,1207,52,WH,900,'center',1)}
 window.drawScenes=drawScenes;window.drawCover=drawCover;

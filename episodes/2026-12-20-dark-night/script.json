@@ -101,16 +101,16 @@
    ]
   },
   {
-   "caption": "والكون يتمدد ويمط الضوء",
-   "tts": "والكون، يتمدّد، ويمطّ الضوء،",
+   "caption": "بس فيه سر ثاني أغرب",
+   "tts": "بس فيه، سر ثاني، أغرب!",
    "at": [
     20.8,
     23.0
    ]
   },
   {
-   "caption": "لين يصير ضوء ما نشوفه",
-   "tts": "لين يصير، ضوء ما نشوفه.",
+   "caption": "الكون نفسه يمط الضوء!",
+   "tts": "الكون نفسه، يمطّ الضوء!",
    "at": [
     23.2,
     25.0
@@ -118,16 +118,16 @@
    "scene_start": true
   },
   {
-   "caption": "فالظلام دليل إن للكون بداية!",
-   "tts": "فالظلام، دليل، إن للكون بداية!",
+   "caption": "كيف؟ ووين يروح الضوء؟",
+   "tts": "كيف؟ ووين يروح الضوء؟",
    "at": [
     25.0,
     26.8
    ]
   },
   {
-   "caption": "الليل الأسود يحكي عمر الكون!",
-   "tts": "يعني الليل الأسود، يحكي عمر الكون!",
+   "caption": "الجزء الثاني بكرة، اشترك لا يفوتك!",
+   "tts": "الجزء الثاني بكرة، اشترك لا يفوتك!",
    "at": [
     27.0,
     29.9
@@ -271,16 +271,16 @@
     "caption": "still hasn't arrived!"
    },
    {
-    "caption": "And stretching space stretches the light,"
+    "caption": "But there's an even stranger secret:"
    },
    {
-    "caption": "until our eyes can't see it."
+    "caption": "space itself stretches light!"
    },
    {
-    "caption": "So the dark proves the universe began!"
+    "caption": "How? And where does the light go?"
    },
    {
-    "caption": "Black night tells the universe's age!"
+    "caption": "Part 2 tomorrow: subscribe, don't miss it!"
    }
   ]
  }

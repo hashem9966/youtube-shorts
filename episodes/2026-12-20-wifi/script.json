@@ -93,24 +93,24 @@
    "scene_start": true
   },
   {
-   "caption": "والميكروويف موجته قريبة منها",
-   "tts": "والميكروويف، موجته قريبة منها،",
+   "caption": "بس فيه جهاز في مطبخك",
+   "tts": "بس فيه جهاز، في مطبخك،",
    "at": [
     18.8,
     20.8
    ]
   },
   {
-   "caption": "فلما يشتغل ممكن يبطئ النت!",
-   "tts": "فلمّا يشتغل، ممكن يبطّئ النت!",
+   "caption": "يشتغل على موجة قريبة منها",
+   "tts": "يشتغل، على موجة قريبة منها،",
    "at": [
     20.8,
     23.0
    ]
   },
   {
-   "caption": "والحل؟ شبكة الخمسة جيجا",
-   "tts": "والحلّ؟ شبكة الخمسة جيجا،",
+   "caption": "ويقدر يبطئ النت عندك!",
+   "tts": "ويقدر، يبطّئ النت عندك!",
    "at": [
     23.2,
     25.0
@@ -118,16 +118,16 @@
    "scene_start": true
   },
   {
-   "caption": "أسرع بس ما توصل بعيد",
-   "tts": "أسرع، بس ما توصل بعيد.",
+   "caption": "وش هو؟ وكيف تحل المشكلة؟",
+   "tts": "وش هو؟ وكيف تحلّ المشكلة؟",
    "at": [
     25.0,
     26.8
    ]
   },
   {
-   "caption": "الواي فاي راديو للأرقام!",
-   "tts": "يعني الواي فاي، راديو، للأرقام!",
+   "caption": "الجزء الثاني بكرة، اشترك لا يفوتك!",
+   "tts": "الجزء الثاني بكرة، اشترك لا يفوتك!",
    "at": [
     27.0,
     29.9
@@ -272,19 +272,19 @@
     "caption": "But walls weaken it bit by bit,"
    },
    {
-    "caption": "and microwaves use a nearby frequency,"
+    "caption": "But there's a device in your kitchen"
    },
    {
-    "caption": "so it can slow your Wi-Fi!"
+    "caption": "running on a nearby wave,"
    },
    {
-    "caption": "The fix? The 5 GHz network:"
+    "caption": "and it can slow your Wi-Fi!"
    },
    {
-    "caption": "faster, but shorter range."
+    "caption": "What is it, and what's the fix?"
    },
    {
-    "caption": "Wi-Fi is radio for data!"
+    "caption": "Part 2 tomorrow: subscribe, don't miss it!"
    }
   ]
  }

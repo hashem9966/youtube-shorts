@@ -21,6 +21,13 @@ The goal the owner set: steady growth toward YouTube monetization. Optimise for 
 Report to the owner in Arabic. **Links are clickable** (markdown `[text](url)`), never only inside a code block, so the owner opens them with one tap (owner's request 2026-12-18). **Text the owner may copy (titles, key names, text to paste) goes in its own code block** (```), so the app shows a copy button next to it (owner's request 2026-12-08).
 The skills mention `~/.claude/youtube/voice.md` and asking for the creator's videos: this channel has no voice file and nobody to ask during the run. The voice is the reference episode's style. Skip that step and do not wait for input. The skills' "ship it, or change it?" gate is replaced by the owner's standing approval above.
 
+## Series format (owner's request 2026-12-19, from 2026-12-20 on)
+Why: about 70,000 views since 2026-11-23 (2,500–4,000 a day) but only 35 subscribers; people watch and leave. The goal now is subscribers.
+- **Every topic is a two-part series.** Part 1 explains the first half and stops at the best moment (an open question the viewer wants answered); Part 2, published the next day in the same slot (A at 13:00, B at 18:00), opens with a 1-line recap and finishes the story with the payoff. Then start a new series in that slot. So on any day each slot carries either a Part 1 (new topic) or a Part 2 (yesterday's topic). Pick a new topic only for a slot whose last post was a Part 2.
+- **Clear subscribe call at the end of every Short**, spoken and on screen: Part 1 ends «الجزء الثاني بكرة، اشترك لا يفوتك!»; Part 2 ends by teasing the next series, e.g. «بكرة سلسلة جديدة: <teaser>، اشترك!». The last scene shows a red «اشترك» button with a bell (see `endCard` in episodes/2026-12-20-wifi/scene.js). English: «Part 2 tomorrow: subscribe, don't miss it!».
+- **Part number on the cover and in the title:** cover gets a red pill «الجزء ١» / «Part 1»; titles end with « | الجزء 1» (Arabic) or include «Part 1» (English). Store `"series": {"name","part","of","next"}` in meta.json; `next` says what Part 2 must cover.
+- Part 2 must still stand on its own for a new viewer (recap line), and both parts follow every other rule in this file (facts, 30–35 s, hook with a number, sounds, drawing quality). The first comment of a Part 1 asks viewers to guess the answer.
+
 ## Fixed facts
 - Metricool brand (blogId): `8317657`, timezone `Asia/Riyadh`, YouTube is the only connected network.
   - **Two Metricool connectors may be attached.** The second one belongs to a different channel, How Money Moves (brand 8401702). Never use it.

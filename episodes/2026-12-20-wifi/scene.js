@@ -43,24 +43,24 @@ function S4(t){ // walls weaken it; microwave nearby frequency can slow Wi-Fi 16
   const a=sceneAlpha(t,16.8,23.0);if(a<=0)return;X.save();X.globalAlpha=a;
   const s1=1-seg(t,18.8,19.2);
   if(s1>0){X.save();X.globalAlpha*=s1;chip(T('الجدران','Walls'),BRK,1);[340,540,740].forEach(x=>wall(x,640,400,1));wave(120,960,840,80,110,-t*12,WV,8,1,x=>x<340?80:x<540?55:x<740?32:16);X.restore()}
-  const s2=seg(t,19.0,19.4);if(s2>0){X.save();X.globalAlpha*=s2;chip(T('الميكروويف','The microwave'),MW,1);oven(300,900,.75,1);phone(820,880,.6,1,0,t);
-    wave(440,720,800,40,110,-t*12,WV,7,1);wave(440,720,800,40,97,-t*15,MW,7,seg(t,19.4,19.8));
-    const sp=seg(t,21.0,21.4);if(sp>0){X.save();X.globalAlpha*=sp;X.strokeStyle=RED;X.lineWidth=10;X.lineCap='round';X.beginPath();X.arc(820,1140,40,t*6,t*6+4.5);X.stroke();X.restore();stroked(T('أبطأ!','Slower!'),820,1250,52,RED,'center',sp,8)}X.restore()}
+  const s2=seg(t,19.0,19.4);if(s2>0){X.save();X.globalAlpha*=s2;chip(T('في مطبخك…','In your kitchen…'),MW,1);oven(320,900,.75,1);X.save();X.globalAlpha*=.88;rr(140,780,360,240,24);X.fillStyle='#05070F';X.fill();X.restore();
+    stroked('?',320,900,140,SP,'center',1,12);phone(820,880,.6,1,0,t);wave(480,720,800,40,110,-t*12,WV,7,1);wave(480,720,800,40,97,-t*15,MW,7,seg(t,21.0,21.4));X.restore()}
   X.restore()}
-function S5(t){ // 5 GHz: faster but shorter range 23.0–26.8
+function S5(t){ // it can slow your Wi-Fi; what is it, and the fix? 23.0–26.8
   const a=sceneAlpha(t,23.0,26.8);if(a<=0)return;X.save();X.globalAlpha=a;
-  chip(T('٢٫٤ ضد ٥ جيجا','2.4 vs 5 GHz'),G5,1);router(540,860,.55,1,t);
-  const k=eo(seg(t,23.2,24.2));X.save();X.globalAlpha*=.8;X.strokeStyle=WV;X.lineWidth=8;X.setLineDash([16,12]);X.beginPath();X.arc(540,820,380*k,0,7);X.stroke();X.strokeStyle=G5;X.lineWidth=14;X.setLineDash([]);X.beginPath();X.arc(540,820,200*k,0,7);X.stroke();X.restore();
-  txt(T('٢٫٤: أبعد','2.4: farther'),540,420+0,40,WV,900,'center',seg(t,23.6,24.0));txt(T('٥: أسرع','5: faster'),540,600,40,G5,900,'center',seg(t,25.0,25.4));
-  for(let i=0;i<3;i++){const f=(t*1.4+i/3)%1;arrow(540+40,820-30+i*30,540+40+f*150,820-30+i*30,G5,6,seg(t,25.0,25.4)*(1-f))}
+  phone(540,860,1,1,0,t);const sp=seg(t,23.2,23.6);if(sp>0){X.save();X.globalAlpha*=sp*(1-seg(t,24.9,25.2));X.strokeStyle=RED;X.lineWidth=14;X.lineCap='round';X.beginPath();X.arc(540,820,60,t*6,t*6+4.5);X.stroke();X.restore();stroked(T('النت بطيء!','Slow Wi-Fi!'),540,480,64,RED,'center',sp*(1-seg(t,24.9,25.2)),10)}
+  const q=back(seg(t,25.0,25.4));if(q>0){X.save();X.translate(540,520);X.scale(q,q);stroked(T('وش هو؟ والحل؟','What is it? The fix?'),0,0,T(76,64),SP,'center',1,12);X.restore()}
   X.restore()}
-function S6(t){ // payoff 26.8–30
-  const a=sceneAlpha(t,26.8,31);if(a<=0)return;X.save();X.globalAlpha=a;
-  router(300,820,.55,1,t);phone(800,800,.65,1,1,t);wave(420,700,700,40,100,-t*12,WV,7,1);bits(330,560,t,1,9);
-  stroked(T('راديو للأرقام!','Radio for data!'),540,440,T(80,72),SP,'center',seg(t,27.1,27.5),12);
-  const f=back(seg(t,28.4,28.8));if(f>0){const lab=T('تابع للمزيد','Follow for more');X.save();X.translate(540,1270);X.scale(f,f);X.font='900 44px Cairo';const w=X.measureText(lab).width+90;
-    rr(-w/2,-38,w,76,38);X.fillStyle=RED;X.fill();X.restore();txt(lab,540,1272,44,WH,900,'center',f)}
-  X.restore()}
+function S6(t){ // part 2 tomorrow + subscribe 26.8–30
+  const a=sceneAlpha(t,26.8,31);if(a<=0)return;X.save();X.globalAlpha=a;router(540,1200,.4,1,t);endCard(t,27.0,WV);X.restore()}
+function endCard(t,t0,col){ // series end card: part 2 tomorrow + subscribe
+  const p=back(seg(t,t0,t0+.4));if(p>0){X.save();X.translate(540,560);X.scale(p,p);stroked(T('الجزء ٢ بكرة','Part 2 tomorrow'),0,0,T(92,80),col,'center',1,12);X.restore()}
+  const s=back(seg(t,t0+.6,t0+1.0));if(s>0){X.save();X.translate(540,820);X.scale(s,s);const lab=T('اشترك','Subscribe');X.font='900 72px Cairo';const w=X.measureText(lab).width+200;
+    rr(-w/2,-70,w,140,70);X.fillStyle='#FF0033';X.fill();X.restore();txt(lab,540+T(-40,40)*s,826,72,WH,900,'center',s);
+    // bell
+    const bx=540+T(1,-1)*(-(X.measureText?0:0))+T(150,-170),by=820,sw=Math.sin(t*14)*.25*seg(t,t0+1.0,t0+1.3);X.save();X.globalAlpha*=s;X.translate(bx,by);X.rotate(sw);X.beginPath();X.moveTo(-26,18);X.quadraticCurveTo(-26,-30,0,-32);X.quadraticCurveTo(26,-30,26,18);X.closePath();X.fillStyle=WH;X.fill();X.beginPath();X.arc(0,24,8,0,7);X.fill();X.restore()}
+  const h=seg(t,t0+1.3,t0+1.7);if(h>0)txt(T('عشان ما يفوتك','So you don\'t miss it'),540,1010,48,WH,800,'center',h);
+}
 function drawScenes(t){S1(t);S2(t);S3(t);S4(t);S5(t);S6(t)}
-function drawCover(){bg(3);router(300,900,.6,1,1);phone(800,880,.7,1,1,1);wave(430,700,760,45,100,0,WV,8,1);stroked(T('راديو خفي','Hidden radio'),540,380,T(110,96),SP,'center',1,16)}
+function drawCover(){bg(3);router(300,900,.6,1,1);phone(800,880,.7,1,1,1);wave(430,700,760,45,100,0,WV,8,1);stroked(T('راديو خفي','Hidden radio'),540,380,T(110,96),SP,'center',1,16);rr(390,1160,300,90,45);X.fillStyle=RED;X.fill();txt(T('الجزء ١','Part 1'),540,1207,52,WH,900,'center',1)}
 window.drawScenes=drawScenes;window.drawCover=drawCover;
