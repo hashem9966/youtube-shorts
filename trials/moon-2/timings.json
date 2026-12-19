@@ -1,0 +1,121 @@
+{
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "rate": "+8%",
+ "method": "one continuous read (seed 7) split at the gaps between lines using ElevenLabs character timestamps",
+ "total_duration": 30.644,
+ "lines": [
+  {
+   "line": 1,
+   "file": "line01.mp3",
+   "duration": 1.829,
+   "speech_start": 0.0,
+   "speech_end": 1.741,
+   "text": "طيب، الوجه الثاني، وش فيه؟"
+  },
+  {
+   "line": 2,
+   "file": "line02.mp3",
+   "duration": 2.429,
+   "speech_start": 0.041,
+   "speech_end": 2.367,
+   "text": "كثير، يسمّونه الوجه المظلم،"
+  },
+  {
+   "line": 3,
+   "file": "line03.mp3",
+   "duration": 1.463,
+   "speech_start": 0.025,
+   "speech_end": 1.383,
+   "text": "بس هو، مو مظلم أبد!"
+  },
+  {
+   "line": 4,
+   "file": "line04.mp3",
+   "duration": 2.456,
+   "speech_start": 0.046,
+   "speech_end": 2.398,
+   "text": "الشمس تنوّره، مثل وجهنا بالضبط،"
+  },
+  {
+   "line": 5,
+   "file": "line05.mp3",
+   "duration": 2.273,
+   "speech_start": 0.025,
+   "speech_end": 2.198,
+   "text": "بس إحنا، ما نشوفه من الأرض."
+  },
+  {
+   "line": 6,
+   "file": "line06.mp3",
+   "duration": 1.28,
+   "speech_start": 0.025,
+   "speech_end": 1.235,
+   "text": "أوّل مرة، شافه البشر،"
+  },
+  {
+   "line": 7,
+   "file": "line07.mp3",
+   "duration": 3.161,
+   "speech_start": 0.019,
+   "speech_end": 3.019,
+   "text": "بصور مركبة فضاء، سنة ألف وتسعمية، وتسعة وخمسين."
+  },
+  {
+   "line": 8,
+   "file": "line08.mp3",
+   "duration": 1.933,
+   "speech_start": 0.111,
+   "speech_end": 1.741,
+   "text": "وطلع شكله، غير!"
+  },
+  {
+   "line": 9,
+   "file": "line09.mp3",
+   "duration": 2.064,
+   "speech_start": 0.148,
+   "speech_end": 2.0,
+   "text": "بقع غامقة، أقل بكثير،"
+  },
+  {
+   "line": 10,
+   "file": "line10.mp3",
+   "duration": 1.254,
+   "speech_start": 0.037,
+   "speech_end": 1.148,
+   "text": "وحُفَر، في كل مكان."
+  },
+  {
+   "line": 11,
+   "file": "line11.mp3",
+   "duration": 3.344,
+   "speech_start": 0.065,
+   "speech_end": 3.194,
+   "text": "وفي ألفين وتسعطعش، نزلت عليه، أول مركبة."
+  },
+  {
+   "line": 12,
+   "file": "line12.mp3",
+   "duration": 2.116,
+   "speech_start": 0.099,
+   "speech_end": 2.05,
+   "text": "يعني القمر، ما يخبّي شي،"
+  },
+  {
+   "line": 13,
+   "file": "line13.mp3",
+   "duration": 2.038,
+   "speech_start": 0.019,
+   "speech_end": 1.907,
+   "text": "إحنا بس، واقفين بالجهة الغلط!"
+  },
+  {
+   "line": 14,
+   "file": "line14.mp3",
+   "duration": 3.004,
+   "speech_start": 0.093,
+   "speech_end": 2.944,
+   "text": "تابعني، عندي أسرار ثانية، كثير!"
+  }
+ ]
+}
