@@ -3,7 +3,7 @@
  "model": "eleven_v3",
  "rate": "+8%",
  "method": "one continuous read (seed 7) split at the gaps between lines using ElevenLabs character timestamps",
- "total_duration": 24.684,
+ "total_duration": 24.449,
  "lines": [
   {
    "line": 1,
@@ -88,10 +88,10 @@
   {
    "line": 11,
    "file": "line11.mp3",
-   "duration": 2.534,
-   "speech_start": 0.099,
-   "speech_end": 2.457,
-   "text": "لا! عيونه تشوف، زي عيوننا،"
+   "duration": 2.299,
+   "speech_start": 0.087,
+   "speech_end": 2.21,
+   "text": "لا! الخفّاش، مو أعمى،"
   },
   {
    "line": 12,
@@ -109,5 +109,6 @@
    "speech_end": 2.426,
    "text": "تابعني، عندي قصة جديدة، بكرة!"
   }
- ]
+ ],
+ "note": "line 11 re-voiced 2026-12-19 (taken from a fresh continuous read of echo-2 with the new text; full.mp3 is the original read)"
 }
