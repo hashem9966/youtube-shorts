@@ -1,0 +1,121 @@
+{
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "rate": "+8%",
+ "method": "one continuous read (seed 7) split at the gaps between lines using ElevenLabs character timestamps",
+ "total_duration": 32.417,
+ "lines": [
+  {
+   "line": 1,
+   "file": "line01.mp3",
+   "duration": 3.422,
+   "speech_start": 0.0,
+   "speech_end": 3.333,
+   "text": "ليش القمر، دايمًا يورّينا، نفس الوجه؟"
+  },
+  {
+   "line": 2,
+   "file": "line02.mp3",
+   "duration": 1.411,
+   "speech_start": 0.037,
+   "speech_end": 1.296,
+   "text": "سعيد يطالعه، كل ليلة،"
+  },
+  {
+   "line": 3,
+   "file": "line03.mp3",
+   "duration": 2.142,
+   "speech_start": 0.074,
+   "speech_end": 2.0,
+   "text": "ونفس البقع، بنفس المكان!"
+  },
+  {
+   "line": 4,
+   "file": "line04.mp3",
+   "duration": 2.377,
+   "speech_start": 0.111,
+   "speech_end": 2.185,
+   "text": "يعني القمر، ما يلف حول نفسه؟"
+  },
+  {
+   "line": 5,
+   "file": "line05.mp3",
+   "duration": 1.358,
+   "speech_start": 0.148,
+   "speech_end": 1.259,
+   "text": "لا، يلف!"
+  },
+  {
+   "line": 6,
+   "file": "line06.mp3",
+   "duration": 2.09,
+   "speech_start": 0.05,
+   "speech_end": 2.025,
+   "text": "بس على مهله، مرّة."
+  },
+  {
+   "line": 7,
+   "file": "line07.mp3",
+   "duration": 1.306,
+   "speech_start": 0.037,
+   "speech_end": 1.222,
+   "text": "لفّة وحدة، حول نفسه،"
+  },
+  {
+   "line": 8,
+   "file": "line08.mp3",
+   "duration": 1.959,
+   "speech_start": 0.056,
+   "speech_end": 1.796,
+   "text": "تاخذ حوالي، سبعة وعشرين يوم."
+  },
+  {
+   "line": 9,
+   "file": "line09.mp3",
+   "duration": 2.847,
+   "speech_start": 0.111,
+   "speech_end": 2.704,
+   "text": "وبنفس المدة، يلف حوالين الأرض."
+  },
+  {
+   "line": 10,
+   "file": "line10.mp3",
+   "duration": 2.325,
+   "speech_start": 0.111,
+   "speech_end": 2.185,
+   "text": "فيلف، ووجهه دايمًا علينا."
+  },
+  {
+   "line": 11,
+   "file": "line11.mp3",
+   "duration": 2.717,
+   "speech_start": 0.093,
+   "speech_end": 2.648,
+   "text": "والسبب، جاذبية الأرض،"
+  },
+  {
+   "line": 12,
+   "file": "line12.mp3",
+   "duration": 2.325,
+   "speech_start": 0.025,
+   "speech_end": 2.05,
+   "text": "فرملته من زمان، لين صار كذا."
+  },
+  {
+   "line": 13,
+   "file": "line13.mp3",
+   "duration": 2.429,
+   "speech_start": 0.241,
+   "speech_end": 2.204,
+   "text": "طيب، الوجه الثاني، وش فيه؟"
+  },
+  {
+   "line": 14,
+   "file": "line14.mp3",
+   "duration": 3.709,
+   "speech_start": 0.185,
+   "speech_end": 3.667,
+   "text": "تبي تعرف؟ تابعني، والجزء الثاني بكرة!"
+  }
+ ]
+}
