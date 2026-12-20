@@ -1,0 +1,57 @@
+{
+ "ar": {
+  "title": "ليش الميكروويف يبطئ النت؟ موجة 2.45 جيجا | الجزء 2",
+  "cover_text": "جار مزعج!",
+  "description": "لماذا يبطئ الميكروويف الواي فاي؟ الواي فاي يعمل على حوالي 2.4 جيجاهرتز، والميكروويف على حوالي 2.45 جيجاهرتز، يعني جيران في نفس الشارع. شبك الباب المعدني يحبس أغلب موجاته، لكن قليلًا منها يتسرب ويخلط على إشارة الواي فاي.\nالحل: استخدم شبكة 5 جيجا، أو أبعد الراوتر عن المطبخ. بكرة سلسلة جديدة: طباخ يطبخ بلا نار، اشترك.\n\n#علوم #تقنية #shorts",
+  "tags": [
+   "الميكروويف والواي فاي",
+   "لماذا يبطئ النت",
+   "الواي فاي",
+   "2.4 جيجا",
+   "5 جيجا",
+   "الراوتر",
+   "الميكروويف",
+   "تقنية",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "جربت تشغل الميكروويف وأنت تتفرج يوتيوب؟ لاحظت شي؟ 📶👇"
+ },
+ "series": {
+  "name": "الواي فاي",
+  "part": 2,
+  "of": 2,
+  "next": "New series 2026-12-22 13:00 (slot A): induction cooktop, cooking without fire (Part 1)"
+ },
+ "hooks": [
+  {
+   "ar": "تذكر، الجهاز اللي في مطبخك، ويبطّئ النت؟ إنّه، الميكروويف!",
+   "en": "Remember the kitchen device slowing your Wi-Fi? It's the microwave.",
+   "score": 41,
+   "used": true
+  },
+  {
+   "en": "Why does your Wi-Fi die when you heat food?",
+   "score": 57
+  },
+  {
+   "en": "Your microwave and your Wi-Fi share almost the same 2.4 GHz street.",
+   "score": 55
+  }
+ ],
+ "hook_note": "Part 2 must open with a recap of Part 1 (series rule), so the recap hook is used even though the stand-alone options score higher.",
+ "facts": [
+  {
+   "claim": "Microwave ovens run at about 2.45 GHz, next to 2.4 GHz Wi-Fi",
+   "source": "Gizmodo; ScienceABC; MetaGeek"
+  },
+  {
+   "claim": "The oven's metal mesh holds most microwaves in, but some leaks and interferes with 2.4 GHz Wi-Fi",
+   "source": "SlashGear; TinkerTry"
+  },
+  {
+   "claim": "5 GHz Wi-Fi is not affected by microwave ovens; moving the router away helps",
+   "source": "TinkerTry; SlashGear"
+  }
+ ]
+}

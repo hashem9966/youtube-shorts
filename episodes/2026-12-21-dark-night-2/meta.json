@@ -1,0 +1,57 @@
+{
+ "ar": {
+  "title": "ضوء الانفجار العظيم صار ميكروويف | الجزء 2",
+  "cover_text": "سر في مطبخك",
+  "description": "وين يروح الضوء لما الكون يمطّه؟ الكون يتمدد من حوالي 13.8 مليار سنة، فموجة الضوء تنمط معه: الأزرق يصير أحمر، والأحمر يصير ضوء ما تشوفه العين.\nوأقدم ضوء في الكون، ضوء الانفجار العظيم، انمط حتى صار موجات ميكروويف، نفس نوع موجات مطبخك، والتقطه العلماء سنة 1965. بكرة سلسلة جديدة: كيف تعرف الطيور طريقها؟ اشترك.\n\n#علوم #فضاء #shorts",
+  "tags": [
+   "إشعاع الخلفية الكونية",
+   "الانفجار العظيم",
+   "تمدد الكون",
+   "الانزياح الأحمر",
+   "لغز أولبرز",
+   "ميكروويف",
+   "عمر الكون",
+   "فلك",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "كنت تعرف إن فيه ضوء من بداية الكون حولنا الحين؟ 🌌👇"
+ },
+ "series": {
+  "name": "ظلام الليل",
+  "part": 2,
+  "of": 2,
+  "next": "New series 2026-12-22 18:00 (slot B): how migrating birds find their way (Part 1)"
+ },
+ "hooks": [
+  {
+   "ar": "تذكر، الضوء اللي الكون يمطّه؟ وين يروح؟",
+   "en": "Remember the light space stretches? You have it in your kitchen.",
+   "score": 43,
+   "used": true
+  },
+  {
+   "en": "You can't see it, but your night sky glows with 13.8-billion-year-old light.",
+   "score": 54
+  },
+  {
+   "en": "The Big Bang's light is now microwaves, like the ones in your kitchen.",
+   "score": 37
+  }
+ ],
+ "hook_note": "Part 2 must open with a recap of Part 1 (series rule).",
+ "facts": [
+  {
+   "claim": "Expansion of space stretches light to longer wavelengths (cosmological redshift): visible to infrared and beyond",
+   "source": "Penn State ASTRO 801; NASA"
+  },
+  {
+   "claim": "The oldest light (cosmic microwave background) is now microwaves",
+   "source": "NASA WMAP / ESA Planck pages"
+  },
+  {
+   "claim": "The CMB was discovered by Penzias and Wilson, published 1965 (Nobel Prize 1978)",
+   "source": "Nobel Prize in Physics 1978; NASA"
+  }
+ ]
+}
