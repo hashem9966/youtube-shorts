@@ -1,0 +1,319 @@
+{
+ "title": "How Gulf Countries Fund Themselves With No Income Tax",
+ "voice": "en-US-AndrewNeural",
+ "rate": "-6%",
+ "beats": [
+  {
+   "visual": "hook",
+   "chapter": "",
+   "sfx": [
+    [
+     "cash_register",
+     2,
+     0.4
+    ],
+    [
+     "impact",
+     5,
+     0.4
+    ]
+   ],
+   "lines": [
+    "Imagine getting your full salary every month. No income tax taken out. Not a single cent.",
+    "For millions of people working in Saudi Arabia, the UAE, Qatar, Kuwait and Bahrain, that's normal.",
+    "But these countries still build highways, airports, hospitals and entire new cities.",
+    "So who is paying for all of it?",
+    "The short answer is oil.",
+    "But oil alone isn't the full story, and the bill is quietly changing.",
+    "Let's follow the money."
+   ]
+  },
+  {
+   "visual": "map",
+   "chapter": "The zero club",
+   "sfx": [
+    [
+     "pop",
+     1,
+     0.4
+    ],
+    [
+     "ding",
+     4,
+     0.4
+    ]
+   ],
+   "lines": [
+    "Start with the map.",
+    "Saudi Arabia, the United Arab Emirates, Qatar, Kuwait and Bahrain charge no personal income tax on salaries.",
+    "Most countries in the world rely on income tax as one of their biggest sources of money.",
+    "Here, your pay slip simply has no tax line.",
+    "Oman, the sixth Gulf country, has just broken ranks.",
+    "In 2025, it passed a law for a five percent tax on very high incomes, starting in 2028.",
+    "It only applies above forty two thousand Omani rials a year, which is roughly one hundred nine thousand dollars.",
+    "So most people there still won't pay it. But it's the first personal income tax in the Gulf.",
+    "And remember, no income tax on salaries is not the same as no tax on business. Companies in the region often pay zakat or corporate tax, as we'll see."
+   ]
+  },
+  {
+   "visual": "oil",
+   "chapter": "Oil pays the bills",
+   "sfx": [
+    [
+     "water_pour",
+     2,
+     0.4
+    ],
+    [
+     "coins_drop",
+     4,
+     0.5
+    ]
+   ],
+   "lines": [
+    "So where does the money come from? Look at Saudi Arabia's own budget.",
+    "In 2024, the government collected about one point two six trillion riyals.",
+    "Around sixty percent of that came from oil.",
+    "In Kuwait it's even more extreme.",
+    "IMF figures suggest oil brought in more than ninety percent of government revenue in 2024.",
+    "In most countries, the government's biggest customer is its own people, through taxes.",
+    "In these countries, the biggest customer is the rest of the world, buying oil and gas.",
+    "That has a big upside: ordinary people keep more of what they earn.",
+    "But it also means the government's budget rises and falls with a price set in global markets, far away from home."
+   ]
+  },
+  {
+   "visual": "owner",
+   "chapter": "The state owns the oil",
+   "sfx": [
+    [
+     "metal_clank",
+     1,
+     0.4
+    ]
+   ],
+   "lines": [
+    "Here's the key difference.",
+    "In the Gulf, the oil under the ground belongs to the state.",
+    "So when oil is sold, the money flows to the government through national oil companies, as royalties, taxes and dividends.",
+    "In Saudi Arabia, that company is Aramco, and the state and its wealth fund own the large majority of it.",
+    "Think of the government less like a tax collector and more like the owner of a giant business.",
+    "It doesn't need to take a slice of your salary, because it already owns the most valuable thing in the country.",
+    "In most of the world, the oil or gas under your land can belong to private owners or companies who pay taxes on it.",
+    "In the Gulf, the whole country is, in a sense, a shareholder."
+   ]
+  },
+  {
+   "visual": "deal",
+   "chapter": "The unwritten deal",
+   "sfx": [
+    [
+     "paper",
+     2,
+     0.4
+    ]
+   ],
+   "lines": [
+    "Economists have a name for this setup. They call it a rentier state.",
+    "It means a state that lives mainly on income from natural resources, instead of taxing its people.",
+    "And it comes with an unwritten deal.",
+    "The state shares the oil money through public sector jobs, cheap energy, free healthcare and education, and housing support.",
+    "Citizens, in turn, pay little or no tax.",
+    "For decades, that deal worked, because there was a lot of oil and not that many people.",
+    "But there's a catch hiding inside it.",
+    "The catch is that the deal only works while the oil money keeps flowing, and keeps up with a growing population."
+   ]
+  },
+  {
+   "visual": "breakeven",
+   "chapter": "The breakeven problem",
+   "sfx": [
+    [
+     "rumble",
+     3,
+     0.3
+    ]
+   ],
+   "lines": [
+    "If your budget runs on oil, you're tied to the price of oil.",
+    "And the price of oil swings wildly.",
+    "It crashed in 2014, and in April 2020 a key US oil contract briefly traded below zero.",
+    "So economists track something called the fiscal breakeven price.",
+    "It's the oil price a country needs to balance its budget.",
+    "For Saudi Arabia, IMF and other estimates put it above ninety dollars a barrel.",
+    "For the UAE, it's estimated to be much lower, partly because its economy is more diversified.",
+    "When oil trades below that line, the government spends more than it earns.",
+    "In 2024, Saudi Arabia ran a budget deficit of about one hundred sixteen billion riyals.",
+    "To cover the gap, governments borrow by selling bonds, or draw on their savings.",
+    "That works for a while, but it can't go on forever."
+   ]
+  },
+  {
+   "visual": "funds",
+   "chapter": "Saving the oil",
+   "sfx": [
+    [
+     "bills_count",
+     2,
+     0.4
+    ]
+   ],
+   "lines": [
+    "The smart move is to save some of the oil money while prices are high.",
+    "That's what sovereign wealth funds are for.",
+    "Kuwait set up the world's oldest one in 1953, eight years before independence.",
+    "Today the Kuwait Investment Authority doesn't publish its size, but estimates put it near one trillion dollars.",
+    "Abu Dhabi, Qatar and Saudi Arabia run giant funds too.",
+    "They buy shares, property and companies all over the world.",
+    "The idea is simple: turn oil, which runs out, into investments that keep paying for generations.",
+    "Norway does something similar with its oil money, and that idea has become a model for resource-rich countries everywhere.",
+    "The bigger the fund, the less a country depends on this year's oil price."
+   ]
+  },
+  {
+   "visual": "vat",
+   "chapter": "Taxes, just not on income",
+   "sfx": [
+    [
+     "cash_register",
+     2,
+     0.5
+    ],
+    [
+     "card_tap",
+     4,
+     0.4
+    ]
+   ],
+   "lines": [
+    "Now, no income tax does not mean no tax.",
+    "In 2018, Saudi Arabia and the UAE both introduced a value added tax, like a sales tax, at five percent.",
+    "Then in July 2020, during the oil price crash, Saudi Arabia tripled its rate to fifteen percent.",
+    "That's higher than the sales tax in most US states.",
+    "So you don't pay tax when you earn money. You pay it when you spend it.",
+    "There are also excise taxes on things like tobacco and sugary drinks.",
+    "And in June 2023, the UAE started a nine percent corporate tax on business profits above three hundred seventy five thousand dirhams.",
+    "Value added tax is easy to collect, because it's built into every receipt at the till.",
+    "And it touches everyone who spends money in the country, including millions of visitors and foreign workers."
+   ]
+  },
+  {
+   "visual": "fees",
+   "chapter": "Fees everywhere",
+   "sfx": [
+    [
+     "typing",
+     1,
+     0.3
+    ],
+    [
+     "coins_drop",
+     3,
+     0.4
+    ]
+   ],
+   "lines": [
+    "Then there are fees, and they add up.",
+    "Most workers in the Gulf are foreign, and a lot of the fees land on them and their employers.",
+    "In Saudi Arabia, expatriates pay a fee of four hundred riyals a month for each family member living with them.",
+    "Employers pay a monthly levy for each foreign worker, eight hundred riyals when foreigners outnumber Saudis on staff.",
+    "Add visa fees, residency permits, licences and government services.",
+    "None of these are called income tax. But they bring money into the budget all the same.",
+    "For many foreign families, these fees can feel a lot like a tax, even if they're never called one."
+   ]
+  },
+  {
+   "visual": "why",
+   "chapter": "Why not tax income?",
+   "sfx": [
+    [
+     "magnet_snap",
+     2,
+     0.4
+    ]
+   ],
+   "lines": [
+    "So why don't they just add an income tax like everyone else?",
+    "Part of it is competition.",
+    "Zero income tax is a huge magnet for talent, companies and investment.",
+    "Bankers, engineers and entrepreneurs move to Dubai or Riyadh partly because of it.",
+    "Part of it is the unwritten deal. Changing it can be politically sensitive.",
+    "And part of it is practical. Collecting income tax needs a big tax system, which these countries never had to build.",
+    "That's why the first changes came as taxes on spending and business, not on salaries.",
+    "In other words, the Gulf chose to tax what you buy and what businesses earn, before it ever touched your salary."
+   ]
+  },
+  {
+   "visual": "future",
+   "chapter": "The race to diversify",
+   "sfx": [
+    [
+     "swell_reveal",
+     3,
+     0.3
+    ]
+   ],
+   "lines": [
+    "But the long-term math is changing.",
+    "Populations are growing, oil will not last forever, and the world is slowly shifting to other energy.",
+    "So the Gulf is racing to build other sources of income: tourism, finance, logistics, technology and entertainment.",
+    "In Saudi Arabia, non-oil revenue reached about five hundred billion riyals in 2024, around forty percent of the total.",
+    "Oman's new income tax shows where the region may head, slowly, over the coming decades.",
+    "Today, oil still pays most of the bill. The question is what will pay it next.",
+    "For people living there, the message is simple: the tax-free salary is real, but the bill for running the country is still being paid, just in a different way."
+   ]
+  },
+  {
+   "visual": "outro",
+   "chapter": "",
+   "sfx": [],
+   "lines": [
+    "So no income tax doesn't mean free money. It means oil, state ownership, spending taxes and fees are doing the work.",
+    "If you learned something, subscribe to How Money Moves for more on where money really comes from.",
+    "This video is for education only and is not financial advice."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Saudi Arabia 2024 actual revenue SAR 1,259 billion; oil SAR 756.6 billion (~60%); non-oil SAR 502.5 billion; spending ~SAR 1.37 trillion; deficit ~SAR 115.6 billion",
+   "source": "Saudi Ministry of Finance, Budget Performance Report Q4 2024; Argaam; Saudi Gazette",
+   "url": "https://mof.gov.sa/en/financialreport/2024/Documents/Q4E%202024-%20Final%20En.pdf"
+  },
+  {
+   "claim": "Kuwait 2024: oil revenue 70.2% of GDP vs total revenue 75.4% of GDP (over 90% of revenue)",
+   "source": "IMF, Kuwait 2024 Article IV Staff Report",
+   "url": "https://www.imf.org/en/Publications/CR/Issues/2024/12/07/Kuwait-2024-Article-IV-Consultation-Press-Release-Staff-Report-and-Statement-by-the-559194"
+  },
+  {
+   "claim": "Oman Personal Income Tax Law (Royal Decree 56/2025): 5% on income above OMR 42,000 from 1 January 2028; first in GCC",
+   "source": "EY, KPMG, PwC tax alerts 2025",
+   "url": "https://www.ey.com/en_gl/technical/tax-alerts/oman-to-introduce-personal-income-tax-from-january-2028"
+  },
+  {
+   "claim": "Saudi fiscal breakeven oil price above $90/barrel (IMF estimate); UAE much lower",
+   "source": "IMF via FRED (SAUPZPIOILBEGUSD); S&P Global July 2025",
+   "url": "https://fred.stlouisfed.org/series/SAUPZPIOILBEGUSD"
+  },
+  {
+   "claim": "Kuwait Investment Authority founded 1953, oldest sovereign wealth fund; assets not disclosed, estimated near $1 trillion",
+   "source": "Bloomberg; Wikipedia (SWFI estimates)",
+   "url": "https://en.wikipedia.org/wiki/Kuwait_Investment_Authority"
+  },
+  {
+   "claim": "Saudi VAT 5% from 2018, raised to 15% on 1 July 2020; UAE VAT 5% from 2018",
+   "source": "Deloitte; PwC",
+   "url": "https://www.deloitte.com/middle-east/en/services/tax/perspectives/ksa-vat-rate-increase-15percent-1-july-2020.html"
+  },
+  {
+   "claim": "UAE corporate tax 9% on taxable income above AED 375,000, financial years starting on or after 1 June 2023",
+   "source": "UAE Ministry of Finance; WAM",
+   "url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/corporate-tax"
+  },
+  {
+   "claim": "Saudi dependent fee SAR 400/month per dependant since July 2020; employer expat levy SAR 800/month per expat where expats outnumber Saudis",
+   "source": "PwC 2018 note; Gulf News",
+   "url": "https://www.pwc.com/m1/en/tax/documents/2018/saudi-arabia-eases-expat-levy-requirement.pdf"
+  }
+ ]
+}

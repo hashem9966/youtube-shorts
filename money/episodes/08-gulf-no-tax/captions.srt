@@ -1,0 +1,379 @@
+1
+00:00:00,600 --> 00:00:06,391
+Imagine getting your full salary every month. No income tax taken out. Not a single cent.
+
+2
+00:00:06,711 --> 00:00:13,656
+For millions of people working in Saudi Arabia, the UAE, Qatar, Kuwait and Bahrain, that's normal.
+
+3
+00:00:13,976 --> 00:00:19,231
+But these countries still build highways, airports, hospitals and entire new cities.
+
+4
+00:00:19,551 --> 00:00:20,742
+So who is paying for all of it?
+
+5
+00:00:21,062 --> 00:00:22,385
+The short answer is oil.
+
+6
+00:00:22,705 --> 00:00:26,543
+But oil alone isn't the full story, and the bill is quietly changing.
+
+7
+00:00:26,863 --> 00:00:27,751
+Let's follow the money.
+
+8
+00:00:28,651 --> 00:00:29,529
+Start with the map.
+
+9
+00:00:29,849 --> 00:00:37,120
+Saudi Arabia, the United Arab Emirates, Qatar, Kuwait and Bahrain charge no personal income tax on salaries.
+
+10
+00:00:37,440 --> 00:00:41,927
+Most countries in the world rely on income tax as one of their biggest sources of money.
+
+11
+00:00:42,247 --> 00:00:44,883
+Here, your pay slip simply has no tax line.
+
+12
+00:00:45,203 --> 00:00:48,456
+Oman, the sixth Gulf country, has just broken ranks.
+
+13
+00:00:48,776 --> 00:00:55,222
+In 2025, it passed a law for a five percent tax on very high incomes, starting in 2028.
+
+14
+00:00:55,542 --> 00:01:01,779
+It only applies above forty two thousand Omani rials a year, which is roughly one hundred nine thousand dollars.
+
+15
+00:01:02,099 --> 00:01:07,029
+So most people there still won't pay it. But it's the first personal income tax in the Gulf.
+
+16
+00:01:07,349 --> 00:01:17,144
+And remember, no income tax on salaries is not the same as no tax on business. Companies in the region often pay zakat or corporate tax, as we'll see.
+
+17
+00:01:18,044 --> 00:01:21,725
+So where does the money come from? Look at Saudi Arabia's own budget.
+
+18
+00:01:22,045 --> 00:01:26,684
+In 2024, the government collected about one point two six trillion riyals.
+
+19
+00:01:27,004 --> 00:01:29,080
+Around sixty percent of that came from oil.
+
+20
+00:01:29,400 --> 00:01:30,956
+In Kuwait it's even more extreme.
+
+21
+00:01:31,276 --> 00:01:36,746
+IMF figures suggest oil brought in more than ninety percent of government revenue in 2024.
+
+22
+00:01:37,066 --> 00:01:41,948
+In most countries, the government's biggest customer is its own people, through taxes.
+
+23
+00:01:42,268 --> 00:01:47,286
+In these countries, the biggest customer is the rest of the world, buying oil and gas.
+
+24
+00:01:47,606 --> 00:01:51,211
+That has a big upside: ordinary people keep more of what they earn.
+
+25
+00:01:51,531 --> 00:01:57,361
+But it also means the government's budget rises and falls with a price set in global markets, far away from home.
+
+26
+00:01:58,261 --> 00:01:59,311
+Here's the key difference.
+
+27
+00:01:59,631 --> 00:02:02,810
+In the Gulf, the oil under the ground belongs to the state.
+
+28
+00:02:03,130 --> 00:02:10,383
+So when oil is sold, the money flows to the government through national oil companies, as royalties, taxes and dividends.
+
+29
+00:02:10,703 --> 00:02:16,667
+In Saudi Arabia, that company is Aramco, and the state and its wealth fund own the large majority of it.
+
+30
+00:02:16,987 --> 00:02:21,244
+Think of the government less like a tax collector and more like the owner of a giant business.
+
+31
+00:02:21,564 --> 00:02:27,142
+It doesn't need to take a slice of your salary, because it already owns the most valuable thing in the country.
+
+32
+00:02:27,462 --> 00:02:33,915
+In most of the world, the oil or gas under your land can belong to private owners or companies who pay taxes on it.
+
+33
+00:02:34,235 --> 00:02:38,250
+In the Gulf, the whole country is, in a sense, a shareholder.
+
+34
+00:02:39,150 --> 00:02:42,973
+Economists have a name for this setup. They call it a rentier state.
+
+35
+00:02:43,293 --> 00:02:48,702
+It means a state that lives mainly on income from natural resources, instead of taxing its people.
+
+36
+00:02:49,022 --> 00:02:50,596
+And it comes with an unwritten deal.
+
+37
+00:02:50,916 --> 00:02:58,159
+The state shares the oil money through public sector jobs, cheap energy, free healthcare and education, and housing support.
+
+38
+00:02:58,479 --> 00:03:01,503
+Citizens, in turn, pay little or no tax.
+
+39
+00:03:01,823 --> 00:03:06,734
+For decades, that deal worked, because there was a lot of oil and not that many people.
+
+40
+00:03:07,054 --> 00:03:08,616
+But there's a catch hiding inside it.
+
+41
+00:03:08,936 --> 00:03:14,648
+The catch is that the deal only works while the oil money keeps flowing, and keeps up with a growing population.
+
+42
+00:03:15,548 --> 00:03:18,399
+If your budget runs on oil, you're tied to the price of oil.
+
+43
+00:03:18,719 --> 00:03:20,551
+And the price of oil swings wildly.
+
+44
+00:03:20,871 --> 00:03:27,779
+It crashed in 2014, and in April 2020 a key US oil contract briefly traded below zero.
+
+45
+00:03:28,099 --> 00:03:31,481
+So economists track something called the fiscal breakeven price.
+
+46
+00:03:31,801 --> 00:03:34,585
+It's the oil price a country needs to balance its budget.
+
+47
+00:03:34,905 --> 00:03:39,673
+For Saudi Arabia, IMF and other estimates put it above ninety dollars a barrel.
+
+48
+00:03:39,993 --> 00:03:45,613
+For the UAE, it's estimated to be much lower, partly because its economy is more diversified.
+
+49
+00:03:45,933 --> 00:03:49,683
+When oil trades below that line, the government spends more than it earns.
+
+50
+00:03:50,003 --> 00:03:55,918
+In 2024, Saudi Arabia ran a budget deficit of about one hundred sixteen billion riyals.
+
+51
+00:03:56,238 --> 00:04:00,914
+To cover the gap, governments borrow by selling bonds, or draw on their savings.
+
+52
+00:04:01,234 --> 00:04:03,984
+That works for a while, but it can't go on forever.
+
+53
+00:04:04,884 --> 00:04:08,373
+The smart move is to save some of the oil money while prices are high.
+
+54
+00:04:08,693 --> 00:04:10,524
+That's what sovereign wealth funds are for.
+
+55
+00:04:10,844 --> 00:04:16,099
+Kuwait set up the world's oldest one in 1953, eight years before independence.
+
+56
+00:04:16,419 --> 00:04:22,384
+Today the Kuwait Investment Authority doesn't publish its size, but estimates put it near one trillion dollars.
+
+57
+00:04:22,704 --> 00:04:26,465
+Abu Dhabi, Qatar and Saudi Arabia run giant funds too.
+
+58
+00:04:26,785 --> 00:04:30,064
+They buy shares, property and companies all over the world.
+
+59
+00:04:30,384 --> 00:04:36,350
+The idea is simple: turn oil, which runs out, into investments that keep paying for generations.
+
+60
+00:04:36,670 --> 00:04:43,234
+Norway does something similar with its oil money, and that idea has become a model for resource-rich countries everywhere.
+
+61
+00:04:43,554 --> 00:04:47,337
+The bigger the fund, the less a country depends on this year's oil price.
+
+62
+00:04:48,237 --> 00:04:50,917
+Now, no income tax does not mean no tax.
+
+63
+00:04:51,237 --> 00:04:59,166
+In 2018, Saudi Arabia and the UAE both introduced a value added tax, like a sales tax, at five percent.
+
+64
+00:04:59,486 --> 00:05:05,813
+Then in July 2020, during the oil price crash, Saudi Arabia tripled its rate to fifteen percent.
+
+65
+00:05:06,133 --> 00:05:08,763
+That's higher than the sales tax in most US states.
+
+66
+00:05:09,083 --> 00:05:12,487
+So you don't pay tax when you earn money. You pay it when you spend it.
+
+67
+00:05:12,807 --> 00:05:16,740
+There are also excise taxes on things like tobacco and sugary drinks.
+
+68
+00:05:17,060 --> 00:05:25,419
+And in June 2023, the UAE started a nine percent corporate tax on business profits above three hundred seventy five thousand dirhams.
+
+69
+00:05:25,739 --> 00:05:30,456
+Value added tax is easy to collect, because it's built into every receipt at the till.
+
+70
+00:05:30,776 --> 00:05:36,616
+And it touches everyone who spends money in the country, including millions of visitors and foreign workers.
+
+71
+00:05:37,516 --> 00:05:39,236
+Then there are fees, and they add up.
+
+72
+00:05:39,556 --> 00:05:44,581
+Most workers in the Gulf are foreign, and a lot of the fees land on them and their employers.
+
+73
+00:05:44,901 --> 00:05:50,788
+In Saudi Arabia, expatriates pay a fee of four hundred riyals a month for each family member living with them.
+
+74
+00:05:51,108 --> 00:05:57,747
+Employers pay a monthly levy for each foreign worker, eight hundred riyals when foreigners outnumber Saudis on staff.
+
+75
+00:05:58,067 --> 00:06:02,443
+Add visa fees, residency permits, licences and government services.
+
+76
+00:06:02,763 --> 00:06:07,169
+None of these are called income tax. But they bring money into the budget all the same.
+
+77
+00:06:07,489 --> 00:06:12,701
+For many foreign families, these fees can feel a lot like a tax, even if they're never called one.
+
+78
+00:06:13,601 --> 00:06:16,486
+So why don't they just add an income tax like everyone else?
+
+79
+00:06:16,806 --> 00:06:18,052
+Part of it is competition.
+
+80
+00:06:18,372 --> 00:06:23,047
+Zero income tax is a huge magnet for talent, companies and investment.
+
+81
+00:06:23,367 --> 00:06:28,418
+Bankers, engineers and entrepreneurs move to Dubai or Riyadh partly because of it.
+
+82
+00:06:28,738 --> 00:06:32,652
+Part of it is the unwritten deal. Changing it can be politically sensitive.
+
+83
+00:06:32,972 --> 00:06:39,440
+And part of it is practical. Collecting income tax needs a big tax system, which these countries never had to build.
+
+84
+00:06:39,760 --> 00:06:44,553
+That's why the first changes came as taxes on spending and business, not on salaries.
+
+85
+00:06:44,873 --> 00:06:51,150
+In other words, the Gulf chose to tax what you buy and what businesses earn, before it ever touched your salary.
+
+86
+00:06:52,050 --> 00:06:53,841
+But the long-term math is changing.
+
+87
+00:06:54,161 --> 00:07:00,301
+Populations are growing, oil will not last forever, and the world is slowly shifting to other energy.
+
+88
+00:07:00,621 --> 00:07:08,301
+So the Gulf is racing to build other sources of income: tourism, finance, logistics, technology and entertainment.
+
+89
+00:07:08,621 --> 00:07:16,399
+In Saudi Arabia, non-oil revenue reached about five hundred billion riyals in 2024, around forty percent of the total.
+
+90
+00:07:16,719 --> 00:07:22,002
+Oman's new income tax shows where the region may head, slowly, over the coming decades.
+
+91
+00:07:22,322 --> 00:07:26,582
+Today, oil still pays most of the bill. The question is what will pay it next.
+
+92
+00:07:26,902 --> 00:07:35,733
+For people living there, the message is simple: the tax-free salary is real, but the bill for running the country is still being paid, just in a different way.
+
+93
+00:07:36,633 --> 00:07:43,930
+So no income tax doesn't mean free money. It means oil, state ownership, spending taxes and fees are doing the work.
+
+94
+00:07:44,250 --> 00:07:48,879
+If you learned something, subscribe to How Money Moves for more on where money really comes from.
+
+95
+00:07:49,199 --> 00:07:52,974
+This video is for education only and is not financial advice.

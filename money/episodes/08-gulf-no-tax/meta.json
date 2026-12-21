@@ -1,0 +1,71 @@
+{
+ "title": "How Saudi Arabia and the UAE Pay With 0% Income Tax",
+ "thumbnail_text": "$0 INCOME TAX. WHO PAYS?",
+ "description": "Why is there no income tax in Saudi Arabia, the UAE, Qatar, Kuwait and Bahrain, and how do these Gulf countries pay for everything? Oil revenue, state ownership, sovereign wealth funds, VAT and fees, explained simply.\nPlus Oman's new 5% income tax from 2028 and the oil breakeven price behind Gulf budgets.\n\nChapters\n0:00 Who pays?\n0:28 The zero club\n1:17 Oil pays the bills\n1:57 The state owns the oil\n2:38 The unwritten deal\n3:15 The breakeven problem\n4:04 Saving the oil\n4:47 Taxes, just not on income\n5:37 Fees everywhere\n6:13 Why not tax income?\n6:51 The race to diversify\n\nSources\n- Saudi Ministry of Finance, Budget Performance Report Q4 2024; Argaam; Saudi Gazette: https://mof.gov.sa/en/financialreport/2024/Documents/Q4E%202024-%20Final%20En.pdf\n- IMF, Kuwait 2024 Article IV Staff Report: https://www.imf.org/en/Publications/CR/Issues/2024/12/07/Kuwait-2024-Article-IV-Consultation-Press-Release-Staff-Report-and-Statement-by-the-559194\n- EY, KPMG, PwC tax alerts 2025: https://www.ey.com/en_gl/technical/tax-alerts/oman-to-introduce-personal-income-tax-from-january-2028\n- IMF via FRED (SAUPZPIOILBEGUSD); S&P Global July 2025: https://fred.stlouisfed.org/series/SAUPZPIOILBEGUSD\n- Bloomberg; Wikipedia (SWFI estimates): https://en.wikipedia.org/wiki/Kuwait_Investment_Authority\n- Deloitte; PwC: https://www.deloitte.com/middle-east/en/services/tax/perspectives/ksa-vat-rate-increase-15percent-1-july-2020.html\n- UAE Ministry of Finance; WAM: https://u.ae/en/information-and-services/finance-and-investment/taxation/corporate-tax\n- PwC 2018 note; Gulf News: https://www.pwc.com/m1/en/tax/documents/2018/saudi-arabia-eases-expat-levy-requirement.pdf\n\nThis video is for education only and is not financial or tax advice. Narration uses a synthetic voice.\n\n#incometax #dubai #saudiarabia",
+ "tags": [
+  "no income tax countries",
+  "why no income tax in uae",
+  "dubai income tax",
+  "saudi arabia income tax",
+  "gulf countries no income tax",
+  "how gulf countries make money",
+  "oil revenue",
+  "sovereign wealth fund",
+  "vat saudi arabia 15%",
+  "uae corporate tax 9%",
+  "oman income tax 2028",
+  "rentier state",
+  "how money works",
+  "economics explained"
+ ],
+ "first_comment": "Would you move to a country with 0% income tax? What would make you stay or leave? 👇",
+ "title_scores": {
+  "How Saudi Arabia and the UAE Pay With 0% Income Tax": 98,
+  "0% Income Tax: How Dubai and Saudi Arabia Pay the Bills": 94,
+  "How 5 Gulf Countries Run With 0% Income Tax": 94,
+  "How Gulf Countries Fund Themselves With No Income Tax": 76
+ },
+ "sources": [
+  {
+   "claim": "Saudi Arabia 2024 actual revenue SAR 1,259 billion; oil SAR 756.6 billion (~60%); non-oil SAR 502.5 billion; spending ~SAR 1.37 trillion; deficit ~SAR 115.6 billion",
+   "source": "Saudi Ministry of Finance, Budget Performance Report Q4 2024; Argaam; Saudi Gazette",
+   "url": "https://mof.gov.sa/en/financialreport/2024/Documents/Q4E%202024-%20Final%20En.pdf"
+  },
+  {
+   "claim": "Kuwait 2024: oil revenue 70.2% of GDP vs total revenue 75.4% of GDP (over 90% of revenue)",
+   "source": "IMF, Kuwait 2024 Article IV Staff Report",
+   "url": "https://www.imf.org/en/Publications/CR/Issues/2024/12/07/Kuwait-2024-Article-IV-Consultation-Press-Release-Staff-Report-and-Statement-by-the-559194"
+  },
+  {
+   "claim": "Oman Personal Income Tax Law (Royal Decree 56/2025): 5% on income above OMR 42,000 from 1 January 2028; first in GCC",
+   "source": "EY, KPMG, PwC tax alerts 2025",
+   "url": "https://www.ey.com/en_gl/technical/tax-alerts/oman-to-introduce-personal-income-tax-from-january-2028"
+  },
+  {
+   "claim": "Saudi fiscal breakeven oil price above $90/barrel (IMF estimate); UAE much lower",
+   "source": "IMF via FRED (SAUPZPIOILBEGUSD); S&P Global July 2025",
+   "url": "https://fred.stlouisfed.org/series/SAUPZPIOILBEGUSD"
+  },
+  {
+   "claim": "Kuwait Investment Authority founded 1953, oldest sovereign wealth fund; assets not disclosed, estimated near $1 trillion",
+   "source": "Bloomberg; Wikipedia (SWFI estimates)",
+   "url": "https://en.wikipedia.org/wiki/Kuwait_Investment_Authority"
+  },
+  {
+   "claim": "Saudi VAT 5% from 2018, raised to 15% on 1 July 2020; UAE VAT 5% from 2018",
+   "source": "Deloitte; PwC",
+   "url": "https://www.deloitte.com/middle-east/en/services/tax/perspectives/ksa-vat-rate-increase-15percent-1-july-2020.html"
+  },
+  {
+   "claim": "UAE corporate tax 9% on taxable income above AED 375,000, financial years starting on or after 1 June 2023",
+   "source": "UAE Ministry of Finance; WAM",
+   "url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/corporate-tax"
+  },
+  {
+   "claim": "Saudi dependent fee SAR 400/month per dependant since July 2020; employer expat levy SAR 800/month per expat where expats outnumber Saudis",
+   "source": "PwC 2018 note; Gulf News",
+   "url": "https://www.pwc.com/m1/en/tax/documents/2018/saudi-arabia-eases-expat-levy-requirement.pdf"
+  }
+ ],
+ "duration_s": 475.0
+}
