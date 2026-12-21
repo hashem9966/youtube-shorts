@@ -1,0 +1,121 @@
+{
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "rate": "+8%",
+ "method": "one continuous read (seed 7) split at the gaps between lines using ElevenLabs character timestamps",
+ "total_duration": 32.081,
+ "lines": [
+  {
+   "line": 1,
+   "file": "line01.mp3",
+   "duration": 1.411,
+   "speech_start": 0.0,
+   "speech_end": 1.296,
+   "text": "ليش السما، زرقا؟"
+  },
+  {
+   "line": 2,
+   "file": "line02.mp3",
+   "duration": 2.038,
+   "speech_start": 0.068,
+   "speech_end": 1.895,
+   "text": "سعيد، يحسب أحد صبغها!"
+  },
+  {
+   "line": 3,
+   "file": "line03.mp3",
+   "duration": 2.612,
+   "speech_start": 0.111,
+   "speech_end": 2.556,
+   "text": "ضوء الشمس، يبان أبيض،"
+  },
+  {
+   "line": 4,
+   "file": "line04.mp3",
+   "duration": 1.907,
+   "speech_start": 0.025,
+   "speech_end": 1.753,
+   "text": "بس فيه، كل ألوان قوس قزح!"
+  },
+  {
+   "line": 5,
+   "file": "line05.mp3",
+   "duration": 2.456,
+   "speech_start": 0.124,
+   "speech_end": 2.395,
+   "text": "الضوء، يدخل الهوا اللي فوقنا،"
+  },
+  {
+   "line": 6,
+   "file": "line06.mp3",
+   "duration": 2.717,
+   "speech_start": 0.025,
+   "speech_end": 2.642,
+   "text": "ويصطدم، بذرّات صغيرة مرّة،"
+  },
+  {
+   "line": 7,
+   "file": "line07.mp3",
+   "duration": 2.769,
+   "speech_start": 0.028,
+   "speech_end": 2.713,
+   "text": "الأزرق، موجاته قصيرة وصغيرة،"
+  },
+  {
+   "line": 8,
+   "file": "line08.mp3",
+   "duration": 2.273,
+   "speech_start": 0.025,
+   "speech_end": 2.198,
+   "text": "فيتشتّت، أكثر من باقي الألوان،"
+  },
+  {
+   "line": 9,
+   "file": "line09.mp3",
+   "duration": 2.038,
+   "speech_start": 0.037,
+   "speech_end": 1.963,
+   "text": "وينتشر، في كل السما،"
+  },
+  {
+   "line": 10,
+   "file": "line10.mp3",
+   "duration": 2.09,
+   "speech_start": 0.037,
+   "speech_end": 1.963,
+   "text": "فوين ما تطالع، تشوف أزرق!"
+  },
+  {
+   "line": 11,
+   "file": "line11.mp3",
+   "duration": 1.75,
+   "speech_start": 0.087,
+   "speech_end": 1.617,
+   "text": "يعني السما، ما هي مصبوغة،"
+  },
+  {
+   "line": 12,
+   "file": "line12.mp3",
+   "duration": 2.194,
+   "speech_start": 0.099,
+   "speech_end": 1.975,
+   "text": "هي ضوء أزرق، متناثر!"
+  },
+  {
+   "line": 13,
+   "file": "line13.mp3",
+   "duration": 2.508,
+   "speech_start": 0.185,
+   "speech_end": 2.333,
+   "text": "طيب، ليش وقت الغروب، تصير حمرا؟"
+  },
+  {
+   "line": 14,
+   "file": "line14.mp3",
+   "duration": 3.318,
+   "speech_start": 0.148,
+   "speech_end": 3.259,
+   "text": "تبي تعرف؟ تابعني، والجزء الثاني بكرة!"
+  }
+ ]
+}
