@@ -1,0 +1,67 @@
+{
+ "ar": {
+  "title": "الطباخ الحثي بلا نار: 20 ألف قلبة بالثانية | الجزء 1",
+  "cover_text": "سر المغناطيس",
+  "description": "كيف يشتغل الطباخ الحثي (الإنداكشن) بدون نار؟ تحت الزجاج سلك نحاس ملفوف يمشي فيه تيار يقلب اتجاهه أكثر من 20 ألف مرة في الثانية، فيطلع مجال مغناطيسي يخترق الزجاج ويحرك تيارات كهربا صغيرة في قاع القدر الحديد، فالقدر يسخن نفسه بنفسه.\nبس قدر الألمنيوم ما يشتغل عليه! ليش؟ الجزء الثاني بكرة، اشترك عشان ما يفوتك.\n\n#علوم #تقنية #shorts",
+  "tags": [
+   "الطباخ الحثي",
+   "الإنداكشن",
+   "كيف يعمل الطباخ الحثي",
+   "طباخ بدون نار",
+   "المجال المغناطيسي",
+   "التيارات الدوامية",
+   "قدر الألمنيوم",
+   "الحث الكهرومغناطيسي",
+   "تقنية",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "توقّع: ليش قدر الألمنيوم ما يسخن على الطباخ الحثي؟ 🍳👇"
+ },
+ "hooks": [
+  {
+   "en": "Your stove has no fire, but your pot boils. A magnet flips 20,000 times a second. How?",
+   "score": 60,
+   "used": true,
+   "ar": "طباخ بلا نار وقدرك يغلي! مغناطيس يتقلب ٢٠ ألف مرة بالثانية! كيف؟"
+  },
+  {
+   "en": "Your stove has no flame. So where does the heat come from?",
+   "score": 42
+  },
+  {
+   "en": "A magnet flipping 20,000 times a second is cooking your dinner.",
+   "score": 41
+  },
+  {
+   "en": "Why does an induction stove heat the pot but not the glass?",
+   "score": 40
+  },
+  {
+   "en": "This stove boils water with no fire. How?",
+   "score": 37
+  }
+ ],
+ "title_candidates_best": "Induction stove: a magnet flipping 20,000 times a second (94)",
+ "test": "Strong pattern: a home device (top performers are home devices; continues the series teased in wifi Part 2).",
+ "facts": [
+  {
+   "claim": "A copper coil under the glass carries alternating current at roughly 20–75 kHz (more than 20,000 reversals a second)",
+   "source": "Wikipedia 'Induction cooking' (~25–50 kHz); US patents 12016104, 12309902 (20–75 / 20–100 kHz)"
+  },
+  {
+   "claim": "The alternating magnetic field passes through the glass and induces eddy currents in the pot base; resistance turns them into heat, so the pot heats itself",
+   "source": "PBS NOVA 'How do induction stoves work?'; HowStuffWorks; ExplainThatStuff"
+  },
+  {
+   "claim": "Cookware must contain iron (ferromagnetic); plain aluminium pans do not work on standard induction hobs (special all-metal models are rare)",
+   "source": "Wikipedia 'Induction cooking'; ScienceABC; Wayfair cookware guide"
+  }
+ ],
+ "series": {
+  "name": "الطباخ الحثي",
+  "part": 1,
+  "of": 2,
+  "next": "Part 2 (2026-12-23 13:00): why aluminium/copper pans don't heat (not magnetic, too low resistance; iron concentrates the field) + magnet test for your pot + glass stays cooler; end teasing the next series"
+ }
+}

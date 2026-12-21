@@ -1,0 +1,70 @@
+{
+ "ar": {
+  "title": "70 ألف كيلو بلا خريطة: كيف تعرف الطيور طريقها؟ | الجزء 1",
+  "cover_text": "بوصلة في الراس",
+  "description": "كيف تعرف الطيور طريقها في الهجرة؟ الخرشنة القطبية تطير حوالي 70 ألف كيلو بالسنة من القطب الشمالي للجنوبي وترجع. أول سر: الشمس، الطير يعرف الاتجاه من مكان الشمس والوقت. وثاني سر: النجوم، العلماء حطوا طيور في قبة نجوم وحركوا النجوم فغيرت اتجاهها.\nبس في الغيم، بلا شمس ولا نجوم؟ عندها سر ثالث! الجزء الثاني بكرة، اشترك.\n\n#علوم #طيور #shorts",
+  "tags": [
+   "هجرة الطيور",
+   "كيف تعرف الطيور طريقها",
+   "الخرشنة القطبية",
+   "بوصلة الطيور",
+   "الطيور المهاجرة",
+   "الملاحة بالنجوم",
+   "بوصلة الشمس",
+   "حيوانات",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "توقّع: وش السر الثالث اللي يخلي الطير ما يضيع حتى في الغيم؟ 🧭👇"
+ },
+ "hooks": [
+  {
+   "en": "A tiny bird flies 70,000 km a year with no map, and never gets lost. How?",
+   "score": 51,
+   "used": true,
+   "ar": "طير يطير ٧٠ ألف كيلو بالسنة! بلا خريطة وما يضيع أبد! كيف؟"
+  },
+  {
+   "en": "A bird flies 70,000 km a year with no map. How does it not get lost?",
+   "score": 47
+  },
+  {
+   "en": "70,000 km a year, no map, no phone. How?",
+   "score": 44
+  },
+  {
+   "en": "How do birds find their way with no map?",
+   "score": 38
+  },
+  {
+   "en": "Birds have a compass in their head. Three of them.",
+   "score": 34
+  }
+ ],
+ "title_candidates_best": "70,000 km with no GPS: how birds find their way (98)",
+ "test": "New subject area (animals/biology) for a channel strong on home devices and space; tests whether nature topics hold retention.",
+ "facts": [
+  {
+   "claim": "Arctic terns fly on average about 70,000 km a year between the Arctic and Antarctic and back",
+   "source": "Egevang et al. 2010, PNAS (PMC2836663): ~70,900 km average; Yale e360; Newcastle University"
+  },
+  {
+   "claim": "Birds use a time-compensated sun compass (direction from the sun's position and the time of day)",
+   "source": "Kramer's starling experiments (1950s), Stanford Birds 'Navigation and Orientation'; Cornell All About Birds"
+  },
+  {
+   "claim": "Birds use a star compass: indigo buntings in a planetarium shifted their heading when the projected stars were shifted",
+   "source": "Emlen, The Auk 1967; Smithsonian National Zoo 'A Stellar Migrant'"
+  },
+  {
+   "claim": "Birds still orient under overcast skies (magnetic compass; Part 2)",
+   "source": "Cornell All About Birds 'How birds navigate'"
+  }
+ ],
+ "series": {
+  "name": "هجرة الطيور",
+  "part": 1,
+  "of": 2,
+  "next": "Part 2 (2026-12-23 18:00): third secret = Earth's magnetic field (birds sense it, likely via light-sensitive proteins in the eye / cryptochrome; robin experiments), plus landmarks/smell; end teasing the next series"
+ }
+}
