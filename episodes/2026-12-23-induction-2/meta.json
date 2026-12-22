@@ -1,0 +1,59 @@
+{
+ "ar": {
+  "title": "الطباخ الحثي: ليش قدر الألمنيوم ما يسخن؟ سببين | الجزء 2",
+  "cover_text": "اختبار المغناطيس",
+  "description": "ليش قدر الألمنيوم ما يسخن على الطباخ الحثي (الإنداكشن)؟ سببين: الحديد ينجذب للمغناطيس فيجمع المجال في قاع القدر، والحديد يعاند التيار فيطلع حرارة. أما الألمنيوم فما ينجذب ويمرر التيار بسهولة، فيظل بارد والطباخ يطفي نفسه.\nاختبار سهل: قرب مغناطيس من قاع قدرك، لو لصق يشتغل على الطباخ الحثي. بكرة سلسلة جديدة: ليش الذرة تصير فشار؟ اشترك.\n\n#علوم #تقنية #shorts",
+  "tags": [
+   "الطباخ الحثي",
+   "الإنداكشن",
+   "قدر الألمنيوم",
+   "قدور الطباخ الحثي",
+   "اختبار المغناطيس",
+   "الحديد والمغناطيس",
+   "المقاومة الكهربائية",
+   "الحث الكهرومغناطيسي",
+   "تقنية",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "جربت المغناطيس على قدورك؟ كم واحد لصق؟ 🧲👇"
+ },
+ "hooks": [
+  {
+   "en": "Your aluminium pot does nothing on an induction stove. Here's why.",
+   "score": 42,
+   "used": true,
+   "ar": "تذكر الطباخ اللي بلا نار؟ قدر الحديد يغلي عليه، بس الألمنيوم؟ ولا شي! ليش؟"
+  },
+  {
+   "en": "Put a magnet on your pot: it tells you if induction works.",
+   "score": 42
+  },
+  {
+   "en": "Iron boils, aluminium stays cold. Same stove. Why?",
+   "score": 38
+  }
+ ],
+ "title_candidates_best": "Iron vs aluminium on induction: 2 reasons one stays cold (94)",
+ "test": "Series Part 2 (payoff) of the induction series; recap line for new viewers.",
+ "facts": [
+  {
+   "claim": "Induction needs ferromagnetic cookware; plain aluminium does not respond and the hob switches off when no suitable pan is detected",
+   "source": "Tom's Guide 'Why can't you use aluminum pans on an induction cooktop?'; KitchenAid"
+  },
+  {
+   "claim": "Iron/steel are poorer conductors (higher resistance) than aluminium, so induced currents heat them",
+   "source": "Straight Dope (2023); Physics Forums; PBS NOVA"
+  },
+  {
+   "claim": "Magnet test: if a magnet sticks firmly to the base, the pan works on induction",
+   "source": "Tom's Guide; KitchenAid; Coolblue"
+  }
+ ],
+ "series": {
+  "name": "الطباخ الحثي",
+  "part": 2,
+  "of": 2,
+  "next": "New series in slot A on 2026-12-24 13:00: popcorn (ليش الذرة تصير فشار؟) Part 1"
+ }
+}

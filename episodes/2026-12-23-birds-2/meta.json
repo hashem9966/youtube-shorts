@@ -1,0 +1,58 @@
+{
+ "ar": {
+  "title": "3 بوصلات في طير صغير: كيف يهتدي في الغيم؟ | الجزء 2",
+  "cover_text": "مغناطيس الأرض",
+  "description": "كيف تعرف الطيور طريقها في الغيم؟ السر الثالث: الأرض نفسها مغناطيس كبير، والطيور تحس بخطوط مجاله. العلماء جربوا على طيور أبو الحناء: غيروا المجال المغناطيسي حولها فغيرت اتجاهها. والبوصلة غالبا داخل عينه، في خلايا تحس بالمغناطيس، والعلماء للحين يدرسونها.\nيعني شمس ونجوم ومغناطيس: 3 بوصلات في طير صغير! بكرة سلسلة جديدة: كيف النحل يسوي العسل؟ اشترك.\n\n#علوم #طيور #shorts",
+  "tags": [
+   "هجرة الطيور",
+   "كيف تعرف الطيور طريقها",
+   "المجال المغناطيسي للأرض",
+   "بوصلة الطيور",
+   "أبو الحناء",
+   "الطيور المهاجرة",
+   "الحاسة المغناطيسية",
+   "حيوانات",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "لو عندك بوصلة في عيونك، وين بتسافر أول؟ 🧭👇"
+ },
+ "hooks": [
+  {
+   "en": "No sun, no stars, the bird still finds its way. How?",
+   "score": 38,
+   "used": true,
+   "ar": "تذكر الطير اللي ما يضيع؟ يمشي بالشمس والنجوم، بس في الغيم؟ هنا السر الثالث!"
+  },
+  {
+   "en": "A bird with 3 compasses, and one is in its eyes.",
+   "score": 39
+  },
+  {
+   "en": "Birds have a third compass: the Earth itself is a giant magnet.",
+   "score": 34
+  }
+ ],
+ "title_candidates_best": "3 compasses in one small bird: sun, stars, magnetism (94)",
+ "test": "Series Part 2 (payoff) of the bird-navigation series.",
+ "facts": [
+  {
+   "claim": "European robins have a magnetic compass: turning the surrounding field changed their heading",
+   "source": "Wiltschko & Wiltschko, Science 176:62-64 (1972)"
+  },
+  {
+   "claim": "The magnetic sense is most likely in the eye (radical-pair reactions, cryptochrome in retinal cones) and is still being studied",
+   "source": "PMC4264356; Science News 'Birds' eyes, not beaks, sense magnetic fields'; Nature 2009 (nature08528)"
+  },
+  {
+   "claim": "The Earth's magnetic field is like a giant bar magnet (dipole)",
+   "source": "Standard geophysics (NOAA/BGS)"
+  }
+ ],
+ "series": {
+  "name": "هجرة الطيور",
+  "part": 2,
+  "of": 2,
+  "next": "New series in slot B on 2026-12-24 18:00: how bees make honey (كيف النحل يسوي العسل؟) Part 1"
+ }
+}
