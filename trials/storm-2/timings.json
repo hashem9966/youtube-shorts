@@ -1,0 +1,121 @@
+{
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "rate": "+8%",
+ "method": "one continuous read (seed 7) split at the gaps between lines using ElevenLabs character timestamps",
+ "total_duration": 30.221,
+ "lines": [
+  {
+   "line": 1,
+   "file": "line01.mp3",
+   "duration": 1.802,
+   "speech_start": 0.0,
+   "speech_end": 1.63,
+   "text": "كيف تعرف، كم بعيدة العاصفة؟"
+  },
+  {
+   "line": 2,
+   "file": "line02.mp3",
+   "duration": 1.802,
+   "speech_start": 0.124,
+   "speech_end": 1.654,
+   "text": "سعيد، عنده حيلة!"
+  },
+  {
+   "line": 3,
+   "file": "line03.mp3",
+   "duration": 2.351,
+   "speech_start": 0.102,
+   "speech_end": 2.269,
+   "text": "أول ما تشوف البرق، عُدّ،"
+  },
+  {
+   "line": 4,
+   "file": "line04.mp3",
+   "duration": 1.985,
+   "speech_start": 0.044,
+   "speech_end": 1.807,
+   "text": "واحد، اثنين، ثلاثة،"
+  },
+  {
+   "line": 5,
+   "file": "line05.mp3",
+   "duration": 1.515,
+   "speech_start": 0.148,
+   "speech_end": 1.407,
+   "text": "لين تسمع الرعد،"
+  },
+  {
+   "line": 6,
+   "file": "line06.mp3",
+   "duration": 2.586,
+   "speech_start": 0.062,
+   "speech_end": 2.457,
+   "text": "بعدين، اقسم الثواني على ثلاثة،"
+  },
+  {
+   "line": 7,
+   "file": "line07.mp3",
+   "duration": 3.474,
+   "speech_start": 0.087,
+   "speech_end": 3.395,
+   "text": "تسع ثواني، يعني ثلاث كيلو تقريبًا،"
+  },
+  {
+   "line": 8,
+   "file": "line08.mp3",
+   "duration": 0.731,
+   "speech_start": 0.037,
+   "speech_end": 0.63,
+   "text": "بس انتبه!"
+  },
+  {
+   "line": 9,
+   "file": "line09.mp3",
+   "duration": 1.28,
+   "speech_start": 0.062,
+   "speech_end": 1.198,
+   "text": "لو سمعت الرعد،"
+  },
+  {
+   "line": 10,
+   "file": "line10.mp3",
+   "duration": 3.056,
+   "speech_start": 0.05,
+   "speech_end": 2.988,
+   "text": "يعني البرق قريب، وممكن يوصلك،"
+  },
+  {
+   "line": 11,
+   "file": "line11.mp3",
+   "duration": 1.907,
+   "speech_start": 0.025,
+   "speech_end": 1.827,
+   "text": "ادخل بيت، أو سيارة مقفلة،"
+  },
+  {
+   "line": 12,
+   "file": "line12.mp3",
+   "duration": 2.717,
+   "speech_start": 0.037,
+   "speech_end": 2.556,
+   "text": "واستنى نص ساعة، بعد آخر رعد."
+  },
+  {
+   "line": 13,
+   "file": "line13.mp3",
+   "duration": 2.168,
+   "speech_start": 0.111,
+   "speech_end": 2.037,
+   "text": "كذا، تعرف، وتنحمي!"
+  },
+  {
+   "line": 14,
+   "file": "line14.mp3",
+   "duration": 2.847,
+   "speech_start": 0.093,
+   "speech_end": 2.796,
+   "text": "عجبتك؟ تابعني، وقصة جديدة بكرة!"
+  }
+ ]
+}
