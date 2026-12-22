@@ -2,8 +2,8 @@
  "voice_id": "8SZpXaNXnp05c6v5xLyv",
  "model": "eleven_v3",
  "rate": "+8%",
- "method": "one continuous read (seed 7) split at the gaps between lines using ElevenLabs character timestamps",
- "total_duration": 31.425,
+ "method": "one continuous read (seed 7) split at the gaps between lines using ElevenLabs character timestamps; lines 2, 14 re-voiced with replacement wording (separate continuous read, same settings) and spliced in",
+ "total_duration": 31.085,
  "lines": [
   {
    "line": 1,
@@ -16,10 +16,10 @@
   {
    "line": 2,
    "file": "line02.mp3",
-   "duration": 1.541,
+   "duration": 1.384,
    "speech_start": 0.019,
-   "speech_end": 1.389,
-   "text": "سَعِيد، عِنْدَه حِيلَة!"
+   "speech_end": 1.29,
+   "text": "سَعِيد، جَاتَه فِكْرَة!"
   },
   {
    "line": 3,
@@ -112,10 +112,10 @@
   {
    "line": 14,
    "file": "line14.mp3",
-   "duration": 3.657,
-   "speech_start": 0.167,
-   "speech_end": 3.611,
-   "text": "عَجَبَتَك؟ تَابِعْنِي، وقِصَّة جَدِيدَة بُكْرَة!"
+   "duration": 3.474,
+   "speech_start": 0.056,
+   "speech_end": 3.426,
+   "text": "حَبَّيْتَهَا؟ تَابِعْنِي، وقِصَّة جَدِيدَة بُكْرَة!"
   }
  ]
 }

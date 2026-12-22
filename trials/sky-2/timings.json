@@ -2,8 +2,8 @@
  "voice_id": "8SZpXaNXnp05c6v5xLyv",
  "model": "eleven_v3",
  "rate": "+8%",
- "method": "one continuous read (seed 7) split at the gaps between lines using ElevenLabs character timestamps",
- "total_duration": 33.985,
+ "method": "one continuous read (seed 7) split at the gaps between lines using ElevenLabs character timestamps; lines 5 re-voiced with replacement wording (separate continuous read, same settings) and spliced in",
+ "total_duration": 34.115,
  "lines": [
   {
    "line": 1,
@@ -40,10 +40,10 @@
   {
    "line": 5,
    "file": "line05.mp3",
-   "duration": 2.247,
-   "speech_start": 0.019,
-   "speech_end": 2.204,
-   "text": "بَس وَقْت الغُرُوب، الشَّمْس وَاطْيَة،"
+   "duration": 2.377,
+   "speech_start": 0.13,
+   "speech_end": 2.315,
+   "text": "بَس وَقْت الغُرُوب، الشَّمْس نَازْلَة،"
   },
   {
    "line": 6,
