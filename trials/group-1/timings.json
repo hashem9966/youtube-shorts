@@ -3,7 +3,7 @@
  "model": "eleven_v3",
  "rate": "+8%",
  "method": "one continuous read (seed 7) split at the gaps between lines using ElevenLabs character timestamps",
- "total_duration": 40.751,
+ "total_duration": 41.587,
  "lines": [
   {
    "line": 1,
@@ -99,11 +99,11 @@
   {
    "line": 12,
    "file": "line12.mp3",
-   "duration": 2.403,
-   "speech_start": 0.234,
-   "speech_end": 1.715,
-   "text": "ضَغَطْتْ، زِرّْ غَلَطْ،",
-   "revoiced": "alone with previous line as context, seed 12"
+   "duration": 3.239,
+   "speech_start": 0.274,
+   "speech_end": 2.385,
+   "text": "كَبَسْتْ، زِرّْ غَلَطْ،",
+   "revoiced": "alone with previous line as context, seed 9"
   },
   {
    "line": 13,

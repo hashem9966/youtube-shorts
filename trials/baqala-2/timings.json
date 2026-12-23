@@ -3,7 +3,7 @@
  "model": "eleven_v3",
  "rate": "+8%",
  "method": "one continuous read (seed 7) split at the gaps between lines using ElevenLabs character timestamps",
- "total_duration": 33.881,
+ "total_duration": 34.195,
  "lines": [
   {
    "line": 1,
@@ -81,11 +81,11 @@
   {
    "line": 10,
    "file": "line10.mp3",
-   "duration": 2.011,
-   "speech_start": 0.191,
-   "speech_end": 1.617,
-   "text": "وَصَاحِبْ الْبَقَالَة، يِضْحَكْ،",
-   "revoiced": "alone with previous line as context, seed 10"
+   "duration": 2.325,
+   "speech_start": 0.231,
+   "speech_end": 1.773,
+   "text": "وَصَاحِبْ الْبَقَالَة يِضْحَكْ،",
+   "revoiced": "alone with previous line as context, seed 9"
   },
   {
    "line": 11,
