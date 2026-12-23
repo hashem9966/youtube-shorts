@@ -1,0 +1,193 @@
+{
+ "title": "0% Income Tax in Dubai. So Who Pays?",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "sfx": {
+  "whoosh": [
+   6.92,
+   13.85,
+   18.46,
+   23.08,
+   27.69
+  ],
+  "cash_register": [
+   [
+    0.3,
+    0.4
+   ]
+  ],
+  "water_pour": [
+   [
+    7.22,
+    0.4
+   ]
+  ],
+  "card_tap": [
+   [
+    16.45,
+    0.5
+   ]
+  ],
+  "typing": [
+   [
+    21.07,
+    0.4
+   ]
+  ],
+  "ding": [
+   [
+    25.68,
+    0.4
+   ]
+  ]
+ },
+ "en": {
+  "title": "0% Income Tax in Dubai. So Who Pays?",
+  "voice": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_multilingual_v2",
+  "rate": "+0%",
+  "lines": [
+   {
+    "caption": "Zero income tax on your salary."
+   },
+   {
+    "caption": "Saudi Arabia, UAE, Qatar, Kuwait, Bahrain."
+   },
+   {
+    "caption": "So who pays for the roads?"
+   },
+   {
+    "caption": "First: oil."
+   },
+   {
+    "caption": "About 60% of Saudi revenue in 2024."
+   },
+   {
+    "caption": "The state owns the oil itself."
+   },
+   {
+    "caption": "Second: you pay when you spend."
+   },
+   {
+    "caption": "Saudi VAT is 15%."
+   },
+   {
+    "caption": "Third: fees."
+   },
+   {
+    "caption": "Visas, permits, family fees."
+   },
+   {
+    "caption": "So the tax didn't vanish."
+   },
+   {
+    "caption": "It just moved."
+   },
+   {
+    "caption": "Full video on the channel."
+   }
+  ]
+ },
+ "lines": [
+  {
+   "caption": "·",
+   "at": [
+    0.0,
+    2.31
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "·",
+   "at": [
+    2.31,
+    4.62
+   ]
+  },
+  {
+   "caption": "·",
+   "at": [
+    4.62,
+    6.92
+   ]
+  },
+  {
+   "caption": "·",
+   "at": [
+    6.92,
+    9.23
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "·",
+   "at": [
+    9.23,
+    11.54
+   ]
+  },
+  {
+   "caption": "·",
+   "at": [
+    11.54,
+    13.85
+   ]
+  },
+  {
+   "caption": "·",
+   "at": [
+    13.85,
+    16.15
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "·",
+   "at": [
+    16.15,
+    18.46
+   ]
+  },
+  {
+   "caption": "·",
+   "at": [
+    18.46,
+    20.77
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "·",
+   "at": [
+    20.77,
+    23.08
+   ]
+  },
+  {
+   "caption": "·",
+   "at": [
+    23.08,
+    25.38
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "·",
+   "at": [
+    25.38,
+    27.69
+   ]
+  },
+  {
+   "caption": "·",
+   "at": [
+    27.69,
+    30.0
+   ],
+   "scene_start": true
+  }
+ ]
+}

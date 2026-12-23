@@ -1,0 +1,195 @@
+{
+ "title": "Prices Doubled Every 15 Hours. Here's Why",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "sfx": {
+  "whoosh": [
+   6.92,
+   11.54,
+   16.15,
+   20.77,
+   25.38,
+   27.69
+  ],
+  "tick": [
+   [
+    0.3,
+    0.5
+   ]
+  ],
+  "printing_press": [
+   [
+    11.84,
+    0.5
+   ]
+  ],
+  "coins_drop": [
+   [
+    18.76,
+    0.5
+   ]
+  ],
+  "paper": [
+   [
+    21.07,
+    0.5
+   ]
+  ],
+  "ding": [
+   [
+    25.68,
+    0.4
+   ]
+  ]
+ },
+ "en": {
+  "title": "Prices Doubled Every 15 Hours. Here's Why",
+  "voice": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_multilingual_v2",
+  "rate": "+0%",
+  "lines": [
+   {
+    "caption": "Imagine prices doubling every 15 hours."
+   },
+   {
+    "caption": "Breakfast costs one coin."
+   },
+   {
+    "caption": "By the next morning, two."
+   },
+   {
+    "caption": "This really happened. Hungary, 1946."
+   },
+   {
+    "caption": "The worst inflation ever recorded."
+   },
+   {
+    "caption": "The government kept printing money."
+   },
+   {
+    "caption": "More money. Same amount of bread."
+   },
+   {
+    "caption": "So every note bought less."
+   },
+   {
+    "caption": "People spent their pay the same hour."
+   },
+   {
+    "caption": "Hungary printed a note with 20 zeros."
+   },
+   {
+    "caption": "Then it scrapped the money completely."
+   },
+   {
+    "caption": "Printing doesn't make more bread."
+   },
+   {
+    "caption": "Full video on the channel."
+   }
+  ]
+ },
+ "lines": [
+  {
+   "caption": "·",
+   "at": [
+    0.0,
+    2.31
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "·",
+   "at": [
+    2.31,
+    4.62
+   ]
+  },
+  {
+   "caption": "·",
+   "at": [
+    4.62,
+    6.92
+   ]
+  },
+  {
+   "caption": "·",
+   "at": [
+    6.92,
+    9.23
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "·",
+   "at": [
+    9.23,
+    11.54
+   ]
+  },
+  {
+   "caption": "·",
+   "at": [
+    11.54,
+    13.85
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "·",
+   "at": [
+    13.85,
+    16.15
+   ]
+  },
+  {
+   "caption": "·",
+   "at": [
+    16.15,
+    18.46
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "·",
+   "at": [
+    18.46,
+    20.77
+   ]
+  },
+  {
+   "caption": "·",
+   "at": [
+    20.77,
+    23.08
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "·",
+   "at": [
+    23.08,
+    25.38
+   ]
+  },
+  {
+   "caption": "·",
+   "at": [
+    25.38,
+    27.69
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "·",
+   "at": [
+    27.69,
+    30.0
+   ],
+   "scene_start": true
+  }
+ ]
+}

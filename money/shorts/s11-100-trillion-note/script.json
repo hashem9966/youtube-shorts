@@ -1,0 +1,187 @@
+{
+ "title": "Zimbabwe Printed a $100 Trillion Note",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "design_duration": 30,
+ "tail": 0.9,
+ "sfx": {
+  "whoosh": [
+   9.23,
+   18.46,
+   23.08,
+   25.38,
+   27.69
+  ],
+  "paper": [
+   [
+    0.3,
+    0.5
+   ]
+  ],
+  "impact": [
+   [
+    11.84,
+    0.4
+   ]
+  ],
+  "cash_register": [
+   [
+    21.07,
+    0.5
+   ]
+  ],
+  "ding": [
+   [
+    25.68,
+    0.4
+   ]
+  ]
+ },
+ "en": {
+  "title": "Zimbabwe Printed a $100 Trillion Note",
+  "voice": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_multilingual_v2",
+  "rate": "+0%",
+  "lines": [
+   {
+    "caption": "This is a real banknote."
+   },
+   {
+    "caption": "One hundred trillion dollars."
+   },
+   {
+    "caption": "Zimbabwe printed it in 2009."
+   },
+   {
+    "caption": "And it still couldn't buy much."
+   },
+   {
+    "caption": "In late 2008, prices were exploding."
+   },
+   {
+    "caption": "About 79.6 billion percent a month."
+   },
+   {
+    "caption": "That's an estimate by economist Steve Hanke."
+   },
+   {
+    "caption": "Prices roughly doubled every day."
+   },
+   {
+    "caption": "So people simply stopped using the money."
+   },
+   {
+    "caption": "Shops switched to US dollars."
+   },
+   {
+    "caption": "The old notes became souvenirs."
+   },
+   {
+    "caption": "Money only works if people trust it."
+   },
+   {
+    "caption": "Full video on the channel."
+   }
+  ]
+ },
+ "lines": [
+  {
+   "caption": "·",
+   "at": [
+    0.0,
+    2.31
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "·",
+   "at": [
+    2.31,
+    4.62
+   ]
+  },
+  {
+   "caption": "·",
+   "at": [
+    4.62,
+    6.92
+   ]
+  },
+  {
+   "caption": "·",
+   "at": [
+    6.92,
+    9.23
+   ]
+  },
+  {
+   "caption": "·",
+   "at": [
+    9.23,
+    11.54
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "·",
+   "at": [
+    11.54,
+    13.85
+   ]
+  },
+  {
+   "caption": "·",
+   "at": [
+    13.85,
+    16.15
+   ]
+  },
+  {
+   "caption": "·",
+   "at": [
+    16.15,
+    18.46
+   ]
+  },
+  {
+   "caption": "·",
+   "at": [
+    18.46,
+    20.77
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "·",
+   "at": [
+    20.77,
+    23.08
+   ]
+  },
+  {
+   "caption": "·",
+   "at": [
+    23.08,
+    25.38
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "·",
+   "at": [
+    25.38,
+    27.69
+   ],
+   "scene_start": true
+  },
+  {
+   "caption": "·",
+   "at": [
+    27.69,
+    30.0
+   ],
+   "scene_start": true
+  }
+ ]
+}
