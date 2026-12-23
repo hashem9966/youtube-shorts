@@ -1,0 +1,58 @@
+{
+ "ar": {
+  "title": "كيف النحل يسوي العسل؟ نحلة وحدة = 1/12 ملعقة | الجزء 1",
+  "cover_text": "مصنع صغير",
+  "description": "كيف النحل يسوي العسل؟ نحلة وحدة طول عمرها تسوي حوالي جزء من 12 من ملعقة صغيرة. تبدأ برحيق الزهور اللي ممكن يكون 80% ماء، تمصه وتخزنه في معدة خاصة، وتضيف له إنزيمات تقسم السكر لسكرين أصغر. بعدين تعطيه لنحلة ثانية من فم لفم، وتحطه في عين شمع سداسية.\nبس لسا مو عسل! فيه خطوة أخيرة. الجزء الثاني بكرة، اشترك.\n\n#علوم #حيوانات #shorts",
+  "tags": [
+   "كيف يصنع النحل العسل",
+   "النحل",
+   "العسل",
+   "رحيق الزهور",
+   "خلية النحل",
+   "الإنزيمات",
+   "حيوانات",
+   "حشرات",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "توقّع: وش الخطوة الأخيرة اللي تحول الرحيق لعسل؟ 🐝👇"
+ },
+ "hooks": [
+  {
+   "en": "One bee makes just 1/12 of a teaspoon of honey in her whole life. So how is honey made?",
+   "score": 46,
+   "used": true,
+   "ar": "نحلة وحدة طول عمرها، تسوي جزء من ١٢ من ملعقة! فكيف يصير العسل؟"
+  },
+  {
+   "en": "Honey starts as flower juice that is 80% water.",
+   "score": 39
+  },
+  {
+   "en": "How do bees turn water into honey?",
+   "score": 35
+  }
+ ],
+ "title_candidates_best": "How bees make honey: 1/12 teaspoon per bee (94)",
+ "test": "Nature/animals area again (bird series tested it on 12-22/23); checks whether animal topics hold.",
+ "facts": [
+  {
+   "claim": "A worker bee makes about 1/12 teaspoon of honey in her lifetime",
+   "source": "Indiana DNR kids' page; Maine IPM Fun Bee Facts; UC ANR Bug Squad"
+  },
+  {
+   "claim": "Nectar can contain up to ~80% water; finished honey is about 17–18%",
+   "source": "NC State University News 'How do bees make honey?' (2013); MSU Extension"
+  },
+  {
+   "claim": "Bees add invertase, which splits sucrose into glucose and fructose; nectar is carried in the honey stomach and passed mouth to mouth to house bees, then stored in wax cells",
+   "source": "NC State University (2013); University of Sussex LASI; HowStuffWorks"
+  }
+ ],
+ "series": {
+  "name": "العسل",
+  "part": 1,
+  "of": 2,
+  "next": "Part 2 (2026-12-25 18:00): bees fan their wings to evaporate water to ~18%, then cap the cell with wax; that's why honey keeps so long; about 50,000 bee loads per pound; end teasing next series"
+ }
+}

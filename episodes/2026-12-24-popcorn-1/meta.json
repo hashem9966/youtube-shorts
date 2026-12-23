@@ -1,0 +1,62 @@
+{
+ "ar": {
+  "title": "ليش الذرة تصير فشار؟ تكبر 35 مرة بثانية | الجزء 1",
+  "cover_text": "قنبلة بخار",
+  "description": "ليش حبة الذرة تنفجر وتصير فشار؟ داخل كل حبة حوالي 14% ماء محبوس ورا قشرة قوية. لما تسخنها، الماء يصير بخار والقشرة ما تخليه يطلع، فيزيد الضغط لين توصل الحبة حوالي 180 درجة، وبوم! تنفجر وتكبر أكثر من 35 مرة في أقل من ثانية.\nبس ليش تطلع بيضا ومنفوشة؟ الجزء الثاني بكرة، اشترك عشان ما يفوتك.\n\n#علوم #مطبخ #shorts",
+  "tags": [
+   "الفشار",
+   "ليش الفشار ينفجر",
+   "كيف يصير الفشار",
+   "حبة الذرة",
+   "البخار والضغط",
+   "علوم المطبخ",
+   "فيزياء",
+   "حقائق علمية",
+   "علوم",
+   "تجارب"
+  ],
+  "first_comment": "توقّع: ليش الفشار يطلع أبيض ومنفوش؟ 🍿👇"
+ },
+ "hooks": [
+  {
+   "en": "A corn kernel grows 35 times bigger in under a second. What's the secret?",
+   "score": 42,
+   "used": true,
+   "ar": "حبة ذرة تكبر ٣٥ مرة! في أقل من ثانية! وش السر؟"
+  },
+  {
+   "en": "Popcorn is a tiny steam bomb that explodes at 180 degrees.",
+   "score": 39
+  },
+  {
+   "en": "Why does popcorn pop? It's a steam bomb.",
+   "score": 35
+  }
+ ],
+ "title_candidates_best": "Popcorn: how one kernel grows 35 times in a second (94)",
+ "test": "Strong pattern: kitchen/home science (top performers are home topics).",
+ "facts": [
+  {
+   "claim": "A popcorn kernel holds about 13.5–14% water",
+   "source": "USDA National Agricultural Library 'How does popcorn pop?'; Mental Floss"
+  },
+  {
+   "claim": "The hard, nearly non-porous hull (pericarp) traps the steam so pressure builds",
+   "source": "Scientific American / Science Buddies 'Explore the pop in popcorn'; PopSci"
+  },
+  {
+   "claim": "Optimal popping temperature about 180 °C",
+   "source": "Society for Science 'How popcorn got its pop' (research model)"
+  },
+  {
+   "claim": "The kernel expands to at least 35 times its volume",
+   "source": "Live Science 'Why does popcorn pop?'"
+  }
+ ],
+ "series": {
+  "name": "الفشار",
+  "part": 1,
+  "of": 2,
+  "next": "Part 2 (2026-12-25 13:00): why white & fluffy (starch turns to a hot gel, steam puffs it into foam that sets as it cools) + why some kernels don't pop (cracked hull / too dry); end teasing next series"
+ }
+}
