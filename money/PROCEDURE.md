@@ -20,7 +20,7 @@ Read `money/PLAN.md` first: niche, quality rules and the video list.
 - **Monday:** make one long video and schedule it for **Tuesday 22:00**.
 - **Thursday:** make one long video and schedule it for **Friday 22:00**.
 - **Wednesday:**
-  - Make **three Shorts** (English, 9:16, 30–45 s) with the Shorts engine in `engine/`, built from the strongest facts of the latest long videos. Each one ends with "Full video on the channel". Schedule them for Wed, Sat and Sun at 21:00 Asia/Riyadh.
+  - Make **three Shorts** (English, 9:16, 30–45 s) with the Shorts engine in `engine/`, built from the strongest facts of the latest long videos. Each one ends with "Full video on the channel". From 2026-12-23 (weekly review): the last line is a clear subscribe call, e.g. "Full story on the channel. Subscribe so you don't miss the next one.", shown on the end card too. Long videos say within the first 30 s what the next video will be. Schedule them for Wed, Sat and Sun at 21:00 Asia/Riyadh.
   - Then do the weekly review.
 
 ## Making a long video
