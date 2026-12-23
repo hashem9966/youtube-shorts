@@ -43,6 +43,8 @@ The owner's goal is at least $5,000 a month from YouTube ads. Nothing here is gu
 | 13 | How Uber and Ride-Hailing Make Money | Take rates, surge pricing, and why profits came so late. |
 | 14 | How Costco Makes Money (It's the Membership) | Most profit comes from membership fees; verify from Costco's 10-K. |
 | 15 | Why Netflix and Spotify Keep Raising Prices | Content costs, ad tiers and price power; verify from company filings. |
+| 16 | How Insurance Companies Make Money (The Float) | Premiums in now, claims paid later; the float gets invested. Verify from Berkshire letters and NAIC data. |
+| 17 | Why Rent Keeps Rising | Supply, interest rates and who owns rentals; verify from Census and BLS shelter CPI. |
 
 ## Monetization milestones
 - **YouTube Partner Program:** 1,000 subscribers plus 4,000 public watch hours in 12 months (check YouTube Studio → Earn for the current rules).

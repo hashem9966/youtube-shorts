@@ -19,7 +19,10 @@
 | 2026-12-19 21:00 | short | Grocery Stores Keep $1.70 of Every $100 | money/shorts/s08-grocery-pennies/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=2284981691695645154 | published: https://www.youtube.com/shorts/NPE71HAGHKo (ElevenLabs Brian) |
 | 2026-12-20 21:00 | short | Why a $39 Dress Outsold the $34 One | money/shorts/s09-charm-39/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=746569300521732894 | published: https://www.youtube.com/shorts/110OsygHK3k (ElevenLabs Brian) |
 | 2026-12-18 22:00 | long | Why Countries Can't Print Money: The $100 Trillion Note | money/episodes/07-print-money/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=-207446645619733702 | published: https://www.youtube.com/watch?v=i2HnCHCshts (8.0 min, custom thumbnail, no warning) |
-| 2026-12-22 22:00 | long | How Saudi Arabia and the UAE Pay With 0% Income Tax | money/episodes/08-gulf-no-tax/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=-1155414100002060786 | scheduled (PENDING), 7.9 min, custom thumbnail sent |
+| 2026-12-22 22:00 | long | How Saudi Arabia and the UAE Pay With 0% Income Tax | money/episodes/08-gulf-no-tax/video.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=-1155414100002060786 | published: https://www.youtube.com/watch?v=vcaiXSqMofs (7.9 min, custom thumbnail, no warning) |
+| 2026-12-23 21:00 | short | Prices Doubled Every 15 Hours. Here's Why | money/shorts/s10-every-15-hours/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=9126736466997363725 | scheduled (PENDING), ElevenLabs Brian |
+| 2026-12-26 21:00 | short | Zimbabwe Printed a $100 Trillion Note | money/shorts/s11-100-trillion-note/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=5632830200952144513 | scheduled (PENDING), ElevenLabs Brian |
+| 2026-12-27 21:00 | short | 0% Income Tax in Dubai. So Who Pays? | money/shorts/s12-zero-income-tax/video-en.mp4 | https://app.metricool.com/planner/calendar?blogId=8401702&openWithPostUuid=-4464410227930610624 | scheduled (PENDING), ElevenLabs Brian |
 
 ## Numbers
 | Date | Subscribers | Views (7d) | Watch hours (total) | Notes |
@@ -28,6 +31,7 @@
 | 2026-12-02 | 1 | not available in Metricool | not available | 2 long videos live; first 3 Shorts scheduled. |
 | 2026-12-07 | Metricool shows +1 (still about 1-2) | not available | not available | 3 long + 3 Shorts live. Ep 03 thumbnail rejected by YouTube. |
 | 2026-12-09 | about 1-2 (Metricool shows +1/day blips) | not available | not available | 4 long + 3 Shorts live; 3 more Shorts scheduled. |
+| 2026-12-23 | 1 (Metricool, flat since 12-01) | not available | not available | 8 long + 9 Shorts live; Shorts 10-12 scheduled. |
 | 2026-12-16 | 1 (Metricool, flat 14 days) | not available | not available | 6 long + 6 Shorts live; Shorts 7-9 scheduled. |
 
 ## Reviews
@@ -68,3 +72,11 @@
 - **Path to monetization:** 1 of 1,000 subscribers; watch hours unknown. Reach is still the bottleneck, not output.
 - **ONE change for next week:** Shorts now use the ElevenLabs voice (Brian) and real sound effects, and long videos get chapter whooshes and money SFX. Keep every Short tied to one long video, and lead Shorts with a surprising number in the first 2 seconds.
 - **PLAN.md:** printing money, Gulf, stock market, tap your card, casinos, gas stations, ride-hailing, plus 2 new: Costco memberships, and why streaming prices keep rising. 9 ahead.
+
+### Weekly review 2026-12-23 (Wednesday)
+- **Output this week:** 2 long videos (printing money 8.0 min, Gulf no income tax 7.9 min), both with custom thumbnails accepted, and 3 Shorts, all on time. Total live: 8 long, 9 Shorts; 3 more Shorts scheduled.
+- **Data:** Metricool still shows 1 subscriber and no per-video views for this brand. No YouTube Studio numbers since the owner's Nov 30 screenshot.
+- **Lesson from the sister Arabic channel (same repo):** about 70,000 views but only 35 subscribers, so it moved to two-part series with a spoken subscribe call. Views alone don't bring subscribers; an explicit reason to come back does.
+- **ONE change for next week:** every Short ends with a spoken and on-screen subscribe call tied to the long video ("Full story on the channel. Subscribe so you don't miss the next one."), and every long video says in its first 30 seconds what the next video will be.
+- **Path to monetization:** 1 of 1,000 subscribers; watch hours unknown. No honest date estimate without Studio numbers.
+- **PLAN.md:** stock market, tap your card, casinos, gas stations, ride-hailing, Costco, streaming prices, plus 2 new: insurance companies (the float) and why rent keeps rising. 9 ahead.
