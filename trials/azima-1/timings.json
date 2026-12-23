@@ -3,14 +3,14 @@
  "model": "eleven_v3",
  "rate": "+8%",
  "method": "one continuous read (seed 7) split at the gaps between lines using ElevenLabs character timestamps",
- "total_duration": 30.773,
+ "total_duration": 30.799,
  "lines": [
   {
    "line": 1,
    "file": "line01.mp3",
-   "duration": 2.273,
+   "duration": 2.299,
    "speech_start": 0.0,
-   "speech_end": 1.744,
+   "speech_end": 1.885,
    "text": "أَنَا سَعِيدْ، وَهَاذِي يَوْمِيَّاتِي!",
    "revoiced": "alone with previous line as context, seed 9"
   },
