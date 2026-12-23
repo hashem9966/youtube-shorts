@@ -1,0 +1,122 @@
+{
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "rate": "+8%",
+ "method": "one continuous read (seed 7) split at the gaps between lines using ElevenLabs character timestamps",
+ "total_duration": 41.798,
+ "lines": [
+  {
+   "line": 1,
+   "file": "line01.mp3",
+   "duration": 3.762,
+   "speech_start": 0.0,
+   "speech_end": 3.704,
+   "text": "أَمْسْ، صِحِيتْ مِتْأَخِّرْ، وَالشَّمْسْ فِي وَجْهِي،"
+  },
+  {
+   "line": 2,
+   "file": "line02.mp3",
+   "duration": 2.038,
+   "speech_start": 0.019,
+   "speech_end": 1.981,
+   "text": "قُمْتْ، رَكْضْ!"
+  },
+  {
+   "line": 3,
+   "file": "line03.mp3",
+   "duration": 2.273,
+   "speech_start": 0.019,
+   "speech_end": 2.204,
+   "text": "لِبِسْتْ الثُّوبْ، بِالْمَقْلُوبْ،"
+  },
+  {
+   "line": 4,
+   "file": "line04.mp3",
+   "duration": 2.534,
+   "speech_start": 0.019,
+   "speech_end": 2.352,
+   "text": "وَفَرَّشْتْ أَسْنَانِي، بِكْرِيمْ الْحِلَاقَة،"
+  },
+  {
+   "line": 5,
+   "file": "line05.mp3",
+   "duration": 2.508,
+   "speech_start": 0.148,
+   "speech_end": 2.222,
+   "text": "وَنِسِيتْ، جَزْمَة وَحْدَة!"
+  },
+  {
+   "line": 6,
+   "file": "line06.mp3",
+   "duration": 2.717,
+   "speech_start": 0.321,
+   "speech_end": 2.255,
+   "text": "طِلِعْتْ، أَرْكُضْ لِلسَّيَّارَة،",
+   "revoiced": "alone with previous line as context, seed 10"
+  },
+  {
+   "line": 7,
+   "file": "line07.mp3",
+   "duration": 2.821,
+   "speech_start": 0.13,
+   "speech_end": 2.685,
+   "text": "وَالْحَيّْ كُلَّه، سَاكِتْ،"
+  },
+  {
+   "line": 8,
+   "file": "line08.mp3",
+   "duration": 2.482,
+   "speech_start": 0.093,
+   "speech_end": 2.279,
+   "text": "وَلَا سَيَّارَة، وَلَا أَحَدْ،"
+  },
+  {
+   "line": 9,
+   "file": "line09.mp3",
+   "duration": 4.258,
+   "speech_start": 0.167,
+   "speech_end": 4.204,
+   "text": "وَجَارْنَا، يِسْقِي الزَّرْعْ، وَيِطَالِعْنِي،"
+  },
+  {
+   "line": 10,
+   "file": "line10.mp3",
+   "duration": 3.971,
+   "speech_start": 0.019,
+   "speech_end": 3.833,
+   "text": "قَالْ، وِينْ رَايِحْ يَا سَعِيدْ؟ الْيَوْمْ، جُمْعَة!"
+  },
+  {
+   "line": 11,
+   "file": "line11.mp3",
+   "duration": 0.914,
+   "speech_start": 0.093,
+   "speech_end": 0.722,
+   "text": "جُمْعَة!"
+  },
+  {
+   "line": 12,
+   "file": "line12.mp3",
+   "duration": 2.769,
+   "speech_start": 0.148,
+   "speech_end": 2.593,
+   "text": "رِجِعْتْ الْبَيْتْ، بِجَزْمَة وَحْدَة،"
+  },
+  {
+   "line": 13,
+   "file": "line13.mp3",
+   "duration": 3.527,
+   "speech_start": 0.148,
+   "speech_end": 3.407,
+   "text": "وَنِمْتْ، بِدُونْ، وَلَا مُنَبِّهْ!"
+  },
+  {
+   "line": 14,
+   "file": "line14.mp3",
+   "duration": 5.224,
+   "speech_start": 0.093,
+   "speech_end": 5.167,
+   "text": "حَبَّيْتَهَا؟ تَابِعْنِي، وَيَوْمِيَّة جَدِيدَة بُكْرَة!"
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "rate": "+8%",
+ "method": "one continuous read (seed 7) split at the gaps between lines using ElevenLabs character timestamps",
+ "total_duration": 35.266,
+ "lines": [
+  {
+   "line": 1,
+   "file": "line01.mp3",
+   "duration": 2.142,
+   "speech_start": 0.0,
+   "speech_end": 2.074,
+   "text": "بَعْدْ مَا رَفَضْتْ، عَزِيمَة أَبُو فَهَدْ،"
+  },
+  {
+   "line": 2,
+   "file": "line02.mp3",
+   "duration": 3.082,
+   "speech_start": 0.019,
+   "speech_end": 3.019,
+   "text": "جَانِي وَلَدَه، وَقَالْ، أَبُوي يِحْلِفْ عَلَيْكْ!"
+  },
+  {
+   "line": 3,
+   "file": "line03.mp3",
+   "duration": 2.429,
+   "speech_start": 0.019,
+   "speech_end": 2.204,
+   "text": "أَخِيرًا! الْقَوَانِينْ، رِجْعَتْ!"
+  },
+  {
+   "line": 4,
+   "file": "line04.mp3",
+   "duration": 3.056,
+   "speech_start": 0.185,
+   "speech_end": 3.0,
+   "text": "رِحْتْ الْعَشَا، وَأَنَا جُوعَانْ مَرَّة،"
+  },
+  {
+   "line": 5,
+   "file": "line05.mp3",
+   "duration": 2.064,
+   "speech_start": 0.059,
+   "speech_end": 1.841,
+   "text": "أَوَّلْ صَحْنْ، خَلَّصْتَه،",
+   "revoiced": "alone with previous line as context, seed 9"
+  },
+  {
+   "line": 6,
+   "file": "line06.mp3",
+   "duration": 2.847,
+   "speech_start": 0.019,
+   "speech_end": 2.796,
+   "text": "وَقُلْتْ، الْحَمْدُ لِلَّه، شِبِعْتْ،"
+  },
+  {
+   "line": 7,
+   "file": "line07.mp3",
+   "duration": 2.247,
+   "speech_start": 0.059,
+   "speech_end": 1.951,
+   "text": "أَبُو فَهَدْ، حَطّْ لِي صَحْنْ ثَانِي!",
+   "revoiced": "alone with previous line as context, seed 9"
+  },
+  {
+   "line": 8,
+   "file": "line08.mp3",
+   "duration": 2.038,
+   "speech_start": 0.093,
+   "speech_end": 1.981,
+   "text": "قُلْتْ، وَاللَّه شَبْعَانْ،"
+  },
+  {
+   "line": 9,
+   "file": "line09.mp3",
+   "duration": 0.967,
+   "speech_start": 0.009,
+   "speech_end": 0.806,
+   "text": "حَطّْ لِي، ثَالِثْ!"
+  },
+  {
+   "line": 10,
+   "file": "line10.mp3",
+   "duration": 3.318,
+   "speech_start": 0.13,
+   "speech_end": 3.278,
+   "text": "كُلّْ مَا أَقُولْ بَسّْ، يِزِيدْ الصَّحْنْ!"
+  },
+  {
+   "line": 11,
+   "file": "line11.mp3",
+   "duration": 1.411,
+   "speech_start": 0.009,
+   "speech_end": 1.361,
+   "text": "تِعَلَّمْتْ، دَرْسْ مُهِمّْ،"
+  },
+  {
+   "line": 12,
+   "file": "line12.mp3",
+   "duration": 3.135,
+   "speech_start": 0.009,
+   "speech_end": 3.065,
+   "text": "فِي الْعَزَايِمْ، كِلْمَة شِبِعْتْ، مَا تِنْسِمِعْ!"
+  },
+  {
+   "line": 13,
+   "file": "line13.mp3",
+   "duration": 2.612,
+   "speech_start": 0.059,
+   "speech_end": 2.357,
+   "text": "وَالْحِينْ، أَبِي أَحَدْ، يِشِيلْنِي لِلْبَيْتْ!",
+   "revoiced": "alone with previous line as context, seed 9"
+  },
+  {
+   "line": 14,
+   "file": "line14.mp3",
+   "duration": 3.918,
+   "speech_start": 0.056,
+   "speech_end": 3.87,
+   "text": "حَبَّيْتَهَا؟ تَابِعْنِي، وَيَوْمِيَّة جَدِيدَة بُكْرَة!"
+  }
+ ]
+}

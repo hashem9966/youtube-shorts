@@ -1,0 +1,124 @@
+{
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "rate": "+8%",
+ "method": "one continuous read (seed 7) split at the gaps between lines using ElevenLabs character timestamps",
+ "total_duration": 34.636,
+ "lines": [
+  {
+   "line": 1,
+   "file": "line01.mp3",
+   "duration": 2.873,
+   "speech_start": 0.0,
+   "speech_end": 2.741,
+   "text": "أَمْسْ، طَارَتْ مِنِّي رِسَالَة، لِقُرُوبْ الْعَايْلَة،"
+  },
+  {
+   "line": 2,
+   "file": "line02.mp3",
+   "duration": 3.082,
+   "speech_start": 0.093,
+   "speech_end": 3.019,
+   "text": "وَكَانَتْ مَكْتُوبَة، لِصَاحْبِي فَيْصَلْ،"
+  },
+  {
+   "line": 3,
+   "file": "line03.mp3",
+   "duration": 3.03,
+   "speech_start": 0.019,
+   "speech_end": 2.87,
+   "text": "الرِّسَالَة، الطَّبْخَة الْيَوْمْ، مَالْحَة مَرَّة!"
+  },
+  {
+   "line": 4,
+   "file": "line04.mp3",
+   "duration": 2.743,
+   "speech_start": 0.13,
+   "speech_end": 2.685,
+   "text": "وَالْيَوْمْ، الْعَزِيمَة، كَانَتْ عِنْدْ خَالَتِي!"
+  },
+  {
+   "line": 5,
+   "file": "line05.mp3",
+   "duration": 3.056,
+   "speech_start": 0.059,
+   "speech_end": 2.764,
+   "text": "ثَانْيَة وَحْدَة، وَالْقُرُوبْ، سِكِتْ،",
+   "revoiced": "alone with previous line as context, seed 9"
+  },
+  {
+   "line": 6,
+   "file": "line06.mp3",
+   "duration": 3.082,
+   "speech_start": 0.154,
+   "speech_end": 2.706,
+   "text": "سَبْعَة وَأَرْبَعِينْ شَخْصْ، قَرَوْا الرِّسَالَة،",
+   "revoiced": "alone with previous line as context, seed 10"
+  },
+  {
+   "line": 7,
+   "file": "line07.mp3",
+   "duration": 1.228,
+   "speech_start": 0.019,
+   "speech_end": 1.167,
+   "text": "وَخَالَتِي، تِكْتِبْ،"
+  },
+  {
+   "line": 8,
+   "file": "line08.mp3",
+   "duration": 1.437,
+   "speech_start": 0.019,
+   "speech_end": 1.315,
+   "text": "وَتِمْسَحْ، وَتِكْتِبْ،"
+  },
+  {
+   "line": 9,
+   "file": "line09.mp3",
+   "duration": 1.358,
+   "speech_start": 0.074,
+   "speech_end": 1.185,
+   "text": "قَلْبِي، وِقِفْ!"
+  },
+  {
+   "line": 10,
+   "file": "line10.mp3",
+   "duration": 1.802,
+   "speech_start": 0.13,
+   "speech_end": 1.759,
+   "text": "وَأَخِيرًا، أَرْسَلَتْ،"
+  },
+  {
+   "line": 11,
+   "file": "line11.mp3",
+   "duration": 2.273,
+   "speech_start": 0.049,
+   "speech_end": 1.983,
+   "text": "وَرْدَة، مَعْ، صَبَاحْ الْخِيرْ!",
+   "revoiced": "alone with previous line as context, seed 9"
+  },
+  {
+   "line": 12,
+   "file": "line12.mp3",
+   "duration": 2.194,
+   "speech_start": 0.093,
+   "speech_end": 1.907,
+   "text": "وَكَأَنّْ شَيّْ، مَا صَارْ!"
+  },
+  {
+   "line": 13,
+   "file": "line13.mp3",
+   "duration": 2.638,
+   "speech_start": 0.259,
+   "speech_end": 2.556,
+   "text": "خَالَتِي، أَطْيَبْ وَحْدَة، فِي الْقُرُوبْ!"
+  },
+  {
+   "line": 14,
+   "file": "line14.mp3",
+   "duration": 3.84,
+   "speech_start": 0.056,
+   "speech_end": 3.796,
+   "text": "حَبَّيْتَهَا؟ تَابِعْنِي، وَيَوْمِيَّة جَدِيدَة بُكْرَة!"
+  }
+ ]
+}

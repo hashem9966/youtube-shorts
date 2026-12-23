@@ -1,0 +1,127 @@
+{
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "rate": "+8%",
+ "method": "one continuous read (seed 7) split at the gaps between lines using ElevenLabs character timestamps",
+ "total_duration": 41.9,
+ "lines": [
+  {
+   "line": 1,
+   "file": "line01.mp3",
+   "duration": 2.299,
+   "speech_start": 0.0,
+   "speech_end": 1.885,
+   "text": "أَنَا سَعِيدْ، وَهَاذِي يَوْمِيَّاتِي!",
+   "revoiced": "alone with previous line as context, seed 9"
+  },
+  {
+   "line": 2,
+   "file": "line02.mp3",
+   "duration": 3.082,
+   "speech_start": 0.025,
+   "speech_end": 3.012,
+   "text": "الْيَوْمْ بَدَتْ الْحَرْبْ، حَرْبْ الْمُكَيِّفْ!"
+  },
+  {
+   "line": 3,
+   "file": "line03.mp3",
+   "duration": 2.508,
+   "speech_start": 0.019,
+   "speech_end": 2.352,
+   "text": "أَنَا أَحِبّْ الْغُرْفَة بَارْدَة، سِتَّطَعْشْ!"
+  },
+  {
+   "line": 4,
+   "file": "line04.mp3",
+   "duration": 3.631,
+   "speech_start": 0.111,
+   "speech_end": 3.444,
+   "text": "وَأَخُويْ مَاجِدْ، يِحِبّْ الدَّفَا، ثَمَانْيَة وَعِشْرِينْ!"
+  },
+  {
+   "line": 5,
+   "file": "line05.mp3",
+   "duration": 2.403,
+   "speech_start": 0.148,
+   "speech_end": 2.333,
+   "text": "نِمْتْ، وَالْمُكَيِّفْ عَلَى سِتَّطَعْشْ،"
+  },
+  {
+   "line": 6,
+   "file": "line06.mp3",
+   "duration": 2.873,
+   "speech_start": 0.028,
+   "speech_end": 2.676,
+   "text": "صِحِيتْ وَأَنَا أَعْرَقْ، ثَمَانْيَة وَعِشْرِينْ!"
+  },
+  {
+   "line": 7,
+   "file": "line07.mp3",
+   "duration": 3.736,
+   "speech_start": 0.167,
+   "speech_end": 3.537,
+   "text": "رَجَّعْتَه سِتَّطَعْشْ، وَخَبَّيْتْ الرِّيمُوتْ تَحْتْ الْمَخَدَّة،"
+  },
+  {
+   "line": 8,
+   "file": "line08.mp3",
+   "duration": 3.239,
+   "speech_start": 0.188,
+   "speech_end": 3.011,
+   "text": "بَعْدْ سَاعَة، ثَمَانْيَة وَعِشْرِينْ، مَرَّة ثَانْيَة!",
+   "revoiced": "alone with previous line as context, seed 9"
+  },
+  {
+   "line": 9,
+   "file": "line09.mp3",
+   "duration": 2.09,
+   "speech_start": 0.059,
+   "speech_end": 1.872,
+   "text": "طِلِعْ مَعَاه، رِيمُوتْ ثَانِي!",
+   "revoiced": "alone with previous line as context, seed 9"
+  },
+  {
+   "line": 10,
+   "file": "line10.mp3",
+   "duration": 2.273,
+   "speech_start": 0.049,
+   "speech_end": 2.061,
+   "text": "فَجِبْتْ رِيمُوتْ ثَالِثْ، مِنْ الْمَجْلِسْ،",
+   "revoiced": "alone with previous line as context, seed 9"
+  },
+  {
+   "line": 11,
+   "file": "line11.mp3",
+   "duration": 3.683,
+   "speech_start": 0.046,
+   "speech_end": 3.383,
+   "text": "وَصَارْ الْمُكَيِّفْ، يِطْلَعْ، وَيِنْزِلْ، وَيِطْلَعْ،",
+   "revoiced": "alone with previous line as context, seed 9"
+  },
+  {
+   "line": 12,
+   "file": "line12.mp3",
+   "duration": 3.5,
+   "speech_start": 0.133,
+   "speech_end": 3.105,
+   "text": "بِيبْ، بِيبْ، بِيبْ، طُولْ اللَّيْلْ!",
+   "revoiced": "alone with previous line as context, seed 9"
+  },
+  {
+   "line": 13,
+   "file": "line13.mp3",
+   "duration": 2.769,
+   "speech_start": 0.185,
+   "speech_end": 2.704,
+   "text": "وَفَجْأَة، الْبَابْ، انْفَتَحْ،"
+  },
+  {
+   "line": 14,
+   "file": "line14.mp3",
+   "duration": 3.814,
+   "speech_start": 0.019,
+   "speech_end": 3.759,
+   "text": "وِشْ صَارْ؟ تَابِعْنِي، وَالْجُزْءْ الثَّانِي بُكْرَة!"
+  }
+ ]
+}

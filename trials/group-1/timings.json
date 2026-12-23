@@ -1,0 +1,125 @@
+{
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "rate": "+8%",
+ "method": "one continuous read (seed 7) split at the gaps between lines using ElevenLabs character timestamps",
+ "total_duration": 40.751,
+ "lines": [
+  {
+   "line": 1,
+   "file": "line01.mp3",
+   "duration": 2.299,
+   "speech_start": 0.0,
+   "speech_end": 1.885,
+   "text": "أَنَا سَعِيدْ، وَهَاذِي يَوْمِيَّاتِي!",
+   "revoiced": "alone with previous line as context, seed 9"
+  },
+  {
+   "line": 2,
+   "file": "line02.mp3",
+   "duration": 3.5,
+   "speech_start": 0.204,
+   "speech_end": 3.426,
+   "text": "قُرُوبْ الْعَايْلَة، فِيه سَبْعَة وَأَرْبَعِينْ شَخْصْ،"
+  },
+  {
+   "line": 3,
+   "file": "line03.mp3",
+   "duration": 2.508,
+   "speech_start": 0.028,
+   "speech_end": 2.269,
+   "text": "السَّاعَة سِتّْ الصُّبْحْ، تِيتْ!"
+  },
+  {
+   "line": 4,
+   "file": "line04.mp3",
+   "duration": 3.553,
+   "speech_start": 0.204,
+   "speech_end": 3.426,
+   "text": "خَالَتِي، صَبَاحْ الْخِيرْ، مَعْ وَرْدَة،"
+  },
+  {
+   "line": 5,
+   "file": "line05.mp3",
+   "duration": 2.482,
+   "speech_start": 0.093,
+   "speech_end": 2.352,
+   "text": "تِيتْ! وَرْدَة ثَانْيَة،"
+  },
+  {
+   "line": 6,
+   "file": "line06.mp3",
+   "duration": 4.362,
+   "speech_start": 0.093,
+   "speech_end": 4.204,
+   "text": "تِيتْ، تِيتْ، تِيتْ! خَمْسِينْ وَرْدَة!"
+  },
+  {
+   "line": 7,
+   "file": "line07.mp3",
+   "duration": 2.168,
+   "speech_start": 0.151,
+   "speech_end": 1.959,
+   "text": "وَعَمِّي يِرُدّْ، وَعَلَيْكُمْ الْخِيرْ،",
+   "revoiced": "alone with previous line as context, seed 9"
+  },
+  {
+   "line": 8,
+   "file": "line08.mp3",
+   "duration": 2.717,
+   "speech_start": 0.059,
+   "speech_end": 2.496,
+   "text": "وَكُلّْ وَاحِدْ يِرُدّْ، وَاحِدْ، وَاحِدْ،",
+   "revoiced": "alone with previous line as context, seed 9"
+  },
+  {
+   "line": 9,
+   "file": "line09.mp3",
+   "duration": 3.213,
+   "speech_start": 0.019,
+   "speech_end": 3.093,
+   "text": "جَوَّالِي صَارْ، يِرْجِفْ، بِدُونْ وَقْفَة،"
+  },
+  {
+   "line": 10,
+   "file": "line10.mp3",
+   "duration": 2.795,
+   "speech_start": 0.074,
+   "speech_end": 2.741,
+   "text": "قُلْتْ خَلَاصْ، بَكْتِمْ الْقُرُوبْ،"
+  },
+  {
+   "line": 11,
+   "file": "line11.mp3",
+   "duration": 2.247,
+   "speech_start": 0.019,
+   "speech_end": 2.13,
+   "text": "بَسّْ وَأَنَا أَدَوِّرْ، زِرّْ الْكَتْمْ،"
+  },
+  {
+   "line": 12,
+   "file": "line12.mp3",
+   "duration": 2.403,
+   "speech_start": 0.234,
+   "speech_end": 1.715,
+   "text": "ضَغَطْتْ، زِرّْ غَلَطْ،",
+   "revoiced": "alone with previous line as context, seed 12"
+  },
+  {
+   "line": 13,
+   "file": "line13.mp3",
+   "duration": 2.586,
+   "speech_start": 0.019,
+   "speech_end": 2.5,
+   "text": "وَطَارَتْ رِسَالَة، لِلْقُرُوبْ!"
+  },
+  {
+   "line": 14,
+   "file": "line14.mp3",
+   "duration": 3.918,
+   "speech_start": 0.037,
+   "speech_end": 3.889,
+   "text": "وِشْ صَارْ؟ تَابِعْنِي، وَالْجُزْءْ الثَّانِي بُكْرَة!"
+  }
+ ]
+}

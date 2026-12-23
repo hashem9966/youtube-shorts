@@ -1,0 +1,122 @@
+{
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "rate": "+8%",
+ "method": "one continuous read (seed 7) split at the gaps between lines using ElevenLabs character timestamps",
+ "total_duration": 32.21,
+ "lines": [
+  {
+   "line": 1,
+   "file": "line01.mp3",
+   "duration": 3.03,
+   "speech_start": 0.0,
+   "speech_end": 2.889,
+   "text": "أَمْسْ، عِلِقْتْ فِي الزَّحْمَة، السَّاعَة خَمْسْ الْفَجْرْ،"
+  },
+  {
+   "line": 2,
+   "file": "line02.mp3",
+   "duration": 2.116,
+   "speech_start": 0.093,
+   "speech_end": 1.907,
+   "text": "فَالْيَوْمْ، عِنْدِي خُطَّة جَدِيدَة!"
+  },
+  {
+   "line": 3,
+   "file": "line03.mp3",
+   "duration": 2.926,
+   "speech_start": 0.167,
+   "speech_end": 2.722,
+   "text": "أَطْلَعْ مِتْأَخِّرْ، وَالنَّاسْ كُلَّهَا وِصْلَتْ!"
+  },
+  {
+   "line": 4,
+   "file": "line04.mp3",
+   "duration": 2.299,
+   "speech_start": 0.207,
+   "speech_end": 2.081,
+   "text": "طِلِعْتْ السَّاعَة تِسْعْ، مِرْتَاحْ،",
+   "revoiced": "alone with previous line as context, seed 9"
+  },
+  {
+   "line": 5,
+   "file": "line05.mp3",
+   "duration": 2.247,
+   "speech_start": 0.028,
+   "speech_end": 2.121,
+   "text": "الشَّارِعْ فَاضِي، فَاضِي مَرَّة!"
+  },
+  {
+   "line": 6,
+   "file": "line06.mp3",
+   "duration": 1.672,
+   "speech_start": 0.093,
+   "speech_end": 1.463,
+   "text": "حَتَّى الْإِشَارَاتْ، خَضْرَا لِي!"
+  },
+  {
+   "line": 7,
+   "file": "line07.mp3",
+   "duration": 1.567,
+   "speech_start": 0.167,
+   "speech_end": 1.463,
+   "text": "قُلْتْ، أَنَا عَبْقَرِي!"
+  },
+  {
+   "line": 8,
+   "file": "line08.mp3",
+   "duration": 2.743,
+   "speech_start": 0.056,
+   "speech_end": 2.686,
+   "text": "وِصِلْتْ الدَّوَامْ، وَالْبَابْ مَقْفُولْ،"
+  },
+  {
+   "line": 9,
+   "file": "line09.mp3",
+   "duration": 1.959,
+   "speech_start": 0.019,
+   "speech_end": 1.907,
+   "text": "وَالْحَارِسْ، يِطَالِعْنِي، وَيِضْحَكْ،"
+  },
+  {
+   "line": 10,
+   "file": "line10.mp3",
+   "duration": 1.254,
+   "speech_start": 0.019,
+   "speech_end": 1.093,
+   "text": "قَالْ، الْيَوْمْ، إِجَازَة!"
+  },
+  {
+   "line": 11,
+   "file": "line11.mp3",
+   "duration": 2.978,
+   "speech_start": 0.13,
+   "speech_end": 2.907,
+   "text": "يَعْنِي أَمْسْ طِلِعْتْ بَدْرِي، وَالْيَوْمْ مِتْأَخِّرْ،"
+  },
+  {
+   "line": 12,
+   "file": "line12.mp3",
+   "duration": 1.567,
+   "speech_start": 0.019,
+   "speech_end": 1.315,
+   "text": "وَفِي الْحَالَتَيْنْ، غَلْطَانْ!"
+  },
+  {
+   "line": 13,
+   "file": "line13.mp3",
+   "duration": 2.325,
+   "speech_start": 0.204,
+   "speech_end": 2.241,
+   "text": "بَسّْ الْحَمْدُ لِلَّه، مَا فِي زَحْمَة!"
+  },
+  {
+   "line": 14,
+   "file": "line14.mp3",
+   "duration": 3.527,
+   "speech_start": 0.056,
+   "speech_end": 3.5,
+   "text": "حَبَّيْتَهَا؟ تَابِعْنِي، وَيَوْمِيَّة جَدِيدَة بُكْرَة!"
+  }
+ ]
+}
