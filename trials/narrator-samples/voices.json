@@ -1,0 +1,67 @@
+{
+ "line": "فَوْقْ الْجَبَلْ خَمْسِينْ رَامِي، وَعِنْدَهُمْ أَمْرْ وَاضِحْ: مَا يِتْحَرَّكُونْ مِنْ مَكَانْهُمْ، مَهْمَا صَارْ.",
+ "model": "eleven_v3",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.8,
+  "style": 0.2
+ },
+ "source": "ElevenLabs shared Voice Library (free to use, not added to the account; no cloning)",
+ "voices": [
+  {
+   "file": "voice-1.mp3",
+   "number": 1,
+   "name": "Mohammed - Deep, Calm, Storyteller",
+   "voice_id": "NQkPDNbRBkxuoPDpXXpJ",
+   "library_accent": "saudi",
+   "age": "middle_aged",
+   "descriptive": "calm",
+   "description": "Saudi male voice, Najdi dialect, documentary and gaming style, clear and expressive",
+   "seed": 9
+  },
+  {
+   "file": "voice-2.mp3",
+   "number": 2,
+   "name": "Fahad - Deep and Storied",
+   "voice_id": "n1mWtQLxaIHH0B9jtygS",
+   "library_accent": "saudi",
+   "age": "middle_aged",
+   "descriptive": "pleasant",
+   "description": "A deep, storied middle-aged Saudi Arabic male voice with a warm, textured tone that carries audiobooks, folk tales and long-form narration.",
+   "seed": 7
+  },
+  {
+   "file": "voice-3.mp3",
+   "number": 3,
+   "name": "Nawaf - Gritty and Commanding",
+   "voice_id": "uBcxFSB39tJCuUrz0uiF",
+   "library_accent": "saudi",
+   "age": "middle_aged",
+   "descriptive": "confident",
+   "description": "A gritty, commanding middle-aged Saudi Arabic male voice with a deep, raspy edge, built for bold commercials, promos and brand campaigns.",
+   "seed": 7
+  },
+  {
+   "file": "voice-4.mp3",
+   "number": 4,
+   "name": "Faisal - Deep & Cozy Saudi Narrator",
+   "voice_id": "HTa3O9G0JFDrJougVHOv",
+   "library_accent": "saudi",
+   "age": "middle_aged",
+   "descriptive": "deep",
+   "description": "A deep, warm and cozy Saudi male voice with a calm, wintery tone. Reads clear Modern Standard Arabic and everyday Saudi dialect with the same ease. Made for documentaries, night stories, mystery and history channels, audiobooks, meditation and premium ads. Clean studio recording.",
+   "seed": 7
+  },
+  {
+   "file": "voice-5.mp3",
+   "number": 5,
+   "name": "Ziyad - Natural Saudi Arabic",
+   "voice_id": "pNGUEZc2WLum9bjP611g",
+   "library_accent": "saudi",
+   "age": "middle_aged",
+   "descriptive": "confident",
+   "description": "A natural Saudi male voice with an authentic Najdi accent, clear pronunciation, and a warm, confident tone. Especially easy to understand and relatable to Saudi audiences, while remaining accessible to Arabic speakers across the Arab world. Ideal for narration, advertisements, storytelling, and professional content.",
+   "seed": 8
+  }
+ ]
+}
