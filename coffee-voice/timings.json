@@ -3,7 +3,7 @@
  "model": "eleven_v3",
  "rate": "+8%",
  "method": "one continuous read (seed 7) split at the gaps between lines using ElevenLabs character timestamps",
- "total_duration": 33.593,
+ "total_duration": 34.977,
  "lines": [
   {
    "line": 1,
@@ -25,10 +25,11 @@
   {
    "line": 3,
    "file": "03.mp3",
-   "duration": 2.403,
+   "duration": 2.873,
    "speech_start": 0.019,
-   "speech_end": 2.352,
-   "text": "رَاعِي اِسْمُهْ كَالْدِي، شَافْ غَنَمُهْ تِرْقُصْ،"
+   "speech_end": 2.653,
+   "text": "رَاعِي اِسْمُهْ كَالْدِيْ، شَافْ غَنَمُهْ تِرْقُصْ،",
+   "revoiced": "alone with previous line as context, seed 7"
   },
   {
    "line": 4,
@@ -66,10 +67,11 @@
   {
    "line": 8,
    "file": "08.mp3",
-   "duration": 3.605,
+   "duration": 4.519,
    "speech_start": 0.019,
-   "speech_end": 3.464,
-   "text": "وَأَوَّلْ مَرَّة انْكَتَبَتْ، سَنَةْ أَلْفْ وْسِتُّمِيَّة وْوَاحِدْ وْسَبْعِينْ."
+   "speech_end": 4.209,
+   "text": "وَأَوَّلْ مَرَّة، اِنْكَتَبَتْ سَنَةْ أَلْفْ وْسِتُّمِيَّة وْوَاحِدْ وْسَبْعِينْ.",
+   "revoiced": "alone with previous line as context, seed 7"
   },
   {
    "line": 9,
