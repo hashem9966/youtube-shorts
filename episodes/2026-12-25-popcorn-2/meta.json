@@ -1,0 +1,50 @@
+{
+ "ar": {
+  "title": "ليش الفشار أبيض ومنفوش؟ وليش بعض الحبات ما تنفجر | الجزء 2",
+  "cover_text": "رغوة نشا",
+  "description": "ليش الفشار يطلع أبيض ومنفوش؟ السر في النشا: مع الحرارة يذوب ويصير مثل عجينة حارة والبخار محبوس معها. لما القشرة تنفجر الضغط ينزل فجأة، والبخار ينفخ العجينة مثل الرغوة، وفي لحظة تبرد وتقسى فتصير فشار أبيض خفيف.\nوالحبات اللي ما تنفجر؟ قشرتها مشقوقة أو ناشفة فما يتجمع ضغط يكفي. بكرة سلسلة جديدة: سر الباركود، اشترك.\n\n#علوم #مطبخ #shorts",
+  "tags": [
+   "الفشار",
+   "ليش الفشار أبيض",
+   "الحبات اللي ما تنفجر",
+   "النشا",
+   "كيف يصير الفشار",
+   "علوم المطبخ",
+   "فيزياء",
+   "حقائق علمية",
+   "علوم",
+   "تجارب"
+  ],
+  "first_comment": "عندك حبات فشار ما انفجرت؟ الحين تعرف ليش 😄🍿👇"
+ },
+ "hooks": [
+  {
+   "en": "Why is popcorn white and fluffy? The secret is a starch foam.",
+   "score": 34,
+   "used": true,
+   "ar": "تذكر حبة الذرة اللي تنفجر؟ ليش تطلع بيضا ومنفوشة؟ السر في النشا!"
+  },
+  {
+   "en": "A kernel turns inside out into foam in a split second.",
+   "score": 34
+  }
+ ],
+ "title_candidates_best": "Why some popcorn kernels never pop: 2 reasons (94)",
+ "test": "Series Part 2 (payoff) of the popcorn series.",
+ "facts": [
+  {
+   "claim": "Heat gelatinizes the starch; when the hull ruptures (~180 °C, ~930 kPa) the pressure drop lets steam expand starch and proteins into a foam that quickly cools and sets",
+   "source": "Wikipedia 'Popcorn'; Scientific American"
+  },
+  {
+   "claim": "Unpopped kernels have too little moisture or a damaged/leaky hull that lets moisture escape",
+   "source": "Purdue University (2020) and NBC News report on the 2005 Purdue study; Mental Floss"
+  }
+ ],
+ "series": {
+  "name": "الفشار",
+  "part": 2,
+  "of": 2,
+  "next": "New series in slot A on 2026-12-26 13:00: barcodes (كيف يقرأ الكاشير الباركود؟) Part 1"
+ }
+}

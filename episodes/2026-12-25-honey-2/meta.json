@@ -1,0 +1,54 @@
+{
+ "ar": {
+  "title": "ليش العسل ما يخرب؟ 18% ماء بس | الجزء 2",
+  "cover_text": "مروحة النحل",
+  "description": "الخطوة الأخيرة في صناعة العسل: النحل يرفرف بجناحاته ويسوي تيار هوا في الخلية، فالماء يتبخر شوي شوي لين يوصل حوالي 18% بس، ويصير عسل ثقيل. بعدين يسكر العين بالشمع مثل علبة مقفولة.\nوليش العسل ما يخرب بسهولة؟ لأن فيه ماء قليل وحموضة، والجراثيم ما تعيش فيه. وملعقة وحدة تعب 12 نحلة في حياتها كلها! بكرة سلسلة جديدة: كيف الغيم يسوي مطر؟ اشترك.\n\n#علوم #حيوانات #shorts",
+  "tags": [
+   "كيف يصنع النحل العسل",
+   "ليش العسل ما يخرب",
+   "النحل",
+   "العسل",
+   "خلية النحل",
+   "شمع النحل",
+   "حيوانات",
+   "حشرات",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "كنت تعرف إن ملعقة العسل تعب 12 نحلة؟ 🐝🍯👇"
+ },
+ "hooks": [
+  {
+   "en": "One teaspoon of honey is the life's work of 12 bees.",
+   "score": 39
+  },
+  {
+   "en": "Bees use their wings as fans to turn nectar into honey.",
+   "score": 34,
+   "used": true,
+   "ar": "تذكر الرحيق في عين الشمع؟ لسا فيه ماء كثير! والخطوة الأخيرة؟ المراوح!"
+  }
+ ],
+ "title_candidates_best": "Why honey never spoils: 18% water and acid (94)",
+ "test": "Series Part 2 (payoff) of the honey series.",
+ "facts": [
+  {
+   "claim": "Bees fan their wings to evaporate water until honey is about 17–18% water, then cap cells with wax",
+   "source": "WSU 'Ask Dr. Universe' (2022, 2025); NC State (2013); Mental Floss"
+  },
+  {
+   "claim": "Honey keeps because it has little water and is acidic (gluconic acid, pH ~4, plus hydrogen peroxide), so microbes can't grow",
+   "source": "Smithsonian 'The science behind honey's eternal shelf life'; BBC Science Focus; Discover"
+  },
+  {
+   "claim": "One worker bee makes about 1/12 teaspoon in her life, so a teaspoon is about 12 bees' lifetimes",
+   "source": "Indiana DNR; Maine IPM; UC ANR"
+  }
+ ],
+ "series": {
+  "name": "العسل",
+  "part": 2,
+  "of": 2,
+  "next": "New series in slot B on 2026-12-26 18:00: how clouds make rain (كيف تصنع الغيوم المطر؟) Part 1"
+ }
+}
