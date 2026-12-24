@@ -1,0 +1,123 @@
+{
+ "voice_id": "8SZpXaNXnp05c6v5xLyv",
+ "model": "eleven_v3",
+ "rate": "+8%",
+ "method": "one continuous read (seed 7) split at the gaps between lines using ElevenLabs character timestamps",
+ "total_duration": 33.593,
+ "lines": [
+  {
+   "line": 1,
+   "file": "01.mp3",
+   "duration": 2.638,
+   "speech_start": 0.0,
+   "speech_end": 2.593,
+   "text": "تِدْرِي مِينْ اكْتَشَفِ القَهْوَة؟ غَنَم!"
+  },
+  {
+   "line": 2,
+   "file": "02.mp3",
+   "duration": 2.351,
+   "speech_start": 0.059,
+   "speech_end": 2.132,
+   "text": "هَذِي أُسْطُورَة مَشْهُورَة، مِنِ الحَبَشَة.",
+   "revoiced": "alone with previous line as context, seed 9"
+  },
+  {
+   "line": 3,
+   "file": "03.mp3",
+   "duration": 2.403,
+   "speech_start": 0.019,
+   "speech_end": 2.352,
+   "text": "رَاعِي اِسْمُهْ كَالْدِي، شَافْ غَنَمُهْ تِرْقُصْ،"
+  },
+  {
+   "line": 4,
+   "file": "04.mp3",
+   "duration": 1.62,
+   "speech_start": 0.019,
+   "speech_end": 1.463,
+   "text": "بَعْدْ مَا أَكَلَتْ حُبُوبْ حَمْرَا."
+  },
+  {
+   "line": 5,
+   "file": "05.mp3",
+   "duration": 2.273,
+   "speech_start": 0.17,
+   "speech_end": 2.066,
+   "text": "رَاهِبْ رَمَى الحُبُوبْ فِي النَّارْ،",
+   "revoiced": "alone with previous line as context, seed 9"
+  },
+  {
+   "line": 6,
+   "file": "06.mp3",
+   "duration": 2.325,
+   "speech_start": 0.019,
+   "speech_end": 2.278,
+   "text": "فَطِلْعَتْ رِيحَة، مَا تِتْقَاوَمْ!"
+  },
+  {
+   "line": 7,
+   "file": "07.mp3",
+   "duration": 1.593,
+   "speech_start": 0.019,
+   "speech_end": 1.537,
+   "text": "بَسّْ هَذِي حِكَايَة، بِدُونْ دَلِيلْ،"
+  },
+  {
+   "line": 8,
+   "file": "08.mp3",
+   "duration": 3.605,
+   "speech_start": 0.019,
+   "speech_end": 3.464,
+   "text": "وَأَوَّلْ مَرَّة انْكَتَبَتْ، سَنَةْ أَلْفْ وْسِتُّمِيَّة وْوَاحِدْ وْسَبْعِينْ."
+  },
+  {
+   "line": 9,
+   "file": "09.mp3",
+   "duration": 2.612,
+   "speech_start": 0.093,
+   "speech_end": 2.537,
+   "text": "أَقْدَمْ دَلِيلْ مُوَثَّقْ؟ مِنِ اليَمَنْ!"
+  },
+  {
+   "line": 10,
+   "file": "10.mp3",
+   "duration": 2.847,
+   "speech_start": 0.046,
+   "speech_end": 2.731,
+   "text": "شِرْبُوهَا هْنَاكْ، قَبْلْ أَكْثَرْ مِنْ خَمْسْمِيَّةْ سَنَة،"
+  },
+  {
+   "line": 11,
+   "file": "11.mp3",
+   "duration": 1.75,
+   "speech_start": 0.074,
+   "speech_end": 1.704,
+   "text": "عَشَانْ يِسْهَرُونِ اللَّيْلْ."
+  },
+  {
+   "line": 12,
+   "file": "12.mp3",
+   "duration": 2.273,
+   "speech_start": 0.019,
+   "speech_end": 2.204,
+   "text": "وْمِنْ مِينَاءِ المَخَا، رَاحَتْ لِلْعَالَمْ،"
+  },
+  {
+   "line": 13,
+   "file": "13.mp3",
+   "duration": 2.038,
+   "speech_start": 0.019,
+   "speech_end": 1.907,
+   "text": "وْمِنِ اسْمُهْ، جَاتْ كِلْمَةْ مُوكَا!"
+  },
+  {
+   "line": 14,
+   "file": "14.mp3",
+   "duration": 3.265,
+   "speech_start": 0.093,
+   "speech_end": 3.241,
+   "text": "يَعْنِي فِنْجَانَكْ، وَرَاهْ قِصَّة! اِشْتَرِكْ!"
+  }
+ ]
+}
