@@ -1,0 +1,54 @@
+{
+ "ar": {
+  "title": "كيف الغيم يسوي مطر؟ قطرات حجمها 0.02 ملم | الجزء 1",
+  "cover_text": "مليون قطرة",
+  "description": "كيف الغيم يسوي مطر؟ قطرة مطر وحدة فيها حوالي مليون قطرة سحاب! الشمس تسخن البحر، والماء يطير بخار ما تشوفه ويطلع فوق والجو يبرد. بس البخار يحتاج شي يمسكه: حبة غبار أو ملح صغيرة، يلتصق فيها ويصير قطرة حجمها حوالي 0.02 ملم بس، خفيفة لدرجة إنها تطفو.\nفكيف تصير قطرة مطر ثقيلة وتطيح على راسك؟ الجزء الثاني بكرة، اشترك.\n\n#علوم #طقس #shorts",
+  "tags": [
+   "كيف يتكون المطر",
+   "المطر",
+   "الغيوم",
+   "قطرة المطر",
+   "السحاب",
+   "بخار الماء",
+   "الطقس",
+   "علوم",
+   "حقائق علمية",
+   "جغرافيا"
+  ],
+  "first_comment": "توقّع: كيف القطرات الصغيرة تصير قطرة مطر ثقيلة؟ 🌧️👇"
+ },
+ "hooks": [
+  {
+   "en": "One raindrop is made of a million cloud droplets. How?",
+   "score": 38,
+   "used": true,
+   "ar": "قطرة مطر وحدة، فيها مليون قطرة سحاب! كيف يصير هذا؟"
+  },
+  {
+   "en": "A raindrop holds a million tiny droplets.",
+   "score": 31
+  }
+ ],
+ "title_candidates_best": "Why clouds float: droplets only 0.02 mm wide (94)",
+ "test": "Nature/weather (slot B) — continues testing nature topics after birds and bees.",
+ "facts": [
+  {
+   "claim": "A typical raindrop (~2 mm) contains about a million cloud droplets",
+   "source": "Penn State METEO 300 'Cloud Physics'; University of Hawaii 'Precipitation processes'"
+  },
+  {
+   "claim": "An average cloud droplet is about 20 µm (0.02 mm) in diameter",
+   "source": "LibreTexts 7.02 'Cloud Droplets'"
+  },
+  {
+   "claim": "Water vapour condenses on condensation nuclei such as sea salt, dust or smoke particles",
+   "source": "University of Hawaii GeoBook 'Condensation'; LibreTexts"
+  }
+ ],
+ "series": {
+  "name": "المطر",
+  "part": 1,
+  "of": 2,
+  "next": "Part 2 (2026-12-27 18:00): collision–coalescence: bigger droplets fall faster and swallow small ones until heavy enough to fall (and ice crystals in cold clouds); raindrops are round/burger-shaped not tear-shaped; end teasing next series"
+ }
+}

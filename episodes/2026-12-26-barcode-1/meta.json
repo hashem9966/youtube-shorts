@@ -1,0 +1,54 @@
+{
+ "ar": {
+  "title": "باركود 628 وش يعني؟ كيف يقرأه الكاشير | الجزء 1",
+  "cover_text": "لغة الخطوط",
+  "description": "كيف يقرأ الكاشير الباركود؟ تحت أي علبة 13 رقم وخطوط سودا. أول 3 أرقام هي البلد اللي انسجل فيه الكود (628 يعني مسجل في السعودية)، وبعدها رقم الشركة والمنتج. والجهاز ما يقرا الأرقام: يرمي ضوء أحمر على الخطوط، الأسود يشرب الضوء والأبيض يرجعه، فيحس بالخطوط العريضة والضيقة.\nبس الرقم الأخير ما يوصف المنتج أبد! ليش؟ الجزء الثاني بكرة، اشترك.\n\n#علوم #تقنية #shorts",
+  "tags": [
+   "الباركود",
+   "كيف يعمل الباركود",
+   "باركود 628",
+   "الكاشير",
+   "قارئ الباركود",
+   "رمز المنتج",
+   "تقنية",
+   "علوم",
+   "حقائق علمية",
+   "تكنولوجيا"
+  ],
+  "first_comment": "توقّع: الرقم الأخير في الباركود وش فايدته؟ 🛒👇"
+ },
+ "hooks": [
+  {
+   "en": "Look at any box at home: 13 digits and black lines. What do they say?",
+   "score": 44,
+   "used": true,
+   "ar": "شوف أي علبة عندك، تحتها ١٣ رقم وخطوط سودا! وش يقول هالكود؟"
+  },
+  {
+   "en": "The cashier never reads the numbers on your barcode.",
+   "score": 40
+  }
+ ],
+ "title_candidates_best": "How a barcode works: 13 digits and a red laser (94)",
+ "test": "Strong pattern: everyday object/home tech (slot A rule from the 12-18 review).",
+ "facts": [
+  {
+   "claim": "EAN-13 barcodes have 13 digits; the last is a check digit",
+   "source": "Open University OpenLearn 'Exploring communications technology' 2.1; IBM check digit docs; Scanbot"
+  },
+  {
+   "claim": "Prefix 628 is GS1 Saudi Arabia (registration, not country of manufacture)",
+   "source": "gs1.org/prefixes; Wikipedia 'List of GS1 country codes'"
+  },
+  {
+   "claim": "Scanners shine a laser/LED on the code; dark bars absorb light and white spaces reflect it; the pattern of bar widths is decoded into digits",
+   "source": "Shopify 'How do barcode scanners work'; standard optics"
+  }
+ ],
+ "series": {
+  "name": "الباركود",
+  "part": 1,
+  "of": 2,
+  "next": "Part 2 (2026-12-27 13:00): the check digit: scanner multiplies digits by 1 and 3, adds, and checks the last digit; if one bar is misread the sum won't match and it beeps an error; end teasing next series"
+ }
+}
