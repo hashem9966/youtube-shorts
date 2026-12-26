@@ -1,0 +1,46 @@
+{
+ "ar": {
+  "title": "ليش الباركود يسوي بيب؟ سر الرقم الأخير | الجزء 2",
+  "cover_text": "الرقم الحارس",
+  "description": "وش فايدة الرقم الأخير في الباركود؟ اسمه رقم التحقق. الجهاز يقرا أول 12 رقم، يضربها بالتناوب في 1 و3 ويجمعها، والرقم الأخير يكمل المجموع لين يصير من مضاعفات العشرة. لو طلع صح: بيب! ولو خط واحد انقرا غلط، المجموع يخرب والجهاز يعيد القراءة، عشان ما ينحسب عليك شي غلط.\nبكرة سلسلة جديدة: كيف يعرف المصعد الدور الصح؟ اشترك.\n\n#علوم #تقنية #shorts",
+  "tags": [
+   "الباركود",
+   "رقم التحقق",
+   "ليش الباركود يسوي بيب",
+   "كيف يعمل الباركود",
+   "الكاشير",
+   "رياضيات",
+   "تقنية",
+   "علوم",
+   "حقائق علمية",
+   "تكنولوجيا"
+  ],
+  "first_comment": "جرّب تحسب رقم التحقق لأي علبة عندك، طلع صح؟ 🧮👇"
+ },
+ "hooks": [
+  {
+   "en": "The last digit on your barcode guards the whole bill.",
+   "score": 40,
+   "used": true,
+   "ar": "تذكر الرقم الأخير في الباركود؟ هذا حارس الكود كله!"
+  }
+ ],
+ "title_candidates_best": "Why barcodes beep: the 1-and-3 check digit trick (94)",
+ "test": "Series Part 2 (payoff) of the barcode series.",
+ "facts": [
+  {
+   "claim": "EAN-13 check digit: weights alternate 1 and 3, total must be a multiple of 10; every single-digit error is detected",
+   "source": "Wikipedia 'International Article Number' and 'Check digit'; IBM check digit docs"
+  },
+  {
+   "claim": "Scanners verify the check digit and only return reads with a valid check digit",
+   "source": "Scanbot 'What is a check digit'"
+  }
+ ],
+ "series": {
+  "name": "الباركود",
+  "part": 2,
+  "of": 2,
+  "next": "New series in slot A on 2026-12-28 13:00: elevators (كيف يعرف المصعد إنه وصل الدور الصح؟) Part 1"
+ }
+}

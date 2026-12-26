@@ -1,0 +1,50 @@
+{
+ "ar": {
+  "title": "قطرة المطر مو دمعة! شكلها مثل خبز البرجر | الجزء 2",
+  "cover_text": "تصادم القطرات",
+  "description": "كيف قطرات السحاب الصغيرة تصير مطر ثقيل؟ السر تصادم: القطرات تتحرك وتتصادم، ولما تتلامس تلتصق وتصير قطرة أكبر. والقطرة الكبيرة تطيح أسرع وتاكل الصغار في طريقها، تكبر وتسرع لين الهوا ما يقدر يشيلها، فتطيح مطر.\nوشكلها مو مثل الدمعة: الصغيرة كورة، والكبيرة مثل خبز البرجر! بكرة سلسلة جديدة: ليش البحر أزرق؟ اشترك.\n\n#علوم #طقس #shorts",
+  "tags": [
+   "كيف يتكون المطر",
+   "شكل قطرة المطر",
+   "المطر",
+   "الغيوم",
+   "السحاب",
+   "الطقس",
+   "فيزياء",
+   "علوم",
+   "حقائق علمية",
+   "جغرافيا"
+  ],
+  "first_comment": "كنت تحسب قطرة المطر شكلها دمعة؟ 💧👇"
+ },
+ "hooks": [
+  {
+   "en": "Raindrops are not teardrops. They look like burger buns.",
+   "score": 34
+  },
+  {
+   "en": "How do tiny cloud droplets become heavy rain? Collisions.",
+   "score": 0,
+   "used": true,
+   "ar": "تذكر قطرات السحاب الصغيرة؟ كيف تصير مطر ثقيل؟ السر: تصادم!"
+  }
+ ],
+ "title_candidates_best": "Raindrops aren't teardrops: they're burger buns (76)",
+ "test": "Series Part 2 (payoff) of the rain series.",
+ "facts": [
+  {
+   "claim": "Collision–coalescence: a larger, faster-falling drop collects smaller droplets as it falls",
+   "source": "Penn State METEO 300 5.8"
+  },
+  {
+   "claim": "Small raindrops (radius < 1 mm) are spherical; larger ones are shaped like a hamburger bun",
+   "source": "USGS Water Science School 'Raindrops are different shapes'; UCAR"
+  }
+ ],
+ "series": {
+  "name": "المطر",
+  "part": 2,
+  "of": 2,
+  "next": "New series in slot B on 2026-12-28 18:00: why the sea is blue (ليش البحر أزرق؟) Part 1"
+ }
+}
