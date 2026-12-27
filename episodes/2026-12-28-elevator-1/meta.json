@@ -1,0 +1,50 @@
+{
+ "ar": {
+  "title": "تضغط 7 ويوقف بالضبط! كيف يعرف المصعد الدور؟ | الجزء 1",
+  "cover_text": "عداد خفي",
+  "description": "كيف يعرف المصعد الدور الصح؟ تضغط 7 ويوقف بالضبط بدون ما يشوف ولا رقم! فوق المصعد ماتور يلف بكرة عليها حبال حديد تشيل المصعد، وعلى الماتور عداد ذكي يعد كل لفة، فيعرف كم نزل وكم طلع. بس الحبال تتمدد مع الوقت والعداد يغلط سنتيمترات.\nلو وقف أعلى من الدور بتطيح وأنت طالع! فكيف يضبط نفسه؟ الجزء الثاني بكرة، اشترك.\n\n#علوم #تقنية #shorts",
+  "tags": [
+   "المصعد",
+   "كيف يعمل المصعد",
+   "كيف يعرف المصعد الدور",
+   "الأسانسير",
+   "حساسات المصعد",
+   "هندسة",
+   "تقنية",
+   "علوم",
+   "حقائق علمية",
+   "تكنولوجيا"
+  ],
+  "first_comment": "توقّع: كيف المصعد يضبط وقفته بالسنتيمتر؟ 🛗👇"
+ },
+ "hooks": [
+  {
+   "en": "Press 7 and the elevator stops exactly, without seeing a single number. How?",
+   "score": 44,
+   "used": true,
+   "ar": "تضغط ٧ ويوقف بالضبط! بدون ما يشوف ولا رقم! كيف يعرف وين هو؟"
+  }
+ ],
+ "title_candidates_best": "Press 7 and it stops exactly: elevator secret (80)",
+ "test": "Strong pattern: everyday device (slot A).",
+ "facts": [
+  {
+   "claim": "Traction elevators hang on steel ropes over a motor-driven sheave, with a counterweight",
+   "source": "Elevator World; standard elevator engineering"
+  },
+  {
+   "claim": "An encoder on the motor counts rotations; number and direction give car position, speed and direction",
+   "source": "US patent 5798490; Elevator World 'Rotary Encoder System'"
+  },
+  {
+   "claim": "Rope stretch/slip makes the count drift, so position is corrected with shaft magnets/leveling sensors (Part 2)",
+   "source": "US patents 6435315, CA2139142C; MCI iControl manual"
+  }
+ ],
+ "series": {
+  "name": "المصعد",
+  "part": 1,
+  "of": 2,
+  "next": "Part 2 (2026-12-29 13:00): magnets in the shaft at each floor + sensors (Hall effect) on the car; up/down leveling sensors stop it within mm; floor code magnets; end teasing next series"
+ }
+}

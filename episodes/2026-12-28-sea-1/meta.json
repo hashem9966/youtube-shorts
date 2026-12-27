@@ -1,0 +1,46 @@
+{
+ "ar": {
+  "title": "ماي البحر شفاف! طيب ليش البحر أزرق؟ | الجزء 1",
+  "cover_text": "وين الأحمر؟",
+  "description": "ليش البحر أزرق إذا ماي البحر في الكاس شفاف؟ أغلب الناس يقولون السما، والبحر مراية للسما، بس هذا نص الجواب بس! انزل تحت الماي، ما فيه سما تنعكس، ومع ذلك كل شي أزرق. والغواصين يلاحظون إن بعد كم متر الأحمر يختفي والتفاحة الحمرا تبان باهتة.\nوين راح اللون الأحمر؟ ومين أخذه؟ الجزء الثاني بكرة، اشترك.\n\n#علوم #بحر #shorts",
+  "tags": [
+   "ليش البحر أزرق",
+   "البحر",
+   "لون البحر",
+   "الضوء والألوان",
+   "الغوص",
+   "المحيط",
+   "فيزياء",
+   "علوم",
+   "حقائق علمية",
+   "طبيعة"
+  ],
+  "first_comment": "توقّع: مين أخذ اللون الأحمر تحت البحر؟ 🌊👇"
+ },
+ "hooks": [
+  {
+   "en": "A glass of sea water is clear. So why is the sea blue?",
+   "score": 38,
+   "used": true,
+   "ar": "خذ كاس من البحر، الماي شفاف! مو أزرق! طيب ليش البحر أزرق؟"
+  }
+ ],
+ "title_candidates_best": "Sea water is clear. So why is the ocean blue? (80)",
+ "test": "Nature (slot B).",
+ "facts": [
+  {
+   "claim": "Surface reflection of the sky matters only near the surface; underwater the blue comes from the water itself",
+   "source": "WHOI Ocean Learning Hub 'Why is the ocean blue?'"
+  },
+  {
+   "claim": "A few metres underwater most red and orange light has vanished",
+   "source": "WHOI; NASA Ocean Color 'Blue, bluer, bluest ocean'"
+  }
+ ],
+ "series": {
+  "name": "البحر الأزرق",
+  "part": 1,
+  "of": 2,
+  "next": "Part 2 (2026-12-29 18:00): water molecules absorb red light (vibrations), blue goes deepest and scatters back; that's why deep sea is blue; sediments/plankton make green/brown; almost no light below ~200 m; end teasing next series"
+ }
+}
