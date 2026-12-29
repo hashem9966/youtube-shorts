@@ -1,0 +1,3 @@
+# sheet.sh out cols files...
+o=$1;c=$2;shift 2;n=$#;rm -rf sh_t;mkdir sh_t;i=0;for f in "$@";do ln -s ../$f sh_t/$(printf %03d $i).jpg;i=$((i+1));done
+ffmpeg -y -loglevel error -framerate 1 -i sh_t/%03d.jpg -vf "scale=300:-1,tile=${c}x$(((n+c-1)/c)):padding=6" -frames:v 1 $o
