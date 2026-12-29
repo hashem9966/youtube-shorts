@@ -1,0 +1,45 @@
+{
+ "ar": {
+  "title": "كيف يشحن الشاحن اللاسلكي جوالك بدون سلك؟ | الجزء 1",
+  "cover_text": "كهربا تنط",
+  "description": "كيف يشحن الشاحن اللاسلكي جوالك؟ تحت الشاحن سلك نحاس ملفوف، يمشي فيه تيار يتقلب بسرعة فيطلع مجال مغناطيسي، نفس فكرة الطباخ الحثي. بس هنا ما فيه قدر: داخل جوالك لفة ثانية، المجال يمر فيها ويحرك فيها تيار كهربا يشحن البطارية.\nبس ارفعه شوي أو زحه عن النص ويوقف الشحن! ليش؟ الجزء الثاني بكرة، اشترك.\n\n#علوم #تقنية #shorts",
+  "tags": [
+   "الشاحن اللاسلكي",
+   "كيف يعمل الشحن اللاسلكي",
+   "شحن الجوال بدون سلك",
+   "Qi",
+   "الحث الكهرومغناطيسي",
+   "الجوال",
+   "تقنية",
+   "علوم",
+   "حقائق علمية",
+   "تكنولوجيا"
+  ],
+  "first_comment": "توقّع: ليش الشاحن اللاسلكي يوقف لو زحت الجوال شوي؟ 📱👇"
+ },
+ "hooks": [
+  {
+   "en": "You put your phone down and it charges with no cable. How did the power jump?",
+   "score": 47,
+   "used": true,
+   "ar": "حطيت جوالك وبدأ يشحن! بدون ولا سلك! كيف الكهربا نطت؟"
+  }
+ ],
+ "test": "Strong pattern: home device; links back to the induction-hob series (returning viewers).",
+ "facts": [
+  {
+   "claim": "A Qi pad drives AC through a transmitter coil; the changing magnetic field induces current in a receiver coil in the phone that charges the battery",
+   "source": "IEEE TechNav 'Inductive charging'; Anker; Belkin"
+  },
+  {
+   "claim": "It works only over a few millimetres (Belkin: up to ~8 mm) and needs the coils aligned",
+   "source": "Belkin 'How does wireless charging work?'; IEEE"
+  }
+ ],
+ "series": {
+  "name": "الشاحن اللاسلكي",
+  "part": 1,
+  "of": 2,
+  "next": "Part 2 (2026-12-31 13:00): field weakens fast with distance/misalignment; the pad 'pings' to find a receiver coil and only then sends power; metal objects heat (foreign-object detection); magnets in MagSafe/Qi2 align coils; end teasing next series"
+ }
+}

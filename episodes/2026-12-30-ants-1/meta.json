@@ -1,0 +1,49 @@
+{
+ "ar": {
+  "title": "حبة سكر وحدة وصف نمل طويل! كيف عرفوا الطريق؟ | الجزء 1",
+  "cover_text": "خريطة الريحة",
+  "description": "كيف يلقى النمل طريقه للأكل؟ حبة سكر وحدة تطيح، وبعد دقايق صف نمل طويل! أول شي نملة كشافة تمشي عشوائي تدور أكل، ولما تلقاه ترجع للبيت وفي طريقها ترش ريحة على الأرض، ريحة ما نشمها إحنا. والنمل الثاني يشمها بقرونه ويمشي عليها مثل الخريطة، وكل نملة ترجع ترش أكثر.\nبس فيه سر أغرب: يختارون أقرب طريق! كيف؟ الجزء الثاني بكرة، اشترك.\n\n#علوم #حيوانات #shorts",
+  "tags": [
+   "النمل",
+   "كيف يجد النمل الأكل",
+   "فرمونات النمل",
+   "طريق النمل",
+   "حشرات",
+   "حيوانات",
+   "علوم",
+   "حقائق علمية",
+   "طبيعة",
+   "سلوك الحيوان"
+  ],
+  "first_comment": "توقّع: كيف النمل يختار أقرب طريق بدون خريطة؟ 🐜👇"
+ },
+ "hooks": [
+  {
+   "en": "One sugar grain falls, and minutes later there's a long line of ants. How?",
+   "score": 38,
+   "used": true,
+   "ar": "حبة سكر وحدة طاحت، وبعد دقايق صف نمل طويل! كيف عرفوا الطريق؟"
+  }
+ ],
+ "test": "Nature/animals (slot B).",
+ "facts": [
+  {
+   "claim": "Foraging ants explore randomly; a successful forager lays a pheromone trail back to the nest; others follow and reinforce it",
+   "source": "Wikipedia 'Ant colony optimization algorithms'; PMC3603862"
+  },
+  {
+   "claim": "Ants smell pheromones with their antennae",
+   "source": "Standard entomology (antennae are the olfactory organs)"
+  },
+  {
+   "claim": "Shorter paths end up with the strongest trail (faster reinforcement, evaporation) — Deneubourg double-bridge experiments (Part 2)",
+   "source": "arXiv 1103.1612; Wikipedia ACO"
+  }
+ ],
+ "series": {
+  "name": "النمل",
+  "part": 1,
+  "of": 2,
+  "next": "Part 2 (2026-12-31 18:00): double-bridge experiment: shorter route gets marked more often per minute, scent stays fresher, evaporation erases the long one; engineers copy it (ant colony algorithms for routing); end teasing next series"
+ }
+}
