@@ -69,11 +69,12 @@ if voice=='elevenlabs':
     # one continuous read of the whole script (same as the owner-approved sample), split by ElevenLabs character timestamps
     import base64,urllib.request,ssl
     texts=[L.get('tts',L['caption']).strip() for L in sc['lines']]; full=''; spans=[]
+    if sc.get('prefix'): full=sc['prefix'].strip()  # e.g. an eleven_v3 tag like [strong Saudi accent]; not spoken, not captioned
     for x in texts:
         if full: full+=' '
         spans.append((len(full),len(full)+len(x))); full+=x
     body=json.dumps({'text':full,'seed':sc.get('seed',7),'model_id':(sc.get(LANG,{}).get('model') if LANG!='ar' else None) or sc.get('model','eleven_v3'),'language_code':EL_LANG,
-        'voice_settings':{'stability':0.5,'similarity_boost':0.85,'style':0.2,'use_speaker_boost':True}}).encode()
+        'voice_settings':sc.get('voice_settings') or {'stability':0.5,'similarity_boost':0.85,'style':0.2,'use_speaker_boost':True}}).encode()
     rq=urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{EL_ID}/with-timestamps?output_format=mp3_44100_128',data=body,
         headers={'xi-api-key':'proxy-injected','Content-Type':'application/json'})
     ctx=ssl.create_default_context(cafile=env['SSL_CERT_FILE']) if os.path.exists(env['SSL_CERT_FILE']) else None
