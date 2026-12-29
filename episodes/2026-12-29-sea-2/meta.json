@@ -1,0 +1,45 @@
+{
+ "ar": {
+  "title": "ليش البحر أزرق؟ الماي ياكل اللون الأحمر | الجزء 2",
+  "cover_text": "الماي ياكل الأحمر",
+  "description": "ليش البحر أزرق؟ الماي نفسه يمتص اللون الأحمر! نور الشمس فيه كل الألوان، ولما يدخل البحر جزيئات الماي تهتز وتشرب الأحمر، بعده البرتقالي والأصفر، بعدين الأخضر شوي شوي. والأزرق يوصل أعمق من الكل ويرجع لك، فتشوف البحر أزرق. وفي الكاس الماي قليل ما يمتص شي يبان، فيطلع شفاف.\nبكرة سلسلة جديدة: سر النمل! اشترك.\n\n#علوم #بحر #shorts",
+  "tags": [
+   "ليش البحر أزرق",
+   "لون البحر",
+   "امتصاص الضوء",
+   "البحر",
+   "المحيط",
+   "الضوء والألوان",
+   "فيزياء",
+   "علوم",
+   "حقائق علمية",
+   "طبيعة"
+  ],
+  "first_comment": "كنت تحسب البحر أزرق بسبب السما؟ 🌊👇"
+ },
+ "hooks": [
+  {
+   "en": "The water itself ate the red. That's why the sea is blue.",
+   "score": 0,
+   "used": true,
+   "ar": "تذكر اللون الأحمر اللي اختفى؟ الماي نفسه أكله!"
+  }
+ ],
+ "test": "Series Part 2 (payoff) of the blue-sea series. Made late (12-28 run trigger arrived a day late).",
+ "facts": [
+  {
+   "claim": "Water absorbs red light most strongly, then yellow and green; blue is absorbed least and penetrates deepest",
+   "source": "NASA Ocean Color 'Blue, bluer, bluest ocean'; WHOI"
+  },
+  {
+   "claim": "Red photons match water's vibrational transitions, so molecules absorb them",
+   "source": "NASA Ocean Color"
+  }
+ ],
+ "series": {
+  "name": "البحر الأزرق",
+  "part": 2,
+  "of": 2,
+  "next": "New series in slot B on 2026-12-30 18:00: how ants find their way (pheromone trails) Part 1"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "ar": {
+  "title": "كيف يوقف المصعد بالمليمتر؟ مغناطيس عند كل دور | الجزء 2",
+  "cover_text": "مغناطيس الدور",
+  "description": "كيف يوقف المصعد بالمليمتر؟ في ممر المصعد عند كل دور مغناطيس صغير مثبت بالضبط، وعلى المصعد حساسات تحس فيه. أول ما يقرب من الدور الحساس يلقط المغناطيس والماتور يبطئ، وفيه حساس فوق وحساس تحت: لما يصير المغناطيس بينهم يوقف والأرضية على نفس المستوى. وكل مرة يصحح العداد عشان الغلط ما يتجمع.\nبكرة سلسلة جديدة: شاحن يشحن بلا سلك! اشترك.\n\n#علوم #تقنية #shorts",
+  "tags": [
+   "المصعد",
+   "كيف يعمل المصعد",
+   "مغناطيس المصعد",
+   "حساسات المصعد",
+   "الأسانسير",
+   "هندسة",
+   "تقنية",
+   "علوم",
+   "حقائق علمية",
+   "تكنولوجيا"
+  ],
+  "first_comment": "لاحظت مرة المصعد يوقف أعلى من الدور شوي؟ 🛗👇"
+ },
+ "hooks": [
+  {
+   "en": "How does an elevator stop to the millimetre? Hidden magnets.",
+   "score": 0,
+   "used": true,
+   "ar": "تذكر المصعد اللي عداده يغلط؟ كيف يوقف بالمليمتر؟ السر: مغناطيسات مخفية!"
+  }
+ ],
+ "test": "Series Part 2 (payoff) of the elevator series. Made late (12-28 run trigger arrived a day late).",
+ "facts": [
+  {
+   "claim": "Magnets in the hoistway at each floor are read by Hall-effect sensors on the car; up/down leveling sensors stop the car when the magnet is between them",
+   "source": "MCI iControl manual 'Installing the floor leveling magnets'; patents CA2139142C, US6435315"
+  },
+  {
+   "claim": "Floor magnet positions are learned and used to correct the encoder position",
+   "source": "US patent 5798490; Elevator World"
+  }
+ ],
+ "series": {
+  "name": "المصعد",
+  "part": 2,
+  "of": 2,
+  "next": "New series in slot A on 2026-12-30 13:00: wireless charging Part 1"
+ }
+}
