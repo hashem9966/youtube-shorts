@@ -1,0 +1,34 @@
+{
+ "title": "كم قيمة صاروخ القمر؟ فككناه قطعة قطعة",
+ "status": "video finished, NOT scheduled: waits for the owner's approval (requested by the other chat 2026-12-30)",
+ "publish_plan": "2027-01-02 13:00 Asia/Riyadh after approval",
+ "description": "هذا الصاروخ أطول من عمارة ثلاثين دور، وتقريبا كل وزنه وقود! طيب فين يجلس الرواد؟ فككناه: الصواريخ الجانبية تعطيه أغلب الدفعة أول دقيقتين وتطيح في البحر، والخزان الكبير فيه هيدروجين وأكسجين أبرد من الثلج بمراحل، وتحته أربع محركات كل واحد فوق ثلاثمية مليون ريال.\nوفي الراس الكبسولة بفوق ثلاثة مليار، والرحلة كلها فوق خمسة عشر مليار، وكل شي يطيح في البحر والرواد يرجعون بالبراشوت. اشترك.\n#علوم #فضاء #shorts",
+ "first_comment": "لو عطوك مقعد في الكبسولة، تطلع للقمر ولا تخاف؟ 🚀👇",
+ "tags": [
+  "صاروخ",
+  "صاروخ القمر",
+  "كيف يشتغل الصاروخ",
+  "سعر الصاروخ",
+  "الفضاء",
+  "رواد الفضاء",
+  "الكبسولة",
+  "محرك صاروخ",
+  "علوم",
+  "حقائق علمية",
+  "تقنية"
+ ],
+ "facts": {
+  "about 98 m tall (~30 floors)": "NASA SLS reference guide (Block 1: 322 ft / 98 m)",
+  "most of the weight is propellant (~90%)": "NASA (rocket mass fraction); SLS liftoff mass ~2.6 million kg of which ~2.2+ million kg propellant",
+  "side boosters give most of the thrust for about the first two minutes, then fall in the ocean": "NASA SLS boosters fact sheet (more than 75% of thrust at liftoff, ~2 min burn, jettisoned over the Atlantic)",
+  "core stage holds liquid hydrogen (-253 C) and liquid oxygen": "NASA SLS core stage fact sheet",
+  "four engines, each over 300 million SAR": "RS-25: NASA contract $1.79 billion for 18 engines, about $100 million each (SpaceNews); x3.75 = 375M, rounded down to 'over 300 million'",
+  "upper stage finishes the push": "NASA SLS (interim cryogenic propulsion stage)",
+  "capsule seats four, over 3 billion SAR": "NASA OIG IG-22-003: Orion about $1 billion to build (+$300M service module) = 3.75B SAR, rounded down",
+  "abort tower pulls the capsule away": "NASA Orion Launch Abort System",
+  "after about eight minutes only the capsule (with upper stage) remains": "NASA Artemis I timeline: core stage main engine cut-off ~8 min",
+  "each flight over 15 billion SAR": "NASA OIG IG-22-003: $4.1 billion per SLS/Orion launch = 15.4B SAR",
+  "astronauts come back under parachutes into the sea": "NASA Orion splashdown"
+ },
+ "note": "Generic moon rocket in own colours, no logos. Prices are published estimates converted at 3.75 and rounded down."
+}
