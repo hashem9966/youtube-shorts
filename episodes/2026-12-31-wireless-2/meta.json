@@ -1,0 +1,52 @@
+{
+ "ar": {
+  "title": "ليش يوقف الشاحن اللاسلكي لو زحيت جوالك؟ | الجزء 2",
+  "cover_text": "ليش يوقف؟",
+  "description": "ليش الشاحن اللاسلكي يوقف لو زحيت الجوال شوي؟ المجال المغناطيسي يطلع من لفة النحاس في الشاحن ويخف بسرعة كل ما بعدت، فلو اللفتين مو فوق بعض أغلب المجال ما يوصل الجوال. عشان كذا الشاحن ذكي: يرسل إشارة صغيرة يدور جوال، ولو فيه مفتاح أو عملة يحس فيها ويوقف قبل تحمى. والجوالات الجديدة فيها مغناطيس يسحب الجوال لنص الشاحن فتركب اللفتين بالضبط.\nبكرة قصة جديدة، اشترك.\n\n#علوم #تقنية #shorts",
+  "tags": [
+   "الشاحن اللاسلكي",
+   "ليش الشحن اللاسلكي يوقف",
+   "شحن الجوال بدون سلك",
+   "Qi2",
+   "MagSafe",
+   "مغناطيس الجوال",
+   "الحث الكهرومغناطيسي",
+   "تقنية",
+   "علوم",
+   "حقائق علمية"
+  ],
+  "first_comment": "عندك شاحن لاسلكي؟ صار لك يوقف فجأة؟ 📱👇"
+ },
+ "hooks": [
+  {
+   "en": "You slid your phone a little and charging stopped. Why?",
+   "used": true,
+   "ar": "زحيت جوالك شوي ووقف الشحن! ليش؟"
+  }
+ ],
+ "test": "Part 2 of the wireless-charger series (series format ends 2026-12-31; teaser is a generic 'new story tomorrow').",
+ "facts": [
+  {
+   "claim": "The magnetic field weakens quickly with distance; efficiency drops when the coils are misaligned or farther apart",
+   "source": "IEEE TechNav 'Inductive charging'; Belkin 'How does wireless charging work?'"
+  },
+  {
+   "claim": "Qi transmitters send a short ping to detect a receiver before transferring power",
+   "source": "Wireless Power Consortium Qi specification overview (analog/digital ping)"
+  },
+  {
+   "claim": "Qi pads detect metal foreign objects (keys, coins) that would heat up and stop power transfer",
+   "source": "Wireless Power Consortium: Foreign Object Detection"
+  },
+  {
+   "claim": "Newer phones (MagSafe, Qi2 Magnetic Power Profile) have a ring of magnets that pulls the phone so the coils align",
+   "source": "Wireless Power Consortium Qi2 announcement; Apple MagSafe support page"
+  }
+ ],
+ "series": {
+  "name": "الشاحن اللاسلكي",
+  "part": 2,
+  "of": 2,
+  "next": "series format ends; 2027-01-01 starts the new single-story style"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "ar": {
+  "title": "كيف النمل يلقى أقرب طريق بدون خريطة؟ | الجزء 2",
+  "cover_text": "أقرب طريق",
+  "description": "كيف النمل يختار أقرب طريق للأكل؟ في تجربة الجسرين المشهورة، حطوا للنمل جسر قصير وجسر طويل. بالبداية النمل يتوزع على الاثنين، بس اللي في القصير يرجع قبلهم فيرش ريحة أكثر بنفس الوقت، والريحة تطير مع الوقت فيخف الطريق الطويل، وبعد شوي أغلب النمل بالقصير. ولا نملة فيهم تعرف الخريطة! والمهندسين نسخوا الفكرة يلقون فيها أقرب طريق للتوصيل.\nبكرة قصة جديدة، اشترك.\n\n#علوم #حيوانات #shorts",
+  "tags": [
+   "النمل",
+   "كيف يجد النمل أقصر طريق",
+   "تجربة الجسرين",
+   "فرمونات النمل",
+   "خوارزمية مستعمرة النمل",
+   "ذكاء النمل",
+   "حشرات",
+   "علوم",
+   "حقائق علمية",
+   "طبيعة"
+  ],
+  "first_comment": "تتوقع وش الأشياء الثانية اللي نسخها المهندسين من الحيوانات؟ 🐜👇"
+ },
+ "hooks": [
+  {
+   "en": "How do ants choose the shortest way?",
+   "used": true,
+   "ar": "كيف النمل يختار أقرب طريق؟"
+  }
+ ],
+ "test": "Part 2 of the ants series (series format ends 2026-12-31).",
+ "facts": [
+  {
+   "claim": "Double-bridge experiment: with a short and a long branch, Argentine ants end up mostly on the short branch because ants on it return sooner and reinforce its pheromone faster",
+   "source": "Goss, Aron, Deneubourg & Pasteels 1989, Naturwissenschaften 'Self-organized shortcuts in the Argentine ant'; Dorigo & Stützle, Ant Colony Optimization (MIT Press)"
+  },
+  {
+   "claim": "Pheromone evaporates over time, so unused trails fade",
+   "source": "Dorigo & Stützle, Ant Colony Optimization; Scholarpedia 'Ant colony optimization'"
+  },
+  {
+   "claim": "Engineers use ant colony optimisation algorithms for routing problems such as vehicle routing / deliveries",
+   "source": "Scholarpedia 'Ant colony optimization' (M. Dorigo)"
+  }
+ ],
+ "series": {
+  "name": "النمل",
+  "part": 2,
+  "of": 2,
+  "next": "series format ends; 2027-01-01 starts the new single-story style"
+ }
+}
