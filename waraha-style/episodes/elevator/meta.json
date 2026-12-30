@@ -1,0 +1,20 @@
+{
+ "title": "كيف يشتغل المصعد من الداخل؟ ولو انقطع الحبل؟",
+ "description": "تخيل إنك ساكن في الدور العشرين، والمصعد خربان، وأغراضك في يدك! طيب كيف يشيلك كل يوم؟ فوق العمارة ماتور يلف بكرة عليها حبال حديد، طرف ماسك المصعد والثاني ماسك وزن ثقيل، فالماتور يشيل الفرق بس.\nولو انقطع حبل فيه غيره، ولو نزل بسرعة زايدة يطلع فك حديد يعض السكة ويوقفه. اشترك.\n#علوم #تقنية #shorts",
+ "first_comment": "إنت ساكن في أي دور؟ ولو خرب المصعد، تطلع الدرج ولا تستنى؟",
+ "voice": {
+  "voice_id": "n1mWtQLxaIHH0B9jtygS",
+  "model": "eleven_v3",
+  "language_code": "ar",
+  "seed": 7,
+  "prefix": "[strong Saudi accent]",
+  "voice_settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.2,
+   "use_speaker_boost": true
+  },
+  "notes": "one continuous read, connected sentences, no full tashkeel"
+ },
+ "note": "Published description and first comment of the elevator Short (the channel's top video). Model for every new Short's description: opens with the hook situation and the question, explains the mechanism in 2-3 plain dialect sentences, the twist on a new line ending with «اشترك.», then hashtags. First comment: a personal question tied to the hook."
+}
