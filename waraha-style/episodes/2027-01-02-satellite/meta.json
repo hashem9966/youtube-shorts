@@ -1,7 +1,7 @@
 {
  "title": "ليش التلسكوب اللي فوق راسك ما يطيح؟",
- "status": "video finished, NOT scheduled: waits for the owner's approval (the other chat schedules on YouTube directly)",
- "publish_plan": "2027-01-02 (time set by the owner / other chat)",
+ "status": "scheduled directly on YouTube by the other chat for 2027-01-02 13:00 Asia/Riyadh, corrected 40 s version (not via Metricool)",
+ "publish_plan": "2027-01-02 13:00 Asia/Riyadh, YouTube direct",
  "description": "فوق راسك الحين تلسكوب بحجم باص، وهو قاعد يطيح! بس ما يوصل الأرض أبد. فككناه: ألواح شمسية تشحن ست بطاريات قوتها مثل عشرين بطارية سيارة، وست جيروسكوبات تثبته وهو يصور، ومراية عرضها مترين ونص تجمع ضوء النجوم.\nوهو يطيح فعلا، بس ماشي جنب سبعة وعشرين ألف كيلو في الساعة، فيلف الأرض كل ساعة ونص. اشترك.\n#علوم #فضاء #shorts",
  "first_comment": "لو تقدر تطلع تلف الأرض في ساعة ونص، وين أول مكان تبي تشوفه من فوق؟ 🛰️👇",
  "tags": [
@@ -25,5 +25,6 @@
   "one orbit in about an hour and a half": "NASA Hubble fact sheet (about 95 minutes)",
   "cost at launch over 5 billion SAR": "ESA/Hubble fact sheet: cost at launch 1.5 billion USD = 5.6 billion SAR, rounded down"
  },
- "note": "Generic telescope drawing in own colours, no logos."
+ "note": "Generic telescope drawing in own colours, no logos.",
+ "correction": "The other chat removed 'أبد' and 'فكل ما نزل، الأرض تدور من تحته': a satellite stays up because the Earth's surface curves away under it as it falls, not because the Earth spins. The video.mp4 here is the first (43 s) version."
 }
