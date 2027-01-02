@@ -25,6 +25,7 @@ Next topics, in order: `TOPICS.md`. Run every command below from inside `waraha-
 - Settings are in script.json and `engine/voice.py`: eleven_v3, tag `[strong Saudi accent]` once at the start, the WHOLE script in one request, seed 7, normal speed.
 - Write the way people talk in Saudi, in flowing sentences. **No full tashkeel**: with it he sounds foreign (tested and rejected). A mark only where a word has two readings.
 - Line by line recording also sounded wrong. Always one take.
+- **A clear stop after every sentence (owner, 2027-01-02).** Each sentence is read on its own, then a clear pause before the next one; sentences must not run into each other. Still one take: end every sentence with «.» «!» or «؟» (commas only inside a sentence), put `"gap": 0.5` in script.json, and `build.sh` runs `engine/gaps.py`, which makes the silence after every sentence at least that long (no credit; it keeps the raw take as `voice/full_raw.*`). The pauses add about 0.3 s per sentence, so write a little shorter: `est.py` already counts them.
 - Words he says badly: ع right after ر (أسرع، قرعة، يرعى، سرعة). «ومقاضيك» came out wrong, use «أغراضك». Prefer short common words.
 - Numbers as words («نص مليون», «ثانيتين ونص»).
 - After recording, transcribe and compare; a misheard word is a hint, not proof. The caption must be letter for letter what is spoken (align.py stops if not).
